@@ -1,3 +1,3 @@
 Welcome to GIS.lab project!
 
-* [Get Involved](Get-Involved)
+* [Get Involved](wiki/Get-Involved)
