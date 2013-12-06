@@ -1,1 +1,1 @@
-Welcome to the gis-lab wiki!
+Welcome to GIS.lab project!
