@@ -36,7 +36,7 @@ presentations of new features, support to users and other non-technical teams
 **skills**: basic Linux server and desktop knowledge, basic Open Source GIS server and desktop software
 knowledge
 
-**responsibilities**: continuous testing of development versions, bug reporting
+**responsibilities**: continuous testing of development versions of GIS.lab and associated projects like QGIS and others, bug reporting
 
 
 ### Marketing, promotion and artwork team
