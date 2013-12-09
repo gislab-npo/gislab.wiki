@@ -51,4 +51,4 @@ knowledge
 **responsibilities**: product presentations, creation of presentation materials, press releases, interviews,
 web page maintenance, graphic design
 
-**members**: [Iwana](https://github.com/Iwana)
+**members**: [Iwana](https://github.com/Iwana), [micanik](https://github.com/micanik)
