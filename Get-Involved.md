@@ -7,7 +7,7 @@ Here is our team structure and a list of skills and responsibilities. If You don
 collaboration between teams, organization of users and developers community meetings, management
 of financial resources, software release management
 
-**members**: @imincik
+**members**: [imincik](https://github.com/imincik)
 
 
 ### Core platform team
@@ -17,7 +17,7 @@ Bash)
 
 **responsibilities**: development of core GIS.lab platform
 
-**members**: @imincik
+**members**: [imincik](https://github.com/imincik)
 
 
 ### GIS team
@@ -27,7 +27,7 @@ Python and shell scripting skills
 
 **responsibilities**: development and integration of various GIS software on top of platform
 
-**members**: @imincik
+**members**: [imincik](https://github.com/imincik)
 
 
 ### Documentation and support team
@@ -51,4 +51,4 @@ knowledge
 **responsibilities**: product presentations, creation of presentation materials, press releases, interviews,
 web page maintenance, graphic design
 
-**members**: @Iwana
+**members**: [Iwana](https://github.com/Iwana)
