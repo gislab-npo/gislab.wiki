@@ -7,6 +7,8 @@ Here is our team structure and a list of skills and responsibilities. If You don
 collaboration between teams, organization of users and developers community meetings, management
 of financial resources, software release management
 
+**members**: @imincik
+
 
 ### Core platform team
 **skills**: advanced Linux server and desktop knowledge, advanced virtualization knowledge, advanced
@@ -15,6 +17,8 @@ Bash)
 
 **responsibilities**: development of core GIS.lab platform
 
+**members**: @imincik
+
 
 ### GIS team
 **skills**: basic Linux server and desktop knowledge, advanced Open Source GIS server and desktop
@@ -22,6 +26,8 @@ software knowledge (OWS services, PostGIS, SpatiaLite, GDAL, GEOS, QGIS, GRASS),
 Python and shell scripting skills
 
 **responsibilities**: development and integration of various GIS software on top of platform
+
+**members**: @imincik
 
 
 ### Documentation and support team
@@ -45,4 +51,4 @@ knowledge
 **responsibilities**: product presentations, creation of presentation materials, press releases, interviews,
 web page maintenance, graphic design
 
-
+**members**: @Iwana
