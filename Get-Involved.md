@@ -13,9 +13,9 @@ of financial resources, software release management
 ### Core platform team
 **skills**: advanced Linux server and desktop knowledge, advanced virtualization knowledge, advanced
 networking knowledge, advanced programming and scripting skills (C, C++, Python, JavaScript, Ruby,
-Bash)
+Bash), Debian packaging
 
-**responsibilities**: development of core GIS.lab platform
+**responsibilities**: development of core GIS.lab platform, GIS.lab PPA repository maintenance
 
 **members**: [imincik](https://github.com/imincik)
 
