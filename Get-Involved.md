@@ -48,7 +48,6 @@ knowledge
 ### Marketing, promotion and artwork team
 **skills**: marketing, promotion or artwork
 
-**responsibilities**: product presentations, creation of presentation materials, press releases, interviews,
-web page maintenance, graphic design
+**responsibilities**: product presentations (printed and web media, social networks), creation of presentation materials, press releases, interviews, web page maintenance, graphic design
 
 **members**: [Iwana](https://github.com/Iwana), [micanik](https://github.com/micanik)
