@@ -46,6 +46,7 @@ knowledge
 
 **responsibilities**: continuous testing of development versions of GIS.lab and associated projects like QGIS, XUbuntu and others, bug reporting
 
+**members**: [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
 
 ### Marketing, promotion and artwork team
 **skills**: marketing, promotion or artwork
