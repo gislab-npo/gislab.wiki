@@ -19,7 +19,8 @@ If You want to report application crashes, You must provide so called _traceback
 
 # Forwarding bug reports to upstream projects
 ## QGIS
-**Bug tracker**: http://hub.qgis.org/
+**Bug tracker**: http://hub.qgis.org/projects/quantum-gis/issues
+
 **Required details**:
 * Operating System: XUbuntu 12.04 32bit
 * Software versions: please provide all informations from QGIS > Help > About > About
