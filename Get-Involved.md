@@ -27,7 +27,7 @@ Python and shell scripting skills
 
 **responsibilities**: development and integration of various GIS software on top of platform
 
-**members**: [imincik](https://github.com/imincik)
+**members**: [imincik](https://github.com/imincik), [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
 
 
 ### Documentation and support team
@@ -36,6 +36,8 @@ knowledge, advanced text writing skills, advanced English language knowledge in 
 
 **responsibilities**: creation of written and video documentations and tutorials, text and video
 presentations of new features, support to users and other non-technical teams
+
+**members**: [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
 
 
 ### Quality assurance team
