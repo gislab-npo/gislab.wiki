@@ -17,7 +17,7 @@ Bash), Debian packaging
 
 **responsibilities**: development of core GIS.lab platform, GIS.lab PPA repository maintenance
 
-**members**: [imincik](https://github.com/imincik)
+**members**: [imincik](https://github.com/imincik), [marcel-dancak](https://github.com/marcel-dancak)
 
 
 ### GIS team
