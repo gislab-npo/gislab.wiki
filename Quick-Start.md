@@ -11,7 +11,7 @@
 
 **2. Install vagrant**
 * download vagrant box from http://www.vagrantup.com/downloads.html and choose ubuntu architecture 32-bit or 64-bit 
-* then install downloaded package _vagrant_1.3.5_x86_64.deb_
+* then install downloaded package _ vagrant_1.3.5_x86_64.deb _
 * open terminal (Super + T) and run command: _vagrant box add precise32 http://files.vagrantup.com/precise32.box_
 
 **3. Install Git**
