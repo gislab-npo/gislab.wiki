@@ -25,7 +25,7 @@ open terminal and run command: sudo apt-get install git
 * add your MACs to GISLAB_CLIENTS_ALLOWED (recommended)
 * or set GISLAB_UNKNOWN_MAC_POLICY=allow
 
-**7.** Opent terminal and type cd gis-lab-0.2.0  and press  Enter.
+**7.** Open terminal and type cd gis-lab-0.2.0  and press  Enter.
 
 **8.** Then type  vagrant up  and wait approx. 40 minutes.
 * For managing created virtual server type  vagrant  in terminal.
