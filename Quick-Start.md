@@ -6,10 +6,10 @@
 * Git
 
 ## INSTALLATION:
-1. Install Virtualbox:
+1. Install Virtualbox
 * install from Ubuntu Software Center
 
-2. Install vagrant 
+Install vagrant 
 * download vagrant box from http://www.vagrantup.com/downloads.html and choose ubuntu architecture 32-bit or 64-bit 
 * then install downloaded package  vagrant_1.3.5_x86_64.deb 
 * open terminal (Super + T) and run command: vagrant box add precise32 http://files.vagrantup.com/precise32.box
