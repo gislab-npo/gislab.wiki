@@ -1,36 +1,54 @@
+WARNING: THIS IS A WORK IN PROGRESS !
+
 ## Software requirements
-* Virtualbox (in our case ver. 4.12)
+* VirtualBox (in our case ver. 4.2)
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
-* Git
 
-## Installation under Linux OS (our case Xubuntu 12.04.2 LTS)
-**1. Install Virtualbox**
-* install from Ubuntu Software Center
+Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window in _Accessories > Terminal Emulator_.
 
-**2. Install Vagrant**
-* download vagrant box from http://www.vagrantup.com/downloads.html and choose ubuntu architecture 32-bit or 64-bit 
-* then install downloaded package _vagrant-1.3.5-x86-64.deb_
-* open terminal (Super + T) and run command: _vagrant box add precise32 http://files.vagrantup.com/precise32.box_
+## Installation under Linux OS (Xubuntu 12.04.2 LTS)
 
-**3. Install Git**
-* open terminal and run command: _sudo apt-get install git_ 
+### Install VirtualBox
+* download supported VirtualBox version (4.1, 4.2, 4.3) from https://www.virtualbox.org/wiki/Linux_Downloads
+* install package
 
-**4.** Download latest GIS.lab package from https://github.com/imincik/gis-lab/releases or http://imincik.github.io/gis-lab/ click on Download ZIP File.
+`$ sudo dpkg -i ~/Downloads/virtualbox-4.2_4.2.18-88780~Ubuntu~precise_amd64.deb` (replace with your filename)
 
-**5.** Extract given _gis-lab-0.2.0.zip_  or _gis-lab-0.2.0.tar.gz_ to your chosen directory (username/gis-lab-0.2.0).
+`$ sudo apt-get -f install`
 
-**6.** Open  _config.cfg_  where you have two options to set-up allow client MAC addresses:
-* add your MACs to GISLAB_CLIENTS_ALLOWED (recommended)
+### Install Vagrant
+* download Vagrant from http://www.vagrantup.com/downloads.html
+* install package 
+
+`$ sudo dpkg -i vagrant-1.3.5-x86-64.deb` (replace with your filename)
+
+`$ sudo apt-get -f install`
+
+
+### Install Vagrant Box
+* run command to download base operating system image
+
+`$ vagrant box add precise32 http://files.vagrantup.com/precise32.box`
+
+### Download GIS.lab
+* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
+* unpack GIS.lab package in Your home directory
+
+### Configure GIS.lab
+* move to directory where You have extracted GIS.lab package
+* open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit)
+* add client computers MAC address to GISLAB_CLIENTS_ALLOWED (recommended)
 * or set GISLAB_UNKNOWN_MAC_POLICY=allow
 
-**7.** Open terminal and type _cd gis-lab-0.2.0_  and press _Enter_.
+### Install GIS.lab
+* run installation command (it can take from 20 minutes to 2 hours)
 
-**8.** Then type _vagrant up_ and wait approx. 40 minutes.
-* For managing created virtual server type _vagrant_ in terminal.
-* If you want to finish your work in server type command _vagrant halt_.
-* For building new version of gis-lab (for example 0.3.0) type command _vagrant destroy_ and repeat 4th - 8th steps.
+`$ vagrant up`
 
-**9.** If you have running GIS.lab (you can check status typing command _vagrant status_), then you can connect client PCs by seting-up its BIOS for booting from LAN (PXE) (you can set-up this setting in Boot Menu – general by clicking F12 after power on client PC.
+### Halt GIS.lab
+* run halt command
+
+`$ vagrant up`
 
 ## Installation under Windows
 
