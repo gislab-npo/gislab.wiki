@@ -1,9 +1,9 @@
-## Software requirements:
+## Software requirements
 * Virtualbox (in our case ver. 4.12)
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
 * Git
 
-## Installation under Linux OS (our case Xubuntu 12.04.2 LTS):
+## Installation under Linux OS (our case Xubuntu 12.04.2 LTS)
 **1. Install Virtualbox**
 * install from Ubuntu Software Center
 
