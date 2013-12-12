@@ -6,8 +6,8 @@
 * Git
 
 ## INSTALLATION
-### 1. Install Virtualbox
-### * install from Ubuntu Software Center
+1. Install Virtualbox
+* install from Ubuntu Software Center
 
 2. Install vagrant 
 * download vagrant box from http://www.vagrantup.com/downloads.html and choose ubuntu architecture 32-bit or 64-bit 
