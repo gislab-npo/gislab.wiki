@@ -5,7 +5,7 @@
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
 * Git
 
-## INSTALLATION
+## INSTALLATION:
 1. Install Virtualbox
 * install from Ubuntu Software Center
 
