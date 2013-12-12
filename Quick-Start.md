@@ -6,7 +6,7 @@
 * Git
 
 ## INSTALLATION:
-**Install Virtualbox**
+**1. Install Virtualbox**
 * install from Ubuntu Software Center
 
 **Install vagrant**
