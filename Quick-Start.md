@@ -9,15 +9,15 @@
 **Install Virtualbox**
 * install from Ubuntu Software Center
 
-Install vagrant 
+**Install vagrant**
 * download vagrant box from http://www.vagrantup.com/downloads.html and choose ubuntu architecture 32-bit or 64-bit 
 * then install downloaded package  vagrant_1.3.5_x86_64.deb 
 * open terminal (Super + T) and run command: vagrant box add precise32 http://files.vagrantup.com/precise32.box
 
-3. Install Git
+**Install Git**
 open terminal and run command: sudo apt-get install git 
 
-4. Download latest GIS.lab package from https://github.com/imincik/gis-lab/releases or http://imincik.github.io/gis-lab/ click on  Download ZIP File.
+Download latest GIS.lab package from https://github.com/imincik/gis-lab/releases or http://imincik.github.io/gis-lab/ click on  Download ZIP File.
 
 5. Extract given  gis-lab-0.2.0.zip  or  gis-lab-0.2.0.tar.gz  to your chosen directory (username/gis-lab-0.2.0).
 
