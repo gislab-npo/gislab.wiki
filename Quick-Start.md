@@ -1,11 +1,9 @@
-# Installation under linux OS – Xubuntu 12.04.2 LTS
-
 ## SOFTWARE REQUIREMENTS:
 * Virtualbox (in our case ver. 4.12)
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
 * Git
 
-## INSTALLATION:
+## INSTALLATION UNDER LINUX OS (our case Xubuntu 12.04.2 LTS):
 **1. Install Virtualbox**
 * install from Ubuntu Software Center
 
@@ -33,6 +31,8 @@
 * For building new version of gis-lab (for example 0.3.0) type command _vagrant destroy_ and repeat 4th - 8th steps.
 
 **9.** If you have running GIS.lab (you can check status typing command _vagrant status_), then you can connect client PCs by seting-up its BIOS for booting from LAN (PXE) (you can set-up this setting in Boot Menu – general by clicking F12 after power on client PC.
+
+## INSTALLATION UNDER WINDOWS
 
 
 ## WORKING WITH GIS.lab ON CLIENT PC
