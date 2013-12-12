@@ -35,4 +35,4 @@
 **9.** If you have running GIS.lab (you can check status typing command _vagrant status_), then you can connect client PCs by seting-up its BIOS for booting from LAN (PXE) (you can set-up this setting in Boot Menu – general by clicking F12 after power on client PC.
 
 
-# WORKING WITH GIS.lab ON CLIENT PC
+## WORKING WITH GIS.lab ON CLIENT PC
