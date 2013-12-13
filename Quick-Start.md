@@ -44,7 +44,7 @@ or
 
 ### Halt GIS.lab
 * run halt command  
-`$ vagrant up`
+`$ vagrant halt`
 
 
 ## Installation under Windows
