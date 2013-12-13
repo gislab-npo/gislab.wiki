@@ -9,11 +9,11 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 
 ### Install VirtualBox
 * add VirtualBox repository’s key  
-`wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
+`$ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
 * add VirtualBox repository to system  
-`sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian precise contrib" >> /etc/apt/sources.list'`
+`$ sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian precise contrib" >> /etc/apt/sources.list'`
 * install VirtualBox  
-`sudo apt-get update && sudo apt-get install virtualbox-4.3`
+`$ sudo apt-get update && sudo apt-get install virtualbox-4.3`
 
 ### Install Vagrant
 * download Vagrant from http://www.vagrantup.com/downloads.html
