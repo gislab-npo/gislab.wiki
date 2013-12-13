@@ -23,8 +23,10 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 
 ### Install Vagrant Box
 * run command to download base operating system image  
-`$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)
-`$ vagrant box add precise32-canonical http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
+`$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
+or  
+`$ vagrant box add precise32-canonical \`
+`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
 
 ### Download GIS.lab
 * download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
