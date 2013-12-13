@@ -18,7 +18,7 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 ### Install Vagrant
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
-`$ sudo dpkg -i vagrant-1.3.5-x86-64.deb` (replace with your filename)  
+`$ sudo dpkg -i ~/Downloads/vagrant-1.4.0-x86-64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
 
 ### Install Vagrant Box
