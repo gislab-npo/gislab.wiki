@@ -9,24 +9,18 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 
 ### Install VirtualBox
 * download supported VirtualBox version (4.1, 4.2, 4.3) from https://www.virtualbox.org/wiki/Linux_Downloads
-* install package
-
-`$ sudo dpkg -i ~/Downloads/virtualbox-4.2_4.2.18-88780~Ubuntu~precise_amd64.deb` (replace with your filename)
-
+* install package  
+`$ sudo dpkg -i ~/Downloads/virtualbox-4.2_4.2.18-88780~Ubuntu~precise_amd64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
 
 ### Install Vagrant
 * download Vagrant from http://www.vagrantup.com/downloads.html
-* install package 
-
-`$ sudo dpkg -i vagrant-1.3.5-x86-64.deb` (replace with your filename)
-
+* install package  
+`$ sudo dpkg -i vagrant-1.3.5-x86-64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
 
-
 ### Install Vagrant Box
-* run command to download base operating system image
-
+* run command to download base operating system image  
 `$ vagrant box add precise32 http://files.vagrantup.com/precise32.box`
 
 ### Download GIS.lab
@@ -40,16 +34,13 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 * or set GISLAB_UNKNOWN_MAC_POLICY=allow
 
 ### Install GIS.lab
-* run installation command (it can take from 20 minutes to 2 hours)
-
+* run installation command (it can take from 20 minutes to 2 hours)  
 `$ vagrant up`
 
 ### Halt GIS.lab
-* run halt command
-
+* run halt command  
 `$ vagrant up`
 
+
 ## Installation under Windows
-
-
 ## Working with GIS.lab on client PC
