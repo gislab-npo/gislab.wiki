@@ -1,17 +1,19 @@
 WARNING: THIS IS A WORK IN PROGRESS !
 
 ## Software requirements
-* VirtualBox (in our case ver. 4.2)
+* VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
 
 ## Installation under Linux OS (Xubuntu 12.04.2 LTS)
 Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window  (_Accessories > Terminal Emulator_).
 
 ### Install VirtualBox
-* download supported VirtualBox version (4.1, 4.2, 4.3) from https://www.virtualbox.org/wiki/Linux_Downloads
-* install package  
-`$ sudo dpkg -i ~/Downloads/virtualbox-4.2_4.2.18-88780~Ubuntu~precise_amd64.deb` (replace with your filename)  
-`$ sudo apt-get -f install`
+* add VirtualBox repository’s key  
+`wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
+* add VirtualBox repository to system  
+`sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian precise contrib" >> /etc/apt/sources.list'`
+* install VirtualBox  
+`sudo apt-get update && sudo apt-get install virtualbox-4.3`
 
 ### Install Vagrant
 * download Vagrant from http://www.vagrantup.com/downloads.html
