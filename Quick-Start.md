@@ -2,7 +2,7 @@ WARNING: THIS IS A WORK IN PROGRESS !
 
 ## Software requirements
 * VirtualBox (in our case ver. 4.3)
-* Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
+* Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
 
 ## Installation under Linux OS (Xubuntu 12.04.2 LTS)
 Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window  (_Accessories > Terminal Emulator_).
