@@ -4,9 +4,8 @@ WARNING: THIS IS A WORK IN PROGRESS !
 * VirtualBox (in our case ver. 4.2)
 * Vagrant 1.3.3 or higher (in our case ver. 1.3.5)
 
-Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window in _Accessories > Terminal Emulator_.
-
 ## Installation under Linux OS (Xubuntu 12.04.2 LTS)
+Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window  (_Accessories > Terminal Emulator_).
 
 ### Install VirtualBox
 * download supported VirtualBox version (4.1, 4.2, 4.3) from https://www.virtualbox.org/wiki/Linux_Downloads
