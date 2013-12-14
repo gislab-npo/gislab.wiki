@@ -47,5 +47,41 @@ or
 `$ vagrant halt`
 
 
-## Installation under Windows
+## Installation under Windows (MS Windows 7 recommended)
+Note: All lines beginning with '>' (greater than) character are commands that must be run in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_).
+
+### Install VirtualBox
+* download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
+* install VirtualBox by running the installer with default settings
+
+### Install Vagrant
+* download Vagrant from http://www.vagrantup.com/downloads.html (Windows Universal version)
+* install Vagrant by running the installer with default settings
+* after installation you will be asked to restart your PC
+
+### Install Vagrant Box
+* open Command Prompt window and run command  
+ `> vagrant box add precise32 http://files.vagrantup.com/precise32.box`
+
+### Download GIS.lab
+* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
+* unpack GIS.lab package in your desired directory
+
+### Configure GIS.lab
+* navigate to directory where you have extracted GIS.lab package
+* edit configuration file _config.cfg_ using plain text editor (Notepad, Notepad++ recommended)
+* add client computers MAC addresses to GISLAB_CLIENTS_ALLOWED (recommended)
+* or set GISLAB_UNKNOWN_MAC_POLICY=allow
+
+### Install GIS.lab
+* navigate to directory where you have extracted GIS.lab package (you should already be there)
+* open Command Prompt in that directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
+* run GIS.lab installation command (it can take from 20 minutes to 2 hours)  
+`> vagrant up`
+
+### Suspend or Halt GIS.lab
+* in GIS.lab directory Command Prompt run  
+`> vagrant suspend` for suspending your GIS.lab server  
+`> vagrant halt` for stopping (halting) your GIS.lab server
+
 ## Working with GIS.lab on client PC
