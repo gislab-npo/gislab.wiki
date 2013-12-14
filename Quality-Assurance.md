@@ -19,7 +19,8 @@ If You want to report application crashes, You must provide so called _traceback
 
 # Forwarding bug reports to upstream projects
 ## QGIS
-**Bug tracker**: http://hub.qgis.org/projects/quantum-gis/issues
+**Bug tracker**: http://hub.qgis.org/projects/quantum-gis/issues  
+To create bug report OSGeo ID is needed. It is possible to create it by this [form.](https://www2.osgeo.org/cgi-bin/ldap_create_user.py)
 
 **Required details**:
 * Operating System: XUbuntu 12.04 32bit
