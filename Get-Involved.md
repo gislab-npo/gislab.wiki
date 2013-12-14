@@ -27,7 +27,7 @@ Python and shell scripting skills
 
 **responsibilities**: development and integration of various GIS software on top of platform
 
-**members**: [imincik](https://github.com/imincik), [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
+**members**: [imincik](https://github.com/imincik), [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak), [mjedlak](https://github.com/mjedlak)
 
 
 ### Documentation and support team
