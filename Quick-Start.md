@@ -7,7 +7,8 @@ WARNING: THIS IS A WORK IN PROGRESS !
 ## Installation under Linux OS (Xubuntu 12.04.2 LTS)
 Note:  
 All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window (_Accessories > Terminal Emulator_) on Linux and in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_) on Windows.  
-On Windows you can open Command Prompt in chossen directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
+
+On Windows you can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
 
 ### Install VirtualBox (Linux)
 * add VirtualBox repository’s key  
