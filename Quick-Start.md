@@ -68,12 +68,13 @@ or
 
 ## GIS project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
-* copy example Natural Earth data to _~Share_ directory  
+* copy example Natural Earth data from _~/Repository_ directory to _~/Share_ directory  
 
 ### Create GIS project
 * launch 'GIS Project and Data Processing' application (QGIS) (GIS.lab > GIS Project and Data Processing)
-* save empty project as  _~Share/lab1/first.qgs_  
-* load Natural Earth data layers  
+* save empty project as _~Share/lab1/first.qgs_ (File > Save as)
+* add new SpatiaLite layers database connection (Layer > Add SpatiaLite Layer > New) and choose Natural Earth database in _~/Share/natural-earth/natural-earth.sqlite_
+* load previously connected Natural Earth layers (Layer > Add SpatiaLite Layer > Connect)
 * set project projection to _EPSG:3857_ and activate on-the-fly CRS transformation in (File > Project Properties > CRS) and click _Apply_  
 * set OWS server extent (File > Project Properties > OWS server) and click _Apply_  
 * for better performance limit number of supported CRSs to _EPSG: 4326_ and _EPSG:3857_ (File > Project Properties > OWS server > CRS restrictions > Used) and click _Apply_  
