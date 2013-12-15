@@ -87,4 +87,19 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 `> vagrant suspend` for suspending your GIS.lab server  
 `> vagrant halt` for stopping (halting) your GIS.lab server
 
-## Working with GIS.lab on client PC
+## Create Your firs GIS project
+* log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
+* copy example Natural Earth data to _~Share_ directory  
+
+### Create GIS project
+* launch QGIS  
+* save empty QGIS project as  _~Share/first.qgs_  
+* load Natural Earth data layers  
+* set project projection to _EPSG:3857_ and activate on-the-fly CRS transformation in (File > Project Properties > CRS) and click _Apply_  
+* set OWS server extent (File > Project Properties > OWS server) and click _Apply_  
+* for better performance limit number of supported CRSs to _EPSG: 4326_ and _EPSG:3857_ (File > Project Properties > OWS server > CRS restrictions > Used) and click _Apply_  
+* save QGIS project (File > Save)
+
+### Publish project on web with WebGIS
+* open Your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
+
