@@ -5,9 +5,11 @@ WARNING: THIS IS A WORK IN PROGRESS !
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
 
 ## Installation under Linux OS (Xubuntu 12.04.2 LTS)
-Note: All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window  (_Accessories > Terminal Emulator_).
+Note:  
+All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window (_Accessories > Terminal Emulator_) on Linux and in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_) on Windows.  
+On Windows you can open Command Prompt in chossen directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
 
-### Install VirtualBox
+### Install VirtualBox (Linux)
 * add VirtualBox repository’s key  
 `$ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
 * add VirtualBox repository to system  
@@ -15,11 +17,21 @@ Note: All lines beginning with '$' (dollar) character are shell commands which m
 * install VirtualBox  
 `$ sudo apt-get update && sudo apt-get install virtualbox-4.3`
 
-### Install Vagrant
+### Install VirtualBox (Windows)
+* download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
+* install VirtualBox by running the installer wizard using default settings
+
+
+### Install Vagrant (Linux)
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
 `$ sudo dpkg -i ~/Downloads/vagrant-1.4.0-x86-64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
+
+### Install Vagrant (Windows)
+* download Vagrant from http://www.vagrantup.com/downloads.html (Windows Universal version)
+* install Vagrant by running the installer wizard using default settings
+* after installation you will be asked to restart your PC
 
 ### Install Vagrant Box
 * run command to download base operating system image  
@@ -34,58 +46,18 @@ or
 
 ### Configure GIS.lab
 * move to directory where You have extracted GIS.lab package
-* open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit)
+* open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit on Linux or Notepad, Notepad++ on Windows)
 * add client computers MAC address to GISLAB_CLIENTS_ALLOWED (recommended)
 * or set GISLAB_UNKNOWN_MAC_POLICY=allow
 
 ### Install GIS.lab
+* navigate to directory where you have extracted GIS.lab package (you should already be there)
 * run installation command (it can take from 20 minutes to 2 hours)  
 `$ vagrant up`
 
 ### Halt GIS.lab
 * run halt command  
 `$ vagrant halt`
-
-
-## Installation under Windows (MS Windows 7 recommended)
-Note: All lines beginning with '>' (greater than) character are commands that must be run in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_).
-
-### Install VirtualBox
-* download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
-* install VirtualBox by running the installer with default settings
-
-### Install Vagrant
-* download Vagrant from http://www.vagrantup.com/downloads.html (Windows Universal version)
-* install Vagrant by running the installer with default settings
-* after installation you will be asked to restart your PC
-
-### Install Vagrant Box
-* open Command Prompt window and run command  
- `> vagrant box add precise32 http://files.vagrantup.com/precise32.box` (GIS.lab version 0.2)  
-* or  
- `> vagrant box add precise32-canonical http://cloud-images.ubuntu.com/vagrant/precise/current/`  
-`precise-server-cloudimg-i386-vagrant-disk1.box` (GIS.lab versions > 0.2)
-
-### Download GIS.lab
-* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
-* unpack GIS.lab package in your desired directory
-
-### Configure GIS.lab
-* navigate to directory where you have extracted GIS.lab package
-* edit configuration file _config.cfg_ using plain text editor (Notepad, Notepad++ recommended)
-* add client computers MAC addresses to GISLAB_CLIENTS_ALLOWED (recommended)
-* or set GISLAB_UNKNOWN_MAC_POLICY=allow
-
-### Install GIS.lab
-* navigate to directory where you have extracted GIS.lab package (you should already be there)
-* open Command Prompt in that directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
-* run GIS.lab installation command (it can take from 20 minutes to 2 hours)  
-`> vagrant up`
-
-### Suspend or Halt GIS.lab
-* in GIS.lab directory Command Prompt run  
-`> vagrant suspend` for suspending your GIS.lab server  
-`> vagrant halt` for stopping (halting) your GIS.lab server
 
 
 ## Client machines launch
