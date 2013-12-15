@@ -4,7 +4,9 @@ WARNING: THIS IS A WORK IN PROGRESS !
 * VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
 
-## Installation under Linux OS (Xubuntu 12.04.2 LTS)
+## Installation under Linux, Windows 
+* in our case Xubuntu 12.04.2 LTS and Windows 7
+
 Note:  
 All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window (_Accessories > Terminal Emulator_) on Linux and in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_) on Windows.  
 
