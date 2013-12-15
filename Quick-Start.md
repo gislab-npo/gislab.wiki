@@ -95,7 +95,7 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 
 ### Create GIS project
 * launch QGIS  
-* save empty QGIS project as  _~Share/first.qgs_  
+* save empty QGIS project as  _~Share/lab1/first.qgs_  
 * load Natural Earth data layers  
 * set project projection to _EPSG:3857_ and activate on-the-fly CRS transformation in (File > Project Properties > CRS) and click _Apply_  
 * set OWS server extent (File > Project Properties > OWS server) and click _Apply_  
