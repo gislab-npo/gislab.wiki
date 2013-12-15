@@ -88,6 +88,10 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 `> vagrant halt` for stopping (halting) your GIS.lab server
 
 
+## Client machines launch
+* enable LAN PXE boot in BIOS
+* boot client machine from LAN
+
 
 ## Create Your first GIS project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
