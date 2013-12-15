@@ -87,7 +87,9 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 `> vagrant suspend` for suspending your GIS.lab server  
 `> vagrant halt` for stopping (halting) your GIS.lab server
 
-## Create Your firs GIS project
+
+
+## Create Your first GIS project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
 * copy example Natural Earth data to _~Share_ directory  
 
