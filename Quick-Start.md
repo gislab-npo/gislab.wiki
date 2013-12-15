@@ -55,7 +55,7 @@ or
 
 ### Install GIS.lab
 * navigate to directory where you have extracted GIS.lab package (you should already be there)
-* run installation command (it can take from 20 minutes to 2 hours)  
+* run installation command (it can take from 20 minutes to 2 hours). After few seconds choose option `eth0`  
 `$ vagrant up`
 
 ### Halt GIS.lab
