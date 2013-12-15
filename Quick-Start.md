@@ -61,7 +61,10 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 
 ### Install Vagrant Box
 * open Command Prompt window and run command  
- `> vagrant box add precise32 http://files.vagrantup.com/precise32.box`
+ `> vagrant box add precise32 http://files.vagrantup.com/precise32.box` (GIS.lab version 0.2)  
+* or  
+ `> vagrant box add precise32-canonical http://cloud-images.ubuntu.com/vagrant/precise/current/`  
+`precise-server-cloudimg-i386-vagrant-disk1.box` (GIS.lab versions > 0.2)
 
 ### Download GIS.lab
 * download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
