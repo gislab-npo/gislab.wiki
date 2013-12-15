@@ -93,7 +93,7 @@ Note: All lines beginning with '>' (greater than) character are commands that mu
 * boot client machine from LAN
 
 
-## Create Your first GIS project
+## GIS project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
 * copy example Natural Earth data to _~Share_ directory  
 
