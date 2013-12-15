@@ -8,4 +8,4 @@ Create new virtual machine in VirtualBox (Machine > New) with following configur
 * configure boot order to boot only from network (and enable IO APIC) (Settings > System)
 * configure network adapter in bridged mode; make sure you select the PCnet-FAST III (Am79C973) as the adaptor type; allow promiscuous mode for all (Settings > Network)
 
-![VirtualBox client](images/vb-client-qgis.jpg)
+![VirtualBox client](images/gislab-vb-client-qgis.jpg)
