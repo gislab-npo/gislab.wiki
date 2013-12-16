@@ -90,4 +90,4 @@ or
 
 ### Publish project on web with WebGIS
 * open Your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
-
+![WebGIS](images/quick-start/gis-project/18_WebGIS.png)
