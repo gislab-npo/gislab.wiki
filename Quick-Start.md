@@ -1,5 +1,11 @@
 WARNING: THIS IS A WORK IN PROGRESS !
 
+**BIG FAT WARNING:** Server installed to virtual machine contains its own DHCP server. DHCP server access is restricted by MAC addresses when GISLAB_UNKNOWN_MAC_POLICY=deny. Do not change this configuration when you are connecting to Your corporate LAN and always consult it with Your sysadmin.  
+You are absolutely safe to install with GISLAB_UNKNOWN_MAC_POLICY=allow on machine without ethernet connection to any existing LAN.
+
+Installation will NOT modify anything on Your host machine. Every operation is done inside of virtual.
+
+
 ## Software requirements
 * VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
