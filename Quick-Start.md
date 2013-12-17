@@ -68,7 +68,7 @@ on Windows
 * run installation command. It can take to run from 20 minutes to 2 hours. If your computer contains multiple network adapters,
 you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')  
 `$ vagrant up`
-
+![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
 
 ### Halt GIS.lab
 * run halt command  
