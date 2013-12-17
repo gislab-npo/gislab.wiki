@@ -47,6 +47,9 @@ On Windows you can open Command Prompt in chosen directory via _Shift + RightMou
 `$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
 or  
 `$ vagrant box add precise32-canonical \`
+`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
+for Windows only  
+`$ vagrant box add precise32-canonical`
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
 
 ### Download GIS.lab
