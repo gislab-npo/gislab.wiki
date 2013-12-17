@@ -46,9 +46,10 @@ On Windows you can open Command Prompt in chosen directory via _Shift + RightMou
 * run command to download base operating system image  
 `$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
 or  
+on Linux
 `$ vagrant box add precise32-canonical \`
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
-for Windows only  
+on Windows  
 `$ vagrant box add precise32-canonical`
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
 
@@ -64,9 +65,10 @@ for Windows only
 
 ### Install GIS.lab
 * navigate to directory where you have extracted GIS.lab package (you should already be there)
-* run installation command (it can take from 20 minutes to 2 hours)
-* after few seconds choose option `eth0` (for Linux only)  
+* run installation command. It can take to run from 20 minutes to 2 hours. If your computer contains multiple network adapters,
+you will be asked to choose one. Select one corresponding to wired network (on Linux it is usually 'eth0')  
 `$ vagrant up`
+
 
 ### Halt GIS.lab
 * run halt command  
