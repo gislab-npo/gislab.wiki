@@ -61,7 +61,8 @@ on Windows
 * move to directory where You have extracted GIS.lab package
 * open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit on Linux or Notepad, Notepad++ on Windows)
 * add client computers MAC address to GISLAB_CLIENTS_ALLOWED (recommended)
-* or set GISLAB_UNKNOWN_MAC_POLICY=allow
+* or set GISLAB_UNKNOWN_MAC_POLICY=allow  
+![config.cfg - Linux](images/quick-start/installation/config.cfg.png)
 
 ### Install GIS.lab
 * navigate to directory where you have extracted GIS.lab package (you should already be there)
