@@ -46,7 +46,7 @@ On Windows you can open Command Prompt in chosen directory via _Shift + RightMou
 * run command to download base operating system image  
 `$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
 or  
-on Linux
+on Linux  
 `$ vagrant box add precise32-canonical \`
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
 on Windows  
