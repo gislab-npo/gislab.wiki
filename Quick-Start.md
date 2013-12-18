@@ -1,9 +1,9 @@
 WARNING: THIS IS A WORK IN PROGRESS !
 
-**BIG FAT WARNING:** Server installed to virtual machine contains its own DHCP server. DHCP server access is restricted by MAC addresses when GISLAB_UNKNOWN_MAC_POLICY=deny. Do not change this configuration when you are connecting to Your corporate LAN and always consult it with Your sysadmin.  
+**BIG FAT WARNING:** Server installed to virtual machine contains its own DHCP server. DHCP server access is restricted by MAC addresses when GISLAB_UNKNOWN_MAC_POLICY=deny. Do not change this configuration when you are connecting to your corporate LAN and always consult it with your sysadmin.  
 You are absolutely safe to install with GISLAB_UNKNOWN_MAC_POLICY=allow on machine without ethernet connection to any existing LAN.
 
-Installation will NOT modify anything on Your host machine. Every operation is done inside of virtual.
+Installation will NOT modify anything on your host machine. Every operation is done inside of virtual.
 
 
 ## Software requirements
@@ -55,10 +55,10 @@ on Windows
 
 ### Download GIS.lab
 * download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
-* unpack GIS.lab package in Your home directory
+* unpack GIS.lab package in your home directory
 
 ### Configure GIS.lab
-* move to directory where You have extracted GIS.lab package
+* move to directory where you have extracted GIS.lab package
 * open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit on Linux or Notepad, Notepad++ on Windows)
 * add client computers MAC address to GISLAB_CLIENTS_ALLOWED (recommended)
 * or set GISLAB_UNKNOWN_MAC_POLICY=allow  
@@ -70,10 +70,6 @@ on Windows
 you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 `$ vagrant up`  
 ![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
-
-### Halt GIS.lab
-* run halt command  
-`$ vagrant halt`
 
 
 ## Client machines launch
@@ -96,5 +92,14 @@ you will be asked to choose one. Select one corresponding to your wired network 
 * finally save project again (Project > Save)
 
 ### Publish project on web with WebGIS
-* open Your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
+* open your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
 ![WebGIS](images/quick-start/gis-project/18_WebGIS.png)
+
+### Shutting down client machine
+* once you are done with your work, log out from client machine and choose _Shut down_ in _Preferences_ menu at login screen
+
+
+## Shutting down GIS.lab
+* to shut down whole GIS.lab server run halt command, which will take server virtual machine to _power off_ state. You will be able to turn it on again
+by running _$vagrant up_ command. Make sure that you shut down GIS.lab server before shutting down your host machine.  
+`$ vagrant halt`
