@@ -106,7 +106,7 @@ you will be asked to choose one. Select one corresponding to your wired network 
 ![CRS1](images/quick-start/gis-project/11_Project_properties_CRS_filter.png)  
 ![CRS-view](images/quick-start/gis-project/12_project_WGS.png)   
 
-* set OWS server extent (Project > Project Properties > OWS server > Advertised extent > Use Current Canvas Extent) and click _Apply_  (you can set-up optional "Service Capabilities" for title of OWS server)
+* set OWS server extent (Project > Project Properties > OWS server > Advertised extent > Use Current Canvas Extent) and click _Apply_    (you can set-up optional "Service Capabilities" for title of OWS server)
 ![OWS1](images/quick-start/gis-project/13_Project_properties_OWS.png)    
 ![OWS2](images/quick-start/gis-project/14_Project_properties_OWS_capabilities.png)   
 ![OWS3](images/quick-start/gis-project/15_Project_properties_OWS_adv_extent.png)    
