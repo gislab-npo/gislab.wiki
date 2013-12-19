@@ -81,17 +81,41 @@ you will be asked to choose one. Select one corresponding to your wired network 
 
 ## GIS project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
-* copy example Natural Earth data from _~/Repository_ directory to _~/Share/lab1_ directory  
+* copy example Natural Earth data from _~/Repository_ directory to _~/Share/lab1_ directory    
+![copy_data](images/quick-start/gis-project/01c_copy_data.png)  
 
 ### Create GIS project
-* launch 'GIS Project and Data Processing' application (QGIS) (GIS.lab > GIS Project and Data Processing)
-* save empty project as _~Share/lab1/first.qgs_ (Project > Save as)
-* add new SpatiaLite layers database connection (Layer > Add SpatiaLite Layer > New) and choose Natural Earth database in _~/Share/lab1/natural-earth/natural-earth.sqlite_
-* load previously connected Natural Earth layers (Layer > Add SpatiaLite Layer > Connect) and select required layers (CTRL + left mouse click)
-* set project projection to _EPSG:3857_ and activate on-the-fly CRS transformation in (Project > Project Properties > CRS) and click _Apply_  
-* set OWS server extent (Project > Project Properties > OWS server > Advertised extent > Use Current Canvas Extent) and click _Apply_ 
-* for better performance limit number of supported CRSs to _EPSG: 4326_ and _EPSG:3857_ (Project > Project Properties > OWS server > CRS restrictions > Used) and click _Apply_  
-* finally save project again (Project > Save)
+* launch 'GIS Project and Data Processing' application (QGIS) (GIS.lab > GIS Project and Data Processing)  
+![Qgis](images/quick-start/gis-project/02_path_GisProject.png)  
+
+* save empty project as _~Share/lab1/first.qgs_ (Project > Save as)  
+![Save1](images/quick-start/gis-project/03_Save_as.png)  
+![Save2](images/quick-start/gis-project/04_Save_as2.png)   
+
+* add new SpatiaLite layers database connection (Layer > Add SpatiaLite Layer > New) and choose Natural Earth database in _~/Share/lab1/natural-earth/natural-earth.sqlite_  
+![Add1](images/quick-start/gis-project/05_Add_data.png)    
+![Add2](images/quick-start/gis-project/06_Add_data2.png)    
+ 
+* load previously connected Natural Earth layers (Layer > Add SpatiaLite Layer > Connect) and select required layers (CTRL + left mouse click)  
+![Add3](images/quick-start/gis-project/07_Add_data3.png)   
+![View](images/quick-start/gis-project/08_Loading_data.png)   
+
+* set project projection to _EPSG:3857_ and activate on-the-fly CRS transformation in (Project > Project Properties > CRS) and click _Apply_    
+![Properties](images/quick-start/gis-project/09_Project_properties.png)    
+![CRS1](images/quick-start/gis-project/10_Project_properties_CRS.png)  
+![CRS1](images/quick-start/gis-project/11_Project_properties_CRS_filter.png)  
+![CRS-view](images/quick-start/gis-project/12_project_WGS.png)   
+
+* set OWS server extent (Project > Project Properties > OWS server > Advertised extent > Use Current Canvas Extent) and click _Apply_  (you can set-up optional "Service Capabilities" for title of OWS server)
+![OWS1](images/quick-start/gis-project/13_Project_properties_OWS.png)    
+![OWS2](images/quick-start/gis-project/14_Project_properties_OWS_capabilities.png)   
+![OWS3](images/quick-start/gis-project/15_Project_properties_OWS_adv_extent.png)    
+
+* for better performance limit number of supported CRSs to _EPSG: 4326_ and _EPSG:3857_ (Project > Project Properties > OWS server > CRS restrictions > Used) and click _Apply_    
+![OWS4](images/quick-start/gis-project/16_Project_properties_OWS_CRS_restrictions.png)    
+
+* finally save project again (Project > Save)  
+![Save_project](images/quick-start/gis-project/17_Project_save.png)
 
 ### Publish project on web with WebGIS
 * open your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
