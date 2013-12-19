@@ -52,6 +52,8 @@ on Linux
 on Windows  
 `$ vagrant box add precise32-canonical`
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
+![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)  
+![RightClick and Paste command from here](images/quick-start/installation/cmd04_crop.png)  
 
 ### Download GIS.lab
 * download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
