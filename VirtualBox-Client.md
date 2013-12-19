@@ -1,3 +1,5 @@
+_Added in version 0.3._
+
 Since GIS.lab 0.3 (currently under development) there is a full support for launching GIS.lab client in VirtualBox. This feature is very useful when you do not want to switch your machine to GIS.lab client system and still want to use GIS.lab. VirtualBox client is provided for Windows, Linux or Mac OSX operating systems.
 
 ## Installation
