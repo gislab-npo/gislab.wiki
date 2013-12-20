@@ -23,3 +23,7 @@ Welcome to GIS.lab project!
 * QGIS - http://www.qgis.org/
 * GRASS GIS - http://grass.osgeo.org/
 * and many more nice open source projects
+
+## Authors
+* Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
+* Marcel Dancak, GISTA s.r.o., marcel.dancak@gista.sk
