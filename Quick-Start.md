@@ -57,11 +57,11 @@ http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i
 ```
 (versions > 0.2)  
 
-**Note:** remove backslash character _(\)_ on Windows. On Linux, backslash character is used to split long commands for better readability.
+**Note:** remove backslash character _(\\)_ on Windows. On Linux, backslash character is used to split long commands for better readability.
 
 
 ### Download GIS.lab
-* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases
+* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases/latest
 * unpack GIS.lab package in your home directory
 
 ### Configure GIS.lab
