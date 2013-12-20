@@ -12,7 +12,7 @@ On Linux, open terminal window in _Accessories > Terminal Emulator_ menu.
 ![Terminal window on Linux](images/quick-start/installation/terminal-window-linux.png)
 
 On Windows, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_ menu.  
-You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.
+You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.  
 ![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)
 
 
