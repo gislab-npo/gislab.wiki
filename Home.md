@@ -9,6 +9,10 @@ Welcome to GIS.lab project!
 * [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
 * [Other](wiki/Other) - uncategorized other information
 
+## Authors
+* Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
+* Marcel Dancak, GISTA s.r.o., marcel.dancak@gista.sk
+
 ## Credits
 * VirtualBox - https://www.virtualbox.org/
 * XUBUNTU Linux - http://xubuntu.org/
@@ -23,7 +27,3 @@ Welcome to GIS.lab project!
 * QGIS - http://www.qgis.org/
 * GRASS GIS - http://grass.osgeo.org/
 * and many more nice open source projects
-
-## Authors
-* Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
-* Marcel Dancak, GISTA s.r.o., marcel.dancak@gista.sk
