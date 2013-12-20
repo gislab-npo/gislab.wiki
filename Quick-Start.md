@@ -74,8 +74,8 @@ http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i
 
 ### Install GIS.lab
 * navigate to directory where you have extracted GIS.lab package (you should already be there)
-* run installation command. It can take to run from 20 minutes to 2 hours. If your computer contains multiple network adapters,
-you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
+* run installation command. It can take to run from 20 minutes to few hours, depending on machine and Internet speed.  
+If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 `$ vagrant up`  
 ![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
 
