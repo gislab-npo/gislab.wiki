@@ -8,3 +8,18 @@ Welcome to GIS.lab project!
 * [Plugins](wiki/Plugins) - instructions to extending or customization   
 * [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
 * [README.md](https://github.com/imincik/gis-lab/blob/master/README.md) - README file from GIS.lab sources, you can find some extra information here (currently in process to move to wiki)
+
+## Credits
+* VirtualBox - https://www.virtualbox.org/
+* XUBUNTU Linux - http://xubuntu.org/
+* Vagrant - http://docs.vagrantup.com/
+* LTSP - http://www.ltsp.org/
+* GDAL - http://www.gdal.org/
+* GEOS - http://geos.osgeo.org/
+* PostgreSQL - http://www.postgresql.org/
+* PgAdmin - http://www.pgadmin.org/
+* PostGIS - http://postgis.net/
+* SpatiaLite - http://www.gaia-gis.it/gaia-sins/
+* QGIS - http://www.qgis.org/
+* GRASS GIS - http://grass.osgeo.org/
+* and many more nice open source projects
