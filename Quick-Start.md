@@ -8,10 +8,10 @@ Installation will NOT modify anything on your host machine. Every operation is d
 
 All lines beginning with '$' (dollar) character are shell commands which must be run in command window. In most cases you can copy and paste commands from this page, but sometimes you will need to modify them little bit to suite to your conditions.  
 
-On Linux, open terminal window in _Accessories > Terminal Emulator_ menu.  
+**On Linux**, open terminal window in _Accessories > Terminal Emulator_ menu.  
 ![Terminal window on Linux](images/quick-start/installation/terminal-window-linux.png)
 
-On Windows, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_ menu.  
+**On Windows**, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_ menu.  
 You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.  
 ![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)
 
@@ -20,10 +20,10 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
 
-## Installation under Linux, Windows 
+## Installation under Linux and Windows 
 * in our case Xubuntu 12.04.2 LTS and Windows 7
 
-### Install VirtualBox (Linux)
+### Install VirtualBox on Linux
 * add VirtualBox repository’s key  
 `$ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
 * add VirtualBox repository to system  
@@ -31,32 +31,33 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * install VirtualBox  
 `$ sudo apt-get update && sudo apt-get install virtualbox-4.3`
 
-### Install VirtualBox (Windows)
+### Install VirtualBox on Windows
 * download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
 * install VirtualBox by running the installer wizard using default settings
 
 
-### Install Vagrant (Linux)
+### Install Vagrant on Linux
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
 `$ sudo dpkg -i ~/Downloads/vagrant-1.4.0-x86-64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
 
-### Install Vagrant (Windows)
+### Install Vagrant on Windows
 * download Vagrant from http://www.vagrantup.com/downloads.html (Windows Universal version)
 * install Vagrant by running the installer wizard using default settings
 * after installation you will be asked to restart your PC
 
-### Install Vagrant Box
+### Install Vagrant Box on Linux and Windows
 * run command to download base operating system image  
 `$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
 or  
-on Linux  
-`$ vagrant box add precise32-canonical \`
-`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
-on Windows  
-`$ vagrant box add precise32-canonical`
-`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
+```
+$ vagrant box add precise32-canonical \
+http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
+```
+(versions > 0.2)  
+
+**Note:** remove backslash character _(\)_ on Windows. On Linux, backslash character is used to split long commands for better readability.
 
 
 ### Download GIS.lab
