@@ -81,6 +81,7 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## Client machines launch
+* connect client machines via gigabit switch and cable (CAT 5e or higher)
 * enable LAN PXE boot in BIOS
 * boot client machine from LAN
 
