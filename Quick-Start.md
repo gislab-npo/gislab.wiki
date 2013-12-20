@@ -5,6 +5,16 @@ You are absolutely safe to install with GISLAB_UNKNOWN_MAC_POLICY=allow on machi
 
 Installation will NOT modify anything on your host machine. Every operation is done inside of virtual.
 
+## Notes
+All lines beginning with '$' (dollar) character are shell commands which must be run in command window. In most cases you can copy and paste commands from this page, but sometimes you will need to modify them little bit to suite to your conditions.  
+
+On Linux, open terminal in _Accessories > Terminal Emulator_.  
+![Terminal window on Linux](images/quick-start/installation/terminal-window-linux.png)
+
+On Windows, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_.  
+On Windows you can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.
+![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)
+
 
 ## Software requirements
 * VirtualBox (in our case ver. 4.3)
@@ -12,11 +22,6 @@ Installation will NOT modify anything on your host machine. Every operation is d
 
 ## Installation under Linux, Windows 
 * in our case Xubuntu 12.04.2 LTS and Windows 7
-
-Note:  
-All lines beginning with '$' (dollar) character are shell commands which must be run in terminal window (_Accessories > Terminal Emulator_) on Linux and in Command Prompt window (_Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_) on Windows.  
-
-On Windows you can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space there and choose _'Open command window here'_
 
 ### Install VirtualBox (Linux)
 * add VirtualBox repository’s key  
@@ -51,8 +56,7 @@ on Linux
 `http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
 on Windows  
 `$ vagrant box add precise32-canonical`
-`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)
-![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)  
+`http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box` (versions > 0.2)  
 ![RightClick and Paste command from here](images/quick-start/installation/cmd04_crop.png)  
 
 ### Download GIS.lab
