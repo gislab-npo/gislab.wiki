@@ -1,5 +1,3 @@
-WARNING: THIS IS A WORK IN PROGRESS !
-
 **BIG FAT WARNING:** Server installed to virtual machine contains its own DHCP server. DHCP server access is restricted by MAC addresses when GISLAB_UNKNOWN_MAC_POLICY=deny. Do not change this configuration when you are connecting to your corporate LAN and always consult it with your sysadmin.  
 You are absolutely safe to install with GISLAB_UNKNOWN_MAC_POLICY=allow on machine without ethernet connection to any existing LAN.
 
