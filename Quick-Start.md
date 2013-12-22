@@ -27,7 +27,7 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.1)
 
-## Installation under Linux and Windows 
+## Installation on Linux and Windows 
 * in our case Xubuntu 12.04.2 LTS and Windows 7
 
 ### Install VirtualBox on Linux
