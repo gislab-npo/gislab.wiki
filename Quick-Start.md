@@ -44,9 +44,11 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 
 
 ### Install Vagrant on Linux
+* remove previously downloaded Vagrant packages
+`$ rm -vf ~/Downloads/vagrant_*.deb`  
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
-`$ sudo dpkg -i ~/Downloads/vagrant-1.4.1-x86-64.deb` (replace with your filename)  
+`$ sudo dpkg -i ~/Downloads/vagrant_*.deb`  
 `$ sudo apt-get -f install`
 
 ### Install Vagrant on Windows
