@@ -80,14 +80,14 @@ http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i
 ### Configure GIS.lab
 * move to directory where you have extracted GIS.lab package
 * open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit on Linux or Notepad, Notepad++ on Windows)
-* add client computers MAC address to GISLAB_CLIENTS_ALLOWED (recommended)  
-  or  
-  set GISLAB_UNKNOWN_MAC_POLICY=allow  
-![config.cfg - Linux](images/quick-start/installation/config.cfg.png)
+* add client machines MAC addresses to GISLAB_CLIENTS_ALLOWED (recommended)  
+![config.cfg - Linux](images/quick-start/installation/config.cfg.png)  
+or  
+set GISLAB_UNKNOWN_MAC_POLICY=allow to allow all MACs (see warning at a top of this page)  
 
 ### Install GIS.lab
-* navigate to directory where you have extracted GIS.lab package (you should already be there)
-* run installation command. It can take to run from 20 minutes to few hours, depending on machine and Internet speed.  
+* move to directory where you have extracted GIS.lab package (you should already be there)
+* run installation command. It can take to run from 20 minutes to few hours, depending on your machine and Internet speed.  
 If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 `$ vagrant up`  
 ![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
