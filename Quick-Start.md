@@ -58,20 +58,24 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 
 ### Install Vagrant Box on Linux and Windows
 * run command to download base operating system image  
-`$ vagrant box add precise32 http://files.vagrantup.com/precise32.box` (version 0.2)  
-or  
+
+for GIS.lab version 0.2  
+```
+$ vagrant box add precise32 http://files.vagrantup.com/precise32.box
+```
+
+for GIS.lab version > 0.2  
 ```
 $ vagrant box add precise32-canonical \
 http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
 ```
-(versions > 0.2)  
 
 **Note:** remove backslash character _(\\)_ on Windows. On Linux, backslash character is used to split long commands for better readability.
 
 
 ### Download GIS.lab
 * download latest GIS.lab package from https://github.com/imincik/gis-lab/releases/latest
-* unpack GIS.lab package in your home directory
+* unpack GIS.lab package in your working directory
 
 ### Configure GIS.lab
 * move to directory where you have extracted GIS.lab package
