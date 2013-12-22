@@ -16,6 +16,13 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 ![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)
 
 
+## Terminology
+* host machine - main machine where Vagrant, VirtualBox and GIS.lab package is installed
+* GIS.lab server - GIS.lab server environment which runs as virtualized system on _host machine_
+* client machine - machine which runs GIS.lab client system launched from LAN
+* GIS.lab client - GIS.lab client environment which runs on _client machine_
+
+
 ## Software requirements
 * VirtualBox (in our case ver. 4.3)
 * Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
@@ -81,9 +88,10 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## Client machines launch
-* connect client machines via gigabit switch and cable (CAT 5e or higher)
-* enable LAN PXE boot in BIOS
-* boot client machine from LAN
+* connect host machine (GIS.lab server) and client machines via gigabit switch and cable (CAT 5e or higher)  
+* on client machines enable LAN PXE boot in BIOS. Often you can find this option under _Network Boot_ or _Boot Services_. On newer computers you
+often must enable _Legacy Boot_.  
+* boot client machines from LAN. Often you can launch LAN boot by pressing F12 key at machine start.
 
 
 ## GIS project
