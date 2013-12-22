@@ -25,7 +25,7 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 
 ## Software requirements
 * VirtualBox (in our case ver. 4.3)
-* Vagrant 1.3.3 or higher (in our case ver. 1.4.0)
+* Vagrant 1.3.3 or higher (in our case ver. 1.4.1)
 
 ## Installation under Linux and Windows 
 * in our case Xubuntu 12.04.2 LTS and Windows 7
@@ -46,7 +46,7 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 ### Install Vagrant on Linux
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
-`$ sudo dpkg -i ~/Downloads/vagrant-1.4.0-x86-64.deb` (replace with your filename)  
+`$ sudo dpkg -i ~/Downloads/vagrant-1.4.1-x86-64.deb` (replace with your filename)  
 `$ sudo apt-get -f install`
 
 ### Install Vagrant on Windows
