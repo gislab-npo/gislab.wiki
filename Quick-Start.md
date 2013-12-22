@@ -44,7 +44,7 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 
 
 ### Install Vagrant on Linux
-* remove previously downloaded Vagrant packages
+* remove previously downloaded Vagrant packages  
 `$ rm -vf ~/Downloads/vagrant_*.deb`  
 * download Vagrant from http://www.vagrantup.com/downloads.html
 * install package  
