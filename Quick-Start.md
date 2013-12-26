@@ -95,12 +95,12 @@ If your machine contains multiple network adapters, you will be asked to choose 
 * boot client machines from LAN. On most computers you can launch LAN boot by pressing F12 key at start.
 
 
-## GIS project
+## GIS.lab project
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
 * copy example Natural Earth data from _~/Repository_ directory to _~/Share/lab1_ directory    
 ![copy_data](images/quick-start/gis-project/01c_copy_data.png)  
 
-### Create GIS project
+### Create project
 * launch 'GIS Project and Data Processing' application (QGIS) (GIS.lab > GIS Project and Data Processing)  
 ![Qgis](images/quick-start/gis-project/02_path_GisProject.png)  
 
@@ -133,15 +133,12 @@ If your machine contains multiple network adapters, you will be asked to choose 
 * finally save project again (Project > Save)  
 ![Save_project](images/quick-start/gis-project/17_Project_save.png)
 
-### Publish project on web with WebGIS
+### Publish project with WebGIS
 * open your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
 ![WebGIS](images/quick-start/gis-project/18_WebGIS.png)
 
-### Shutting down client machine
+### Shut down
 * once you are done with your work, log out from client machine and choose _Shut down_ in _Preferences_ menu at login screen
-
-
-## Shutting down GIS.lab
-* to shut down whole GIS.lab server run halt command, which will take server virtual machine to _power off_ state. You will be able to turn it on again
-by running _$vagrant up_ command. Make sure that you shut down GIS.lab server before shutting down your host machine.  
+* to shut down whole GIS.lab server run _$ vagrant halt_ command, which will take server virtual machine to _power off_ state.
+Make sure that all client machines are off before running this command. You will be able to turn it on again by running _$ vagrant up_ command.
 `$ vagrant halt`
