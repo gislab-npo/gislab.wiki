@@ -21,12 +21,11 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * GIS.lab client - GIS.lab client environment which runs on _client machine_
 
 
-## Software requirements
-* VirtualBox (in our case ver. 4.3)
-* Vagrant 1.3.3 or higher (in our case ver. 1.4.1)
-
 ## Installation on Linux and Windows 
-* in our case Xubuntu 12.04.2 LTS and Windows 7
+### Software requirements
+* host machine with working Linux, Windows or Mac OSX operating system (in our case Xubuntu 12.04.2 LTS and Windows 7)  
+* VirtualBox (in our case ver. 4.3)  
+* Vagrant 1.3.3 or higher (in our case ver. 1.4.1)  
 
 ### Install VirtualBox on Linux
 * add VirtualBox repository’s key  
@@ -39,7 +38,6 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 ### Install VirtualBox on Windows
 * download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
 * install VirtualBox by running the installer wizard using default settings
-
 
 ### Install Vagrant on Linux
 * remove previously downloaded Vagrant packages  
