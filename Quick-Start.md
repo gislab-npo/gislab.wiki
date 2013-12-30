@@ -96,7 +96,8 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## GIS.lab project
-**This tutorial is made for user _'lab1'_. If you choose another user, use your name _(etc. lab2, lab3, ...)_ in all steps.**
+**Following steps are created from the perspective of user _'lab1'_. If you choose to use another user account, replace string _lab1_ with your user name in all steps.**
+
 * log in to GIS.lab client machine using pre-installed _'lab1'_ account with password _'lab'_  
 * copy example Natural Earth data from _~/Repository_ directory to _~/Share/lab1_ directory    
 ![copy_data](images/quick-start/gis-project/01c_copy_data.png)  
