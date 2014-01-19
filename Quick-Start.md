@@ -53,14 +53,14 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * after installation you will be asked to restart your PC
 
 ### Install Vagrant Box on Linux and Windows
-* run command to download base operating system image (you can run this command from whatever directory)
+* run command to download base operating system image (you can run this command from whatever directory)  
 
-for GIS.lab version 0.2  
+for GIS.lab version 0.2.x  
 ```
 $ vagrant box add precise32 http://files.vagrantup.com/precise32.box
 ```
 
-for GIS.lab version > 0.2  
+for GIS.lab version > 0.2.x  
 ```
 $ vagrant box add precise32-canonical \
 http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
