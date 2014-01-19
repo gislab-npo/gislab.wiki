@@ -53,7 +53,7 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * after installation you will be asked to restart your PC
 
 ### Install Vagrant Box on Linux and Windows
-* run command to download base operating system image  
+* run command to download base operating system image (you can run this command from whatever directory)
 
 for GIS.lab version 0.2  
 ```
