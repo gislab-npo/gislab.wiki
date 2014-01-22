@@ -19,3 +19,7 @@ Configure network adapter in bridged mode, make sure you select the PCnet-FAST I
 
 Enjoy  
 ![VirtualBox client](images/virtualbox-client/gislab-vb-client-qgis.jpg)
+
+## Additional configuration
+To set custom client display resolution run following command on host machine  
+`$ VBoxManage controlvm "GIS.lab client" setvideomodehint <xresolution> <yresolution> 32`
