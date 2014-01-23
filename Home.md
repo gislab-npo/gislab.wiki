@@ -14,6 +14,9 @@ Welcome to GIS.lab project!
 * Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
 * Marcel Dancak, GISTA s.r.o., marcel.dancak@gista.sk
 
+## Sponsors
+* GISTA s.r.o., www.gista.sk 
+
 ## Credits
 * VirtualBox - https://www.virtualbox.org/
 * XUBUNTU Linux - http://xubuntu.org/
