@@ -8,7 +8,9 @@ Welcome to GIS.lab project!
 * [GIS Development Support](wiki/GIS-Development-Support) - instructions to enable GIS development support 
 * [Plugins](wiki/Plugins) - instructions to extending or customization   
 * [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
-* [Other](wiki/Other) - uncategorized other information
+* [Other](wiki/Other) - uncategorized other information  
+
+* [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
 ## Authors
 * Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
