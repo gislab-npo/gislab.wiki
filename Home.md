@@ -27,4 +27,4 @@ Welcome to GIS.lab project!
 * SpatiaLite - http://www.gaia-gis.it/gaia-sins/
 * QGIS - http://www.qgis.org/
 * GRASS GIS - http://grass.osgeo.org/
-* and many more nice open source projects
+* and hundreds other Open Source libraries and server technologies
