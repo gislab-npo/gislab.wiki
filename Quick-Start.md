@@ -90,7 +90,7 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## Client machines launch
-It is possible to launch GIS.lab client in two modes - [Physical client](wiki/Physical-Client) or [VirtualBox client](wiki/VirtualBox-Client) mode.
+It is possible to launch GIS.lab client in two modes - [Physical client](Physical-Client) or [VirtualBox client](VirtualBox-Client) mode.
 
 
 ## GIS.lab project
