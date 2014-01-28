@@ -90,9 +90,7 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## Client machines launch
-* connect host machine (GIS.lab server) and client machines via gigabit switch and cable (CAT 5e or higher)  
-* on client machines enable LAN PXE boot in BIOS. Often you can find this option under _Network Boot_ or _Boot Services_. On newer computers you have to enable _Legacy Mode_.  
-* boot client machines from LAN. On most computers you can launch LAN boot by pressing F12 key at start.
+It is possible to launch GIS.lab client in two modes - [Physical client](wiki/Physical-Client) or [VirtualBox client](wiki/VirtualBox-Client) mode.
 
 
 ## GIS.lab project
