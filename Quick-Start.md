@@ -55,12 +55,6 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 ### Install Vagrant Box on Linux and Windows
 * run command to download base operating system image (you can run this command from whatever directory)  
 
-for GIS.lab version 0.2.x  
-```
-$ vagrant box add precise32 http://files.vagrantup.com/precise32.box
-```
-
-for GIS.lab version > 0.2.x  
 ```
 $ vagrant box add precise32-canonical \
 http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
@@ -134,8 +128,11 @@ It is possible to launch GIS.lab client in two modes - [Physical client](Physica
 ![Save_project](images/quick-start/gis-project/17_Project_save.png)
 
 ### Publish project with WebGIS
-* open your project in Firefox web browser by choosing URL _http://web.gis.lab/?project=lab1/first.qgs_
-![WebGIS](images/quick-start/gis-project/18_WebGIS.png)
+* publish your project by clicking on WebGIS icon and pressing 'Publish' button in dialog window
+![WebGIS](images/quick-start/gis-project/18_Project_publish.png)
+
+* enjoy WebGIS application
+![WebGIS](images/quick-start/gis-project/19_WebGIS.png)
 
 ### Shut down
 * once you are done with your work, log out from client machine and choose _Shut down_ in _Preferences_ menu at login screen
