@@ -11,7 +11,7 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 
 **On Windows**, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_ menu.  
 You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.  
-![RightClick and Paste command from here](images/quick-start/installation/cmd03_crop.png)
+![RightClick and Paste command from here](images/quick-start/installation/cmd_windows.png)
 
 
 ## Terminology
