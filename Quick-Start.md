@@ -32,10 +32,10 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 `$ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
 * add VirtualBox repository to system  
 `$ sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian precise contrib" >> /etc/apt/sources.list'`
-* install Dynamic Kernel Module Support Framework
-`$ sudo apt-get install dkms`
+* install Dynamic Kernel Module Support Framework  
+`$ sudo apt-get update && sudo apt-get install dkms`
 * install VirtualBox  
-`$ sudo apt-get update && sudo apt-get install virtualbox-4.3`
+`$ sudo apt-get install virtualbox-4.3`
 
 ### Install VirtualBox on Windows
 * download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
