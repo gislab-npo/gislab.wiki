@@ -86,7 +86,11 @@ If your machine contains multiple network adapters, you will be asked to choose 
 
 
 ## Client machines launch
-It is possible to launch GIS.lab client in two modes - [Physical client](Physical-Client) or [VirtualBox client](VirtualBox-Client) mode.
+It is possible to launch GIS.lab client in two modes - [Physical client](Physical-Client) or [VirtualBox client](VirtualBox-Client) mode.  
+If you do not changed value of _GISLAB_UNKNOWN_MAC_POLICY_ in configuration file config.cfg to _allow_, you need to allow each client machine MAC address in _GISLAB_CLIENTS_ALLOWED_ configuration variable.  
+If you do not know MAC addresses of client machines, good way to collect them, is to simply try to boot them from GIS.lab server and than run following command to get list of denied MAC addresses on server.  
+`$ vagrant ssh -c "sudo grep -e 'DHCPDISCOVER.*no free leases' /var/log/syslog"`
+Add those addresses to _GISLAB_CLIENTS_ALLOWED_ configuration and do not forget to run `$ vagrant ssh -c "sudo gislab-clients-allowed"` to load them.  
 
 
 ## GIS.lab project
