@@ -1,6 +1,6 @@
 We welcome anybody ho wants to contribute to GIS.lab project. The only one requirement is that You really want to. Any contribution, even the smallest one, is valued.
 
-Here is our team structure and a list of skills and responsibilities. If You don not find Yourself in any of these teams and still want to help, please contact us and introduce Yourself. We are sure we will find a place for You.
+Here is our team structure and a list of skills and responsibilities. If You do not find Yourself in any of these teams and still want to help, please contact us and introduce Yourself. We are sure we will find a place for You.
 
 ### Project steering committee
 **responsibilities**: setting project road map, recruitment of other team members, management of
