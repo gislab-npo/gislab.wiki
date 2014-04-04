@@ -1,6 +1,6 @@
 Added in version 0.3.
 
-There is a possibility customize GIS.lab installation using plugin scripts placed in 'user/plugins/client',
+There is a possibility to customize GIS.lab installation using plugin scripts placed in 'user/plugins/client',
 'user/plugins/server' and 'user/plugins/account' directories. This files are automatically loaded at installation process.
 
 **Server plugin** can be whatever script with assigned executable permissions. It is executed after GIS.lab server installation, before user accounts creation.
