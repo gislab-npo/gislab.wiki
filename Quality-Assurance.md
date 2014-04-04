@@ -4,7 +4,7 @@ One of the most important responsibilities of QA team is to produce meaningful b
 If You have found a problem, please submit it as an Issue to GIS.lab [bug tracker](https://github.com/imincik/gis-lab/issues), assign _bug_ tag and provide as much information as possible about the situation when the problem happened and step-by-step instructions how to reproduce the problem. If some specific data is needed to reproduce a problem, please attach also small sample dataset too. Please report only one problem per one Issue. You can also assign Issue to particular person.
 
 ## QGIS
-If You want to report application crashes, please provide so called _traceback_ which will help a developer to locate a possible reason of Your problem. Follow this instructions:
+If You want to report application crashes, please provide so called _traceback_ which will help a developer to locate a possible reason of Your problem. Follow these instructions:
 * Open a Terminal window (Accessories > Terminal Emulator)
 * Start GDB by running command
 `gdb /usr/bin/qgis`
