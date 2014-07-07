@@ -1,4 +1,5 @@
-Welcome to GIS.lab project!
+Sorry, but this documentation is mostly outdated. We are working on up-to-date version. 
+
 
 * [Quick Start](wiki/Quick-Start) - detailed installation and first GIS project instructions  
 * [Commands](wiki/Commands) - GIS.lab commands list  
