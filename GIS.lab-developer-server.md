@@ -1,10 +1,10 @@
-IP: 192.168.1.253
+IP: 192.168.1.253  
 Hostname: gislab.gista.lan
 
 ### GISLAB_NETWORK ranges
 * 9: daily build
-* 151: production
-* 152: latest development version
+* 151: production (DNS: web.prod.gis.lab)
+* 152: latest development version (DNS: web.dev.gis.lab)
 
 ### GISLAB_NETWORK ranges reserved for developers
 * @imincik: 10-19
