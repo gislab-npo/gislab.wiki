@@ -14,3 +14,6 @@
 ### Organizations to cooperate with
 * OSGeo
 * SOIT.SK - Slovakia
+
+### Paid developers
+* freelancers from odesk.com 
