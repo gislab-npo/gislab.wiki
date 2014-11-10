@@ -13,7 +13,7 @@
 * Proprietary software users needs to evaluate alternative software in attractive and comfortable way to start thinking to migrate OS GIS
 
 ### Solution
-* System which can be deployed automatically or even work out-of-box
+* System (both server and desktop parts) which can be deployed automatically or even work out-of-box
 * Self-contained system working with no dependency on other technologies
 * Self-maintained system with minimal maintenance costs
 * Drop-in replacement of failed hardware
