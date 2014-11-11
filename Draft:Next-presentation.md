@@ -1,19 +1,23 @@
 ### Situation
 * Great demand for GIS technologies in every industry, including unusual ones
-* Great demand to solve problems in third-world using GIS technologies in hard conditions
+* Great demand to solve problems in third-world using GIS technologies in hard conditions with flaky or no Internet connection
 * GIS systems are very complex - formats, coordinate systems, databases, map servers, web, desktops
 
 ### Problem
-* Still complicated to install OS GIS software (OS, libs and their dependencies)
+* Still complicated to install OS GIS software (many operating systems, libs and their dependencies)
 * Expert knowledge and experience needed to build server services
+* Horizontal scailing is still a challenge
 * Real business wants to get integrated solutions, not a single app
-* Real business wants support and stability (bug fixing, training)
-* Maintenance of complex systems is expensive
-* Solving of these problems with web apps is nice idea, but not suitable for power users or scientists
+* Real business wants support and stability (long term support, bug fixing, training)
+* Solving all problems with web apps is nice idea, but not suitable for power users or scientists
+* Cloud technologies are definitely big step forward, but it is important to have full control of our technology and have possibility use cloud when needed
+* Maintenance of is always expensive
 * Proprietary software users needs to evaluate alternative software in attractive and comfortable way to start thinking to migrate OS GIS
 
 ### Solution
-* System (both server and desktop parts) which can be deployed automatically or even work out-of-box
+* System, where both server and desktop parts can be deployed automatically or even work out-of-box
+* Deployment in LAN, cloud or mobile
+* Automatic scaling up and down by adding and removing plain hardware
 * Self-contained system working with no dependency on other technologies
 * Self-maintained system with minimal maintenance costs
 * Drop-in replacement of failed hardware
