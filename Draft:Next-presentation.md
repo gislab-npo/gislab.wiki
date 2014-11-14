@@ -28,3 +28,4 @@
 * Supports rapid replacement of failed hardware 
 * Is build on top of proven OS GIS tools
 * Is extensible by using containers (Docker)
+* It is free
