@@ -25,6 +25,6 @@
 * Automatic scales up and down by adding and removing plain hardware
 * Is self-contained without any dependency on other technologies
 * Is self-maintained
-* Supports rapid replacement of hardware 
+* Supports rapid replacement of failed hardware 
 * Is build on top of proven OS GIS tools
 * Is extensible by using containers (Docker)
