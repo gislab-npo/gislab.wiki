@@ -22,6 +22,7 @@
 * Server hardware can fit in to pocket
 * Can be deployed in LAN or cloud
 * Has a mobile GIS client
+* Doesn't require Internet connection to run
 * Automatic scales up and down by adding and removing plain hardware
 * Is self-contained without any dependency on other technologies
 * Is self-maintained
