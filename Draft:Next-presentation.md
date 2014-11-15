@@ -4,11 +4,13 @@
 * GIS systems are very complex - formats, coordinate systems, databases, map servers, web, desktops
 
 ### Problem
-* Typical GIS project starts somewhere with raw data processing or capturing and ends with building sophisticated web mapping application which is usually very complex task   
+* Typical GIS project starts somewhere with raw data processing or capturing and ends with building sophisticated web mapping application which is usually very complex task and it requires usage o multiple tools 
 * It is still complicated even to install and configure some OS GIS software (mostly server software)
+* Inconsistent behavior of multiple tools needed to solve ONE problem
+* Bugs in OS software are often fixed in NEXT version which is introducing another bugs - missing long term support version (QGIS)
 * Expert knowledge and experience needed to design server services
 * Horizontal scaling is still a challenge
-* Real business wants to get integrated solutions, not a single app
+* Real business wants to get integrated and consistent solutions, not a single app
 * Real business wants support and stability (long term support, bug fixing, training)
 * Solving all problems with web apps is nice idea, but not suitable for power users or scientists or in places without Internet connection
 * Cloud technologies are definitely big step forward, but it is important to have full control of our technology and have possibility use cloud when needed
@@ -17,7 +19,7 @@
 * Proprietary software users needs to evaluate alternative software in attractive and comfortable way to start thinking to migrate OS GIS
 
 ### Solution
-* System, which offers highly integrated server and desktop solution
+* System, which offers consistent and highly integrated server and desktop solution
 * Requires no installation and runs out-of-box
 * Provides GIS data storage, OWS services, authentication service, full desktop office suite, desktop GIS software for data processing and analysis and automatic web publication service   
 * Server hardware can fit in to pocket
