@@ -4,8 +4,9 @@
 * GIS systems are very complex - formats, coordinate systems, databases, map servers, web, desktops
 
 ### Problem
-* Still complicated to install OS GIS software (many operating systems, libs and their dependencies)
-* Expert knowledge and experience needed to build server services
+* Typical GIS project starts somewhere with raw data processing or capturing and ends with building sophisticated web mapping application which is usually very complex task   
+* It is still complicated even to install and configure some OS GIS software (mostly server software)
+* Expert knowledge and experience needed to design server services
 * Horizontal scaling is still a challenge
 * Real business wants to get integrated solutions, not a single app
 * Real business wants support and stability (long term support, bug fixing, training)
@@ -23,7 +24,8 @@
 * Can be deployed in LAN or cloud
 * Has a mobile GIS client
 * Doesn't require Internet connection to run
-* Automatic scales up and down by adding and removing plain hardware
+* Automatically scales up and down by adding and removing plain hardware
+* Automatically shares computing resources between all connected network members
 * Is self-contained without any dependency on other technologies
 * Is self-maintained
 * Supports rapid replacement of failed hardware 
