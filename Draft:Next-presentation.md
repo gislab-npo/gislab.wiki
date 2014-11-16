@@ -1,12 +1,14 @@
 # GIS.lab - collaborative GIS data processing and publication system with rapid deployment
 
 ### Situation
-* Great demand for GIS technologies in every industry, including unusual ones
-* Great demand to solve problems in third-world using GIS technologies in hard conditions with flaky or no Internet connection
-* GIS systems are very complex - formats, coordinate systems, databases, map servers, web, desktops
+* Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
+* Every such solution is essentially based on processing amount of spatial and non-spatial data where good collaboration tools can provide huge benefit
+* Lot of big problems must be solved in very hard conditions (no or flaky Internet connection, electric power outages, bad or old hardware)
+* Problems must be solved quickly
+* Education is a key word to move forward
 
 ### Problem
-* Typical GIS project starts somewhere with raw data processing or capturing and ends with building sophisticated web mapping application which is usually very complex task and it requires usage o multiple tools 
+* Processing of spatial data is very complex (formats, coordinate systems, databases, map servers, web, desktops) and requires usage of multiple tools 
 * It is still complicated even to install and configure some OS GIS software (mostly server software)
 * Inconsistent behavior of multiple tools needed to solve ONE problem
 * Bugs in OS software are often fixed in NEXT version which is introducing another bugs - missing long term support version (QGIS)
@@ -18,7 +20,7 @@
 * Cloud technologies are definitely big step forward, but it is important to have full control of our technology and have possibility use cloud when needed
 * Maintenance of is always expensive
 * GIS software is expensive
-* Proprietary software users needs to evaluate alternative software in attractive and comfortable way to start thinking to migrate OS GIS
+* If we want to promote usage of OS software it must be presented in very attractive and comfortable way
 
 ### Solution
 * System, which offers consistent and highly integrated server and desktop solution
@@ -26,7 +28,7 @@
 * Provides GIS data storage, OWS services, authentication service, full desktop office suite, desktop GIS software for data processing and analysis and automatic web publication service   
 * Server hardware can fit in to pocket
 * Can be deployed in LAN or cloud
-* Has a mobile GIS client
+* Has a desktop and mobile GIS clients
 * Doesn't require Internet connection to run
 * Automatically scales up and down by adding and removing plain hardware
 * Automatically shares computing resources between all connected network members
@@ -35,4 +37,4 @@
 * Supports rapid replacement of failed hardware 
 * Is build on top of proven OS GIS tools
 * Is extensible by using containers (Docker)
-* It is freely available at no cost
+* It is free and available for everybody at no cost
