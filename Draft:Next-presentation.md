@@ -44,5 +44,5 @@
 * Is self-maintained
 * Supports rapid replacement of failed hardware 
 * Is extensible by using containers (Docker)
-* Is build on top of proven FOSS GIS tools
+* Is build on top of proven FOSS GIS tools with quality assurance and long term support
 * It is free and available for everybody at no cost
