@@ -1,3 +1,5 @@
+# GIS.lab - collaborative GIS data processing and publication system with rapid deployment
+
 ### Situation
 * Great demand for GIS technologies in every industry, including unusual ones
 * Great demand to solve problems in third-world using GIS technologies in hard conditions with flaky or no Internet connection
