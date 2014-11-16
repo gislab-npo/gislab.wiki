@@ -1,25 +1,27 @@
-# GIS.lab - free, collaborative GIS data processing and publication system with rapid deployment
+# GIS.lab - rapidly deployed free and collaborative GIS data processing and publication system
 
 ### Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
-* Every such solution is essentially based on processing amount of spatial and non-spatial data where good collaboration tools can provide huge benefit
+* Every such solution is essentially based on processing amount of spatial and non-spatial data where effective collaboration can provide huge benefit
 * Lot of big problems must be solved in very hard conditions (no or flaky Internet connection, electric power outages, bad or old hardware)
-* Problems must be solved quickly
+* Problems must be solved quickly and without unnecessary money spending 
+* Usage of FOSS software seems to be logical decision
 * Education is a key word to move forward
 
-### Problem
-* Processing of spatial data is very complex (formats, coordinate systems, databases, map servers, web, desktops) and requires usage of multiple tools 
-* It is still complicated even to install and configure some OS GIS software (mostly server software)
-* Inconsistent behavior of multiple tools needed to solve ONE problem
-* Bugs in OS software are often fixed in NEXT version which is introducing another bugs - missing long term support version (QGIS)
-* Expert knowledge and experience needed to design server services
-* Horizontal scaling is still a challenge
-* Real business wants to get integrated and consistent solutions, not a single app
-* Real business wants support and stability (long term support, bug fixing, training)
-* Solving all problems with web apps is nice idea, but not suitable for power users or scientists or in places without Internet connection
+### Problems
+* Preparation of suitable spatial data is very complex task (data capturing and processing; conversions between multiple formats, coordinate systems; usage of many different sources - databases, web services)
+* Multiple tools needed to solve ONE problem have inconsistent behavior
+* It is still complicated even to install and configure some FOSS GIS software (mostly server software)
+* FOSS software bugs are sometimes fixed only in NEXT version which is introducing another bugs - missing long term support versions (QGIS)
+
+* Expert knowledge and experience is needed to design complex solutions
+* Effective solutions must be well integrated and consistent, not based on mixture of independent single applications
+* Maintenance is expensive
+* Horizontal computing power scaling and personal scaling is still a challenge
+
+* Solving all problems with specialized web apps is nice idea, but it is expensive for sort-term projects and not suitable for power users or scientists or in places without Internet connection
 * Cloud technologies are definitely big step forward, but it is important to have full control of our technology and have possibility use cloud when needed
-* Maintenance of is always expensive
-* GIS software is expensive
+
 * If we want to promote usage of OS software it must be presented in very attractive and comfortable way
 
 ### Solution
