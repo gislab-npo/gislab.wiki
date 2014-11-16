@@ -2,7 +2,8 @@
 
 ### Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
-* Every such solution is essentially based on processing amount of spatial and non-spatial data * * Effective collaboration of multiple people can be decisive success-or-fail factor
+* Every such solution is essentially based on processing amount of spatial and non-spatial data
+* Effective collaboration of multiple people can be decisive success-or-fail factor
 * Lot of big problems must be solved in very hard conditions (missing or bad Internet connection, electric power outages, bad or old hardware)
 * Problems must be solved quickly and without unnecessary money spending 
 * Usage of FOSS software seems to be logical decision
