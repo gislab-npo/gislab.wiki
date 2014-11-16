@@ -1,4 +1,4 @@
-# GIS.lab - collaborative GIS data processing and publication system with rapid deployment
+# GIS.lab - free, collaborative GIS data processing and publication system with rapid deployment
 
 ### Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
