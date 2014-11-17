@@ -1,4 +1,4 @@
-# GIS.lab - rapidly deployed system for collaborative spatial data processing, querying, analysis and web publication
+# GIS.lab - rapidly deployed system for collaborative spatial data capturing and processing, querying and analysis and web publication
 
 ## Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
