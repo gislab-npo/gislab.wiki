@@ -1,4 +1,4 @@
-# GIS.lab - rapidly deployed system for collaborative spatial data capturing and processing, querying and analysis and web publication
+# GIS.lab - rapidly deployed free system for collaborative spatial data capturing and processing, querying and analysis and web publication
 
 ## Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
@@ -14,8 +14,8 @@
 
 ### FOSS software
 * Multiple FOSS tools with inconsistent behavior are needed to solve ONE problem
-* It is still complicated even to install and configure some FOSS GIS software (mostly server software)
-* FOSS software bugs are sometimes fixed only in NEXT version which can introduce another bugs - missing long term support versions (QGIS)
+* It is still complicated even to install and configure some FOSS GIS software (mostly server software, but adding support for some formats or CRSs is problematic too)
+* FOSS software bugs are sometimes fixed only in NEXT version which may introduce another bugs - missing long term support versions (QGIS)
 
 ### Complex solutions
 * Expert knowledge and experience is needed to design complex solutions
