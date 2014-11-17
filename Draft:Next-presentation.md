@@ -2,10 +2,10 @@
 
 ## Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
-* Every such solution is essentially based on processing amount of spatial and non-spatial data
-* Effective collaboration of multiple people can be decisive success-or-fail factor
-* Lot of big problems must be solved on-site, in very hard conditions (missing or bad Internet connection, electric power outages, bad or old hardware)
-* Problems must be solved quickly and without unnecessary money spending 
+* Processing and capturing of amount of spatial an non-spatial data precedes every serious spatial analysis or solution
+* Good choice of tools and effective team work is decisive factor
+* Sometimes it is required to work in field in very hard conditions with missing or bad Internet connection, electric power outages, bad or old hardware
+* Problems must be solved quickly and without unnecessary money spending
 * Usage of FOSS software seems to be logical decision
 * Education is a key word to move forward
 
@@ -31,9 +31,8 @@
 * If we want to promote usage of FOSS software it must be presented in very attractive and comfortable way
 
 ## Solution
-* System, which offers consistent and highly integrated solution
+* Well integrated system providing comprehensive software tools and services collection for data storage, spatial and non-spatial data processing and analysis and collaboration tools
 * Requires no installation and runs out-of-box
-* Provides comprehensive software tools and services (GIS data storage, OWS services, authentication service, remote connection, full desktop office suite, desktop GIS software for data processing and analysis and automatic web publication service)
 * Server hardware can fit in to pocket
 * Can be deployed in LAN or cloud
 * Has a desktop and mobile GIS clients
