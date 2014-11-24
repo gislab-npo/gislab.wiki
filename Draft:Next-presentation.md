@@ -1,14 +1,14 @@
-# Turn any computers to geospatial network in few seconds
-### GIS.lab - free geospatial system for collaborative data capturing and processing, querying, analysis and web publication service with rapid deployment in local network or cloud
+# Turn any computers to geospatial laboratory in few seconds
+### GIS.lab - free geospatial system for collaborative data capturing, processing, querying, analysis and web publication with rapid deployment in local network or cloud
 
 ## Situation
-* Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
+* Geospatial technologies can be used to help solving problems arround the world
 * Processing and capturing of amount of spatial an non-spatial data precedes every serious spatial analysis or solution
-* Good choice of tools and effective team work is decisive factor
+* Right choice of effective tools and team work is decisive factor
 * Sometimes it is required to work in field in very hard conditions with missing or bad Internet connection, electric power outages, bad or old hardware
 * Problems must be solved quickly and without unnecessary money spending
 * Usage of FOSS software seems to be logical decision
-* Education is a key word to move forward
+* Increased level of education, better knowledge and technologies is the only way to move forward
 
 ## Problems
 * Preparation of suitable spatial data is very complex task (data capturing and processing; conversions between multiple formats, coordinate systems; usage of many different sources - databases, web services)
