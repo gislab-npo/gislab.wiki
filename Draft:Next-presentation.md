@@ -36,7 +36,7 @@
 * Requires no installation and runs out-of-box
 * Server hardware can fit in to pocket
 * Can be deployed in LAN or cloud
-* Has a desktop and mobile GIS clients
+* Provides desktop and mobile GIS clients
 * Doesn't require Internet connection to run
 * Automatically scales up and down by adding and removing plain hardware
 * Automatically shares computing resources between all connected network members
