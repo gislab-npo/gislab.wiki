@@ -1,4 +1,5 @@
-# GIS.lab - rapidly deployed free system for collaborative spatial data capturing and processing, querying and analysis and web publication
+# Turn any computers to geospatial network in few seconds
+### GIS.lab - free geospatial system for collaborative data capturing and processing, querying, analysis and web publication service with rapid deployment in local network or cloud
 
 ## Situation
 * Great opportunity to solve a lot of current problems in every corner of the world using spatially based technologies
@@ -43,5 +44,5 @@
 * Is self-maintained
 * Supports rapid replacement of failed hardware 
 * Is extensible by using containers (Docker)
-* Is build on top of proven FOSS GIS tools with quality assurance and long term support
+* Is build on top of proven FOSS GIS sowtware with high added value of seamles integration and support
 * It is free and available for everybody at no cost
