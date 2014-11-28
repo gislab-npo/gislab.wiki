@@ -2,8 +2,7 @@
 ### GIS.lab - free geospatial system for collaborative data capturing, processing, querying, analysis and web publication with rapid deployment in local network or cloud
 
 ## Situation
-* Geospatial technologies can be used to help solving problems arround the world
-* Processing and capturing of amount of spatial an non-spatial data precedes every serious spatial analysis or solution
+* Geospatial technologies can be very helpful when solving problems arround the world
 * Right choice of effective tools and team work is decisive factor
 * Sometimes it is required to work in field in very hard conditions with missing or bad Internet connection, electric power outages, bad or old hardware
 * Problems must be solved quickly and without unnecessary money spending
@@ -11,15 +10,15 @@
 * Increased level of education, better knowledge and technologies is the only way to move forward
 
 ## Problems
-* Preparation of suitable spatial data is very complex task (data capturing and processing; conversions between multiple formats, coordinate systems; usage of many different sources - databases, web services)
+* Preparation of suitable spatial data and prepaing desired output is very complex task (data capturing and processing; conversions between multiple formats, coordinate systems; usage of many different sources - databases, web services, analysis)
 
 ### FOSS software
 * Multiple FOSS tools with inconsistent behavior are needed to solve ONE problem
-* It is still complicated even to install and configure some FOSS GIS software (mostly server software, but adding support for some formats or CRSs is problematic too)
+* It is still complicated even to install and configure some FOSS GIS software (mostly server software, but adding support for some formats or CRSs can be problematic too)
 * FOSS software bugs are sometimes fixed only in NEXT version which may introduce another bugs - missing long term support versions (QGIS)
 
 ### Complex solutions
-* Expert knowledge and experience is needed to design complex solutions
+* Expert knowledge and experience is needed to design complete solutions
 * Effective solutions must be well integrated and consistent, not based on mixture of independent single applications
 * But, deployment of complex systems is time consuming and maintenance is expensive
 * Horizontal computing power scaling and personal scaling is still a challenge
