@@ -38,6 +38,7 @@
 * Can be deployed in LAN or cloud
 * Provides desktop and mobile GIS clients
 * Doesn't require Internet connection to run
+* Provides multiple benefits of web and desktop software together
 * Automatically scales up and down by adding and removing plain hardware
 * Automatically shares computing resources between all connected network members
 * Is self-contained without any dependency on other technologies
@@ -46,3 +47,7 @@
 * Is extensible by using containers (Docker)
 * Is build on top of proven FOSS GIS sowtware with high added value of seamles integration and support
 * It is free and available for everybody at no cost
+
+## Usage
+* Education
+* Data capturing, processng, analysis and publication
