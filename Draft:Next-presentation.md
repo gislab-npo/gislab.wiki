@@ -28,7 +28,8 @@
 * Cloud technologies are definitely big step forward, but it is clever to have full control of our technology and have possibility use cloud when needed
 
 ### FOSS promotion
-* If we want to promote usage of FOSS software it must be presented in very attractive and comfortable way
+* If we want to promote usage of FOSS software it must be done in very attractive and comfortable way
+* We have to be able to easily spread FOSS solutions worldwide and support our users
 
 ## Solution
 * Well integrated system providing comprehensive software tools and services collection for data storage, spatial and non-spatial data processing and analysis and collaboration tools
