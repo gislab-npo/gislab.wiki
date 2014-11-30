@@ -25,7 +25,7 @@
 
 ### Web apps and cloud
 * Solving all problems with specialized web apps is nice idea, but it is expensive for short-term projects and not suitable for power users or scientists or in places without Internet connection
-* Cloud technologies are definitely big step forward, but it is clever to have full control of our technology and have possibility use cloud when needed
+* Cloud technologies are definitely big step forward, but it is clever to have full control of our technology, be independent and have possibility use cloud when needed
 
 ### FOSS promotion
 * If we want to promote usage of FOSS software it must be done in very attractive and comfortable way
