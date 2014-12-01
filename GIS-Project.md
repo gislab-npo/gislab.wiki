@@ -71,6 +71,21 @@ Following steps will create simplest possible GIS project and will publish it on
 ![gislab-web-applications-menu](images/quick-start/gis-project/gislab-web-applications-menu.png)
 
 
-* ignore security warnings produced by self-signed certificate (_ I Understand the Risks > Add Exception > Confirm Security Exception_)
+* ignore security warnings produced by self-signed certificate (_I Understand the Risks > Add Exception > Confirm Security Exception_)
 
 ![gislab-web-user-page-warnings](images/quick-start/gis-project/gislab-web-user-page-warnings.png)
+
+
+* log in to GIS.lab Web User page using 'lab1' user credentials
+
+![gislab-web-user-page-login](images/quick-start/gis-project/gislab-web-user-page-login.png)
+
+
+* inspect published project. Our project should be listed as second, right below default _Empty_ project
+
+![gislab-web-user-page-projects](images/quick-start/gis-project/gislab-web-user-page-projects.png)
+
+
+* click on project's link in _URL_ column to launch it
+
+![gislab-web-first-project](images/quick-start/gis-project/gislab-web-first-project.png)
