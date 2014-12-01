@@ -1,7 +1,7 @@
-Sorry, but this documentation is mostly outdated. We are working on up-to-date version. 
+_Warning: This documentation is valid only for development version. Documentation for other versions will be available from official GIS.lab Documentation page once ready.  
 
 
-* [Quick Start](wiki/Quick-Start) - detailed installation and first GIS project instructions  
+* [Quick Start](wiki/Quick-Start) - detailed instructions for installation and first GIS project creation    
 * [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) -  list of administrator commands  
 * [Physical client](wiki/Physical-Client) - instructions how to launch physical client mode  
 * [Virtual client](wiki/Virtual-Client) - instructions how to launch VirtualBox client mode  
