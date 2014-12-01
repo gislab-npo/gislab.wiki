@@ -20,6 +20,12 @@ _Following steps are created from the perspective of user 'lab1' created in prev
 ![gislab-desktop-applications-menu](images/quick-start/gis-project/gislab-desktop-applications-menu.png)
 
 
-* connect SpatiaLite database file to _GIS.lab Desktop_ project (Layer > Add SpatiaLite layer > New)
+* add SpatiaLite database file to _GIS.lab Desktop_ project (_Layer > Add SpatiaLite layer > New_)
+* connect to database by pressing _Connect_ button
 
 ![first-project-connect-data](images/quick-start/gis-project/first-project-connect-data.png)
+
+
+* load _counties_ layer by mouse selection and pressing _Add_ button
+
+![first-project-countries-layer](images/quick-start/gis-project/first-project-countries-layer.png)
