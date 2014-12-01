@@ -2,7 +2,7 @@ Sorry, but this documentation is mostly outdated. We are working on up-to-date v
 
 
 * [Quick Start](wiki/Quick-Start) - detailed installation and first GIS project instructions  
-* [Commands](wiki/Commands) - GIS.lab commands list  
+* [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) - GIS.lab commands list  
 * [Physical client](wiki/Physical-Client) - instructions how to launch physical client mode  
 * [VirtualBox client](wiki/VirtualBox-Client) - instructions how to launch VirtualBox client mode  
 * [Get Involved](wiki/Get-Involved) - project team structure with list of required skills and responsibilities  
