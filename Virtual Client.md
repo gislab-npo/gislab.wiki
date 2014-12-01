@@ -26,4 +26,6 @@ To set custom client display resolution run following command on host machine
 for example  
 `$ VBoxManage controlvm "GIS.lab client" setvideomodehint 1000 660 32`
 
+Continue with [Physical client](Physical-Client).
+
 
