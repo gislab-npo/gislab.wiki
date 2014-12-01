@@ -29,3 +29,8 @@ _Following steps are created from the perspective of user 'lab1' created in prev
 * load _counties_ layer by mouse selection and pressing _Add_ button
 
 ![first-project-countries-layer](images/quick-start/gis-project/first-project-countries-layer.png)
+
+
+* save project as _~/Projects/my-first-project/europe.qgs_
+
+![first-project-save-europe](images/quick-start/gis-project/first-project-save-europe.png)
