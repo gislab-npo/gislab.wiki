@@ -38,6 +38,26 @@ Following steps will create simplest possible GIS project and will publish it on
 ![first-project-title](images/quick-start/gis-project/first-project-title.png)
 
 
-* save project as _~/Projects/my-first-project/europe.qgs_ (_Project > Save_)
+* save project as _~/Projects/my-first-project/europe.qgs_ (_Project > Save_). Our first GIS project is ready
 
 ![first-project-save-europe](images/quick-start/gis-project/first-project-save-europe.png)
+
+
+## Project publishing
+* install _GIS.lab Web_ plugin (_Plugins > Manage and Install Plugins_)
+
+![gislab-web-plugin](images/quick-start/gis-project/gislab-web-plugin.png)
+
+
+* launch _GIS.lab Web_ plugin (_Web > GIS.lab Web > Publish in GIS.lab Web_). It is safe to ignore on-the-fly transformation warning
+
+![first-project-plugin-publish1](images/quick-start/gis-project/first-project-plugin-publish1.png)
+
+
+* publish project by pressing _Next_ button in wizard. Press _Publish_ and _Finish_ buttons on the last two pages
+
+![first-project-plugin-publish2](images/quick-start/gis-project/first-project-plugin-publish2.png)
+![first-project-plugin-publish3](images/quick-start/gis-project/first-project-plugin-publish3.png)
+
+* 
+
