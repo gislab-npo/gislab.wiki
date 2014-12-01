@@ -1,6 +1,6 @@
-_This page describes GIS.lab installation in virtual machine using Vagrant and VirtualBox. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
+_This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
 
-**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic IP addresses assignment. Launching GIS.lab server without proper configuration can seriously break your network.   
+**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network assignment. Launching GIS.lab server without proper configuration can seriously break your network.   
 
 Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses. Do not change this configuration when you are connecting to your corporate LAN.  
 
@@ -11,10 +11,6 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 **On Linux**, open terminal window in _Accessories > Terminal Emulator_ menu.  
 ![Terminal window on Linux](images/quick-start/installation/terminal-window-linux.png)
 
-**On Windows**, open Command Prompt window in _Start > Accessories > Command Prompt_ or _Start > type 'cmd' and hit 'Enter'_ menu.  
-You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on white space and choosing _'Open command window here'_.  
-![RightClick and Paste command from here](images/quick-start/installation/cmd_windows.png)
-
 
 ## Terminology
 * host machine - main machine where Vagrant, VirtualBox and GIS.lab package is installed
@@ -23,27 +19,24 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 * GIS.lab client - GIS.lab client environment which runs on _client machine_
 
 
-## Installation on Linux and Windows 
+## Installation
 ### Software requirements
-* host machine with working Linux, Windows or Mac OSX operating system (in our case Xubuntu 12.04.2 LTS and Windows 7)  
+* host machine running Linux (in our case Kubuntu 14.04 LTS)  
+* Git  
 * VirtualBox (in our case ver. 4.3)  
-* Vagrant 1.3.3 or higher (in our case ver. 1.4.1)  
+* Vagrant 1.6 or higher (in our case ver. 1.6.5)  
 
-### Install VirtualBox on Linux
-* add VirtualBox repository’s key  
+### VirtualBox installation
+* add VirtualBox repository signing key  
 `$ wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
 * add VirtualBox repository to system  
-`$ sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian precise contrib" >> /etc/apt/sources.list'`
+`$ sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian trusty contrib" > /etc/apt/sources.list.d/virtualbox.list'`
 * install Dynamic Kernel Module Support Framework  
 `$ sudo apt-get update && sudo apt-get install dkms`
 * install VirtualBox  
 `$ sudo apt-get install virtualbox-4.3`
 
-### Install VirtualBox on Windows
-* download VirtualBox installer from https://www.virtualbox.org/wiki/Downloads (VirtualBox for Windows hosts version)
-* install VirtualBox by running the installer wizard using default settings
-
-### Install Vagrant on Linux
+### Vagrant installation
 * remove previously downloaded Vagrant packages  
 `$ rm -vf ~/Downloads/vagrant_*.deb`  
 * download Vagrant from http://www.vagrantup.com/downloads.html
@@ -51,35 +44,27 @@ You can open Command Prompt in chosen directory via _Shift + RightMouseClick_ on
 `$ sudo dpkg -i ~/Downloads/vagrant_*.deb`  
 `$ sudo apt-get -f install`
 
-### Install Vagrant on Windows
-* download Vagrant from http://www.vagrantup.com/downloads.html (Windows Universal version)
-* install Vagrant by running the installer wizard using default settings
-* after installation you will be asked to restart your PC
-
-### Install Vagrant Box on Linux and Windows
-* run command to download base operating system image (you can run this command from whatever directory)  
+### Vagrant Box installation
+* run following command to download base operating system image (you can run this command from whatever directory)  
 
 ```
-$ vagrant box add precise32-canonical \
+$ vagrant box add precise-canonical \
 http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
 ```
 
-**Note:** remove backslash character _(\\)_ on Windows. On Linux, backslash character is used to split long commands for better readability.
+### GIS.lab source code download
+* run following command to grab GIS.lab source code
 
+```
+$ git clone https://github.com/imincik/gis-lab.git
+```
 
-### Download GIS.lab
-* download latest GIS.lab package from https://github.com/imincik/gis-lab/releases/latest
-* unpack GIS.lab package in your working directory
+### Configuration
+GIS.lab is designed to install and run out-of-box with default configuration. It is recommended to leave it as is for the first run.  
+However, we kindly invite you to briefly look at default GIS.lab configuration file which exists  in _system/group_vars/all_. If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox place your overriding configuration to 'system/host_vars/gislab_vagrant' instead (for other deployment types consult Ansible documentation).
+ 
 
-### Configure GIS.lab
-* move to directory where you have extracted GIS.lab package
-* open configuration file _config.cfg_ in plain text editor (Leafpad, Mousepad, Gedit on Linux or Notepad, Notepad++ on Windows)
-* add client machines MAC addresses to GISLAB_CLIENTS_ALLOWED (recommended)  
-![config.cfg - Linux](images/quick-start/installation/config.cfg.png)  
-or  
-set GISLAB_UNKNOWN_MAC_POLICY=allow to allow all MACs (see warning at a top of this page)  
-
-### Install GIS.lab
+### GIS.lab installation
 * move to directory where you have extracted GIS.lab package (you should already be there)
 * run installation command. It can take to run from 20 minutes to few hours, depending on your machine and Internet speed.  
 If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
