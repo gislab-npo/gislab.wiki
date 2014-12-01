@@ -1,6 +1,6 @@
 We welcome anybody ho wants to contribute to GIS.lab project. The only one requirement is that You really want to. Any contribution, even the smallest one, is valued.
 
-Here is our team structure and a list of skills and responsibilities. If You do not find Yourself in any of these teams and still want to help, please contact us and introduce Yourself. We are sure we will find a place for You.
+Here is our team structure and a list of skills and responsibilities. If You do not find yourself in any of these teams and still want to help, please contact us and introduce yourself. We are sure we will find a place for you.
 
 ### Project steering committee
 **responsibilities**: setting project road map, recruitment of other team members, management of
@@ -27,7 +27,7 @@ Python and shell scripting skills
 
 **responsibilities**: development and integration of various GIS software on top of platform
 
-**members**: [imincik](https://github.com/imincik), [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak), [mjedlak](https://github.com/mjedlak)
+**members**: [imincik](https://github.com/imincik)
 
 
 ### Documentation and support team
@@ -37,20 +37,20 @@ knowledge, advanced text writing skills, advanced English language knowledge in 
 **responsibilities**: creation of written and video documentations and tutorials, text and video
 presentations of new features, support to users and other non-technical teams
 
-**members**: [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
+**members**:
 
 
 ### Quality assurance team
-**skills**: basic Linux server and desktop knowledge, basic Open Source GIS server and desktop software
-knowledge
+**skills**: basic Linux server and desktop knowledge, basic Open Source GIS server and desktop software knowledge
 
 **responsibilities**: continuous testing of development versions of GIS.lab and associated projects like QGIS, XUbuntu and others, bug reporting
 
-**members**: [mikislav](https://github.com/mikislav), [dzanak](https://github.com/dzanak)
+**members**:
+
 
 ### Marketing, promotion and artwork team
 **skills**: marketing, promotion or artwork
 
 **responsibilities**: product presentations (printed and web media, social networks), creation of presentation materials, press releases, interviews, web page maintenance, graphic design
 
-**members**: [Iwana](https://github.com/Iwana), [micanik](https://github.com/micanik)
+**members**: [micanik](https://github.com/micanik)
