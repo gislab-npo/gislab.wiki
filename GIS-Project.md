@@ -1,4 +1,6 @@
-_Following steps are created from the perspective of user 'lab1' created in previous step._
+GIS.lab projects are created in application called _GIS.lab Desktop_, which is our fork of QGIS improved with bug fixes and features. GIS.lab Web application will automatically load all project's configuration and will try its best to produced equivalent project in web.
+
+Following steps will create simplest possible GIS project and will publish it on web.
 
 
 ## Log in
