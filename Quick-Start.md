@@ -76,4 +76,12 @@ GIS.lab installation takes from 30 minutes to few hours depending on your machin
 If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 
 
+# User accounts
+GIS.lab installation creates only superuser account (if password supplied at the beginning of installation). Let's create normal user account _lab1_ with password _lab_:
+
+```
+$ gislab-adduser -g User -l GIS.lab -m lab1@gis.lab -p lab lab1
+```
+
+
 Continue with [Virtual client](Virtual-Client).
