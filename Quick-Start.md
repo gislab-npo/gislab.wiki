@@ -1,8 +1,11 @@
-**BIG FAT WARNING:** Server installed to virtual machine contains its own DHCP server. DHCP server access is restricted by MAC addresses when GISLAB_UNKNOWN_MAC_POLICY=deny. Do not change this configuration when you are connecting to your corporate LAN and always consult it with your sysadmin.  
-You are absolutely safe to install with GISLAB_UNKNOWN_MAC_POLICY=allow on machine without ethernet connection to any existing LAN.
+_This page describes GIS.lab installation in virtual machine using Vagrant and VirtualBox._
 
-Installation will NOT modify anything on your host machine. Every operation is done inside of virtual machine.
+**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic IP addresses assignment. Launching GIS.lab server without proper configuration can seriously break your network.   
 
+Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses. Do not change this configuration when you are connecting to your corporate LAN.  
+
+
+Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine.
 
 All lines beginning with '$' (dollar) character are shell commands which must be run in command window. In most cases you can copy and paste commands from this page, but sometimes you will need to modify them little bit to suite to your conditions.  
 
