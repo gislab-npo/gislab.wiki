@@ -31,6 +31,11 @@ _Following steps are created from the perspective of user 'lab1' created in prev
 ![first-project-countries-layer](images/quick-start/gis-project/first-project-countries-layer.png)
 
 
-* save project as _~/Projects/my-first-project/europe.qgs_
+* set project title to _Countries of Central Europe_ (_Project > Project Properties > Project title_)
+
+![first-project-title](images/quick-start/gis-project/first-project-title.png)
+
+
+* save project as _~/Projects/my-first-project/europe.qgs_ (_Project > Save_)
 
 ![first-project-save-europe](images/quick-start/gis-project/first-project-save-europe.png)
