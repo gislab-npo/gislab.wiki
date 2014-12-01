@@ -1,1 +1,0 @@
-To get list of available GIS.lab commands run `$ gislab-help` command on server or client system.
