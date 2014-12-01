@@ -6,8 +6,12 @@ To run physical client, follow steps below:
 * press power button on boot client machine and boot from LAN. On most computers you can launch LAN boot by pressing F12 key at start.
 
 
-If client machine is refusing to boot from LAN, check if was allowed in _GISLAB\_CLIENTS\_ALLOWED_ before GIS.lab installation. If not, allow it with following command:
+If client machine is refusing to boot from LAN, check if it was allowed in _GISLAB\_CLIENTS\_ALLOWED_ before GIS.lab installation. If not, allow it with following command:
 
 ```
 $ gislab-machines -a "<MAC address>"
 ```
+
+Tip:  
+Good way to collect MAC addresses of client machines, is to simply let them try to boot and than run following command to get list of denied MAC addresses on server.   
+`$ sudo grep -e 'DHCPDISCOVER.*no free leases' /var/log/syslog`
