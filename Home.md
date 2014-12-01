@@ -3,12 +3,12 @@ _Warning: This documentation is valid only for development version. Documentatio
 
 * [Quick Start](wiki/Quick-Start) - detailed instructions for installation and first GIS project creation    
 * [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) -  list of administrator commands  
-* [Physical client](wiki/Physical-Client) - instructions how to launch physical client mode  
-* [Virtual client](wiki/Virtual-Client) - instructions how to launch VirtualBox client mode  
-* [Get Involved](wiki/Get-Involved) - project team structure with list of required skills and responsibilities  
-* [GIS Development Support](wiki/GIS-Development-Support) - instructions to enable GIS development support  
-* [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
-* [Other](wiki/Other) - uncategorized other information  
+* [Physical client](wiki/Physical-Client) - instructions for launching client in physical mode  
+* [Virtual client](wiki/Virtual-Client) - instructions for launching client in virtual mode  
+* [Get Involved](wiki/Get-Involved) - team structure with list of required skills and responsibilities  
+* [GIS Development Support](wiki/GIS-Development-Support) - instructions for enabling GIS development support  
+* [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
+* [Other](wiki/Other) - other uncategorized information  
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
 ## Authors
