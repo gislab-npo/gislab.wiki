@@ -64,3 +64,13 @@ Following steps will create simplest possible GIS project and will publish it on
 
 ![first-project-copy-to-publish](images/quick-start/gis-project/first-project-copy-to-publish.png)
 
+
+## Using project on web
+* launch _GIS.lab Web_ User page (_GIS.lab > GIS.lab Web_ applications menu)
+
+![gislab-web-applications-menu](images/quick-start/gis-project/gislab-web-applications-menu.png)
+
+
+* ignore security warnings produced by self-signed certificate (_ I Understand the Risks > Add Exception > Confirm Security Exception_)
+
+![gislab-web-user-page-warnings](images/quick-start/gis-project/gislab-web-user-page-warnings.png)
