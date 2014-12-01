@@ -1,6 +1,6 @@
 _Added in version 0.3._
 
-Since GIS.lab 0.3 there is a full support for launching GIS.lab client in VirtualBox. This feature is very useful when you want to keep working in your favorite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. VirtualBox client is provided for Windows, Linux or Mac OSX operating systems.
+Since GIS.lab 0.3 there is a full support for launching GIS.lab client in VirtualBox virtual machine. This feature is very useful when you want to keep working in your favorite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. VirtualBox software runs on Windows, Linux or Mac OSX operating systems.
 
 ## Installation
 Download and install VirtualBox for your system from https://www.virtualbox.org/wiki/Downloads .
@@ -15,7 +15,8 @@ Configure boot order to boot only from network and enable IO APIC (Settings > Sy
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
 
 Configure network adapter in bridged mode, make sure you select the PCnet-FAST III (Am79C973) as the adapter type and allow promiscuous mode for all (Settings > Network).  
-Set MAC address of network adapter to '020000000000'. This MAC address is always allowed to connect to GIS.lab server.  
+
+Set MAC address of network adapter to '020000000000'. This MAC address is always allowed to connect to GIS.lab server (Settings > Network > Advanced).  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
 Enjoy  
