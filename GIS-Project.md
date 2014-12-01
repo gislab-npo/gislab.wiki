@@ -12,3 +12,14 @@ _Following steps are created from the perspective of user 'lab1' created in prev
 * copy example SpatiaLite database file _~/Repository/gislab-project/natural-earth/natural-earth.sqlite_ to _~/Projects/my-first-project_ directory
 
 ![first-project-copy-data](images/quick-start/gis-project/first-project-copy-data.png)
+
+
+## Project creation
+* launch _GIS.lab Desktop_ (_GIS.lab > GIS.lab Desktop_ applications menu). New project will be automatically created
+
+![gislab-desktop-applications-menu](images/quick-start/gis-project/gislab-desktop-applications-menu.png)
+
+
+* connect SpatiaLite database file to _GIS.lab Desktop_ project (Layer > Add SpatiaLite layer > New)
+
+![first-project-connect-data](images/quick-start/gis-project/first-project-connect-data.png)
