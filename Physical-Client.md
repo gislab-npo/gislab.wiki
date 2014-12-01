@@ -9,5 +9,5 @@ To run physical client, follow steps below:
 If client machine is refusing to boot from LAN, check if was allowed in _GISLAB\_CLIENTS\_ALLOWED_ before GIS.lab installation. If not, allow it with following command:
 
 ```
-gislab-machines -a "<MAC address>"
+$ gislab-machines -a "<MAC address>"
 ```
