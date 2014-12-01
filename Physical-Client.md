@@ -13,5 +13,6 @@ $ gislab-machines -a "<MAC address>"
 ```
 
 Tip:  
-Good way to collect MAC addresses of client machines, is to simply let them try to boot and than run following command to get list of denied MAC addresses on server.   
+Good way to collect MAC addresses of client machines, is to simply let them try to boot and than run following command to get list of denied MAC addresses on server.  
+
 `$ sudo grep -e 'DHCPDISCOVER.*no free leases' /var/log/syslog`
