@@ -89,3 +89,7 @@ Following steps will create simplest possible GIS project and will publish it on
 * click on project's link in _URL_ column to launch it
 
 ![gislab-web-first-project](images/quick-start/gis-project/gislab-web-first-project.png)
+
+
+## What's next
+To get more familiar with possible project configurations copy whole GIS.lab example project directory _~/Repository/gislab-project/natural-earth_ to _~/Projects_ directory and start exploring.
