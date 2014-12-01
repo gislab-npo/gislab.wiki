@@ -59,5 +59,8 @@ Following steps will create simplest possible GIS project and will publish it on
 ![first-project-plugin-publish2](images/quick-start/gis-project/first-project-plugin-publish2.png)
 ![first-project-plugin-publish3](images/quick-start/gis-project/first-project-plugin-publish3.png)
 
-* 
+
+* copy whole directory _~/Projects/my-first-project_ to _~/Publish/lab1_ directory to finish project publishing
+
+![first-project-copy-to-publish](images/quick-start/gis-project/first-project-copy-to-publish.png)
 
