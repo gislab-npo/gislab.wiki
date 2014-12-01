@@ -76,4 +76,4 @@ GIS.lab installation takes from 30 minutes to few hours depending on your machin
 If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 
 
-Continue with [Virtual client](wiki/Virtual-Client).
+Continue with [Virtual client](Virtual-Client).
