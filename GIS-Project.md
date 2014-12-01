@@ -1,2 +1,2 @@
-_Following steps are created from the perspective of user _'lab1'_ created in previous step._
+_Following steps are created from the perspective of user 'lab1' created in previous step._
 
