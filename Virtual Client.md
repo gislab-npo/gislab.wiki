@@ -17,7 +17,7 @@ Configure network adapter in bridged mode, make sure you select PCnet-FAST III (
 Set MAC address of network adapter to '020000000000'. This MAC address is always allowed to connect to GIS.lab server, even without explicit configuration (Settings > Network > Advanced).  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
-Enjoy  
+Start _GIS.lab client_ virtual machine, log in and enjoy.
 ![VirtualBox client](images/virtualbox-client/gislab-vb-client-qgis.jpg)
 
 ## Additional configuration
