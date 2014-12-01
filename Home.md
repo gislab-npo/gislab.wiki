@@ -6,8 +6,7 @@ Sorry, but this documentation is mostly outdated. We are working on up-to-date v
 * [Physical client](wiki/Physical-Client) - instructions how to launch physical client mode  
 * [VirtualBox client](wiki/VirtualBox-Client) - instructions how to launch VirtualBox client mode  
 * [Get Involved](wiki/Get-Involved) - project team structure with list of required skills and responsibilities  
-* [GIS Development Support](wiki/GIS-Development-Support) - instructions to enable GIS development support 
-* [Plugins](wiki/Plugins) - instructions to extending or customization   
+* [GIS Development Support](wiki/GIS-Development-Support) - instructions to enable GIS development support  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
 * [Other](wiki/Other) - uncategorized other information  
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
