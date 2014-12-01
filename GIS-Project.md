@@ -92,4 +92,4 @@ Following steps will create simplest possible GIS project and will publish it on
 
 
 ## What's next
-To get more familiar with possible project configurations copy whole GIS.lab example project directory _~/Repository/gislab-project/natural-earth_ to _~/Projects_ directory and start exploring.
+To get more familiar with possible project configurations, copy whole GIS.lab example project directory _~/Repository/gislab-project/natural-earth_ to _~/Projects_ directory and start exploring.
