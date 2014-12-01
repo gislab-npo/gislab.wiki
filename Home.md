@@ -2,9 +2,9 @@ Sorry, but this documentation is mostly outdated. We are working on up-to-date v
 
 
 * [Quick Start](wiki/Quick-Start) - detailed installation and first GIS project instructions  
-* [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) - GIS.lab commands list  
+* [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) -  list of administrator commands  
 * [Physical client](wiki/Physical-Client) - instructions how to launch physical client mode  
-* [VirtualBox client](wiki/VirtualBox-Client) - instructions how to launch VirtualBox client mode  
+* [Virtual client](wiki/Virtual-Client) - instructions how to launch VirtualBox client mode  
 * [Get Involved](wiki/Get-Involved) - project team structure with list of required skills and responsibilities  
 * [GIS Development Support](wiki/GIS-Development-Support) - instructions to enable GIS development support  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions to testing and bug reporting  
@@ -31,4 +31,4 @@ Sorry, but this documentation is mostly outdated. We are working on up-to-date v
 * SpatiaLite - http://www.gaia-gis.it/gaia-sins/
 * QGIS - http://www.qgis.org/
 * GRASS GIS - http://grass.osgeo.org/
-* and hundreds other Open Source libraries and server technologies
+* and other Open Source libraries and server technologies
