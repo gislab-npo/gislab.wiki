@@ -1,6 +1,6 @@
 _This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
 
-**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network assignment. Launching GIS.lab server without proper configuration can seriously break your network.   
+**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network configuration. Launching GIS.lab server without proper configuration can seriously break your network.   
 
 Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses. Do not change this configuration when you are connecting to your corporate LAN.  
 
