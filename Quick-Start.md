@@ -29,7 +29,6 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 
 ### Ansible installation
 * add Ansible repository  
-
 ```
 $ sudo apt-get install software-properties-common
 $ sudo apt-add-repository ppa:ansible/ansible
@@ -37,7 +36,6 @@ $ sudo apt-get update
 ```
 
 * install Ansible  
-
 `$ sudo apt-get install ansible`
 
 ### VirtualBox installation
