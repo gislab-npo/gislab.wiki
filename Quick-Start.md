@@ -23,8 +23,22 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 ### Software requirements
 * host machine running Linux (in our case Kubuntu 14.04 LTS)  
 * Git  
+* Ansible (in our case 1.7.2)
 * VirtualBox (in our case ver. 4.3)  
 * Vagrant 1.6 or higher (in our case ver. 1.6.5)  
+
+### Ansible installation
+* add Ansible repository  
+
+```
+$ sudo apt-get install software-properties-common
+$ sudo apt-add-repository ppa:ansible/ansible
+$ sudo apt-get update
+```
+
+* install Ansible  
+
+`$ sudo apt-get install ansible`
 
 ### VirtualBox installation
 * add VirtualBox repository signing key  
