@@ -16,6 +16,13 @@ Configure network adapter in bridged mode, make sure you select _PCnet-FAST III 
 _Paravirtualizad Network (virtio-net)_ provides much more better performance over _PCnet-FAST III (Am79C973)_, but requires to boot with different method (HTTP boot) (TODO: add HTTP boot howto).
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
+Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
+
+Log in to GIS.lab server and allow your client machine to connect. 
+```
+$ gislab-machine -a <MAC-address-of-virtual-client-machine>
+```
+
 Start _GIS.lab client_ virtual machine, log in and enjoy.
 ![VirtualBox client](images/virtualbox-client/gislab-vb-client-qgis.jpg)
 
