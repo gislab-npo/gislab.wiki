@@ -13,7 +13,7 @@ Configure boot order to boot only from network and enable IO APIC (Settings > Sy
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
 
 Configure network adapter in bridged mode, make sure you select _PCnet-FAST III (Am79C973)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
-_Paravirtualizad Network (virtio-net)_ provides much more better performance over _PCnet-FAST III (Am79C973)_, but requires to boot over HTTP (TODO: add HTTP boot howto).
+_Paravirtualizad Network (virtio-net)_ provides much more better performance over _PCnet-FAST III (Am79C973)_, but requires to boot with different method (HTTP boot) (TODO: add HTTP boot howto).
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
 Start _GIS.lab client_ virtual machine, log in and enjoy.
