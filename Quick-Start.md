@@ -20,6 +20,9 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 
 
 ## Installation
+### Hardware requirements
+* 4 GB RAM on host machine
+
 ### Software requirements
 * host machine running Linux (in our case Kubuntu 14.04 LTS)  
 * Git  
