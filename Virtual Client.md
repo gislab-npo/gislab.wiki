@@ -20,6 +20,7 @@ Open _Advanced_ options and make a note of assigned _MAC Address_. It will be ne
 
 Log in to GIS.lab server and allow your client machine to connect. 
 ```
+$ vagrant ssh gislab_vagrant
 $ gislab-machine -a <MAC-address-of-virtual-client-machine>
 ```
 
