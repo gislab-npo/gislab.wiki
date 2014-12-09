@@ -5,6 +5,7 @@
 
 # Software requirements
 * latest GIS.lab source code from Git repository
+* Ansible (in our case 1.7.2)
 
 # Installation
 ## Basic operating system installation
@@ -16,6 +17,20 @@ GIS.lab runs only with Ubuntu 12.04 Precise. Following steps will guide you to i
 
 * prepare bootable installation USB stick from GIS.lab Unit ISO image created in previous step. In Ubuntu you can use _Startup Disk Creator_ application.
 
-* insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press ?? key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
+* attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine. It is assumed that machine is connected to network with automatic IP address assigning from DHCP server
+
+* insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press ?TODO? key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
 
 * remove USB stick used for installation
+
+## SSD disk usage optimization
+GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve longer lifetime some special configuration must be performed. Special Ansible playbook exists for this task.
+
+* power on GIS.lab Unit machine
+
+* log in to GIS.lab Unit machine using user name 'ubuntu' and password 'ubuntu' and run following command to detect IP assigned by DHCP server
+```
+$ ip addr | grep eth0
+```
+
+* prepare Ansible inventory file
