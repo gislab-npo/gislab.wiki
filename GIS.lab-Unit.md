@@ -44,7 +44,7 @@ gislab-unit ansible_ssh_host=<gislab-unit-ip> ansible_ssh_user=ubuntu
 ```
 
 ## GIS.lab configuration and installation
-GIS.lab configuration is done in _system/host_vars/<inventory-server-name>_ file. Configuration placed in to this file will override default ones from _system/group_vars/all_. Than GIS.lab installation from Ansible playbook is performed as a last step.
+GIS.lab configuration is done in _system/host_vars/<inventory-server-name>_ file. Configuration placed in to this file will override default ones from _system/group_vars/all_. The most important is to set _GISLAB_NETWORK_ to value which is not in conflict with your LAN. Then, GIS.lab installation from Ansible playbook is performed as a last step.
 
 * create configuration file _system/host_vars/gislab-unit_ and place there your configuration which you want to override
 
