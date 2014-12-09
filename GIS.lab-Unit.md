@@ -13,7 +13,7 @@ GIS.lab runs only with Ubuntu 12.04 Precise. Following steps will guide you to i
 
 * download latest Ubuntu 12.04 Precise AMD 64 server installation ISO image from http://releases.ubuntu.com/precise
 
-* go to directory _gislab-unit_ and use script _gislab-unit-iso.sh_ to create GIS.lab Unit installation ISO image from Ubuntu image downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options
+* use script _gislab-unit/gislab-unit-iso.sh_ to create GIS.lab Unit installation ISO image from Ubuntu image downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options
 
 * prepare bootable installation USB stick from GIS.lab Unit ISO image created in previous step. In Ubuntu you can use _Startup Disk Creator_ application.
 
