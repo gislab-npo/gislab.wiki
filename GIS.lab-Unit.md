@@ -1,3 +1,5 @@
+_Following procedure is assuming that GIS.lab Unit machine is going to be installed and used in network with automatic IP address assigning from DHCP server._
+
 # Hardware
 * Intel NUC CPU Intel Core i5 Ivy Bridge DC53427HYE
 * 8 GB RAM KINGSTON KVR16S11/8
@@ -17,7 +19,7 @@ GIS.lab runs only with Ubuntu 12.04 Precise. Following steps will guide you to i
 
 * prepare bootable installation USB stick from GIS.lab Unit ISO image created in previous step. In Ubuntu you can use _Startup Disk Creator_ application.
 
-* attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine. It is assumed that machine is connected to network with automatic IP address assigning from DHCP server
+* attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine
 
 * insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press ?TODO? key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
 
