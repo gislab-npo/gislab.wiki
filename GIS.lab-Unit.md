@@ -42,3 +42,13 @@ gislab-unit ansible_ssh_host=<gislab-unit-ip> ansible_ssh_user=ubuntu
 ```
  $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> gislab-unit/gislab-unit.yml
 ```
+
+## GIS.lab configuration and installation
+GIS.lab configuration is done in _system/host_vars/<inventory-server-name>_ file. Configuration placed in to this file will override default ones from _system/group_vars/all_. Than GIS.lab Ansible playbook is performed as a last step.
+
+* create configuration file _system/host_vars/gislab-unit_ and place there your configuration which you want to override
+
+* run following command to execute Ansible playbook
+```
+$ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> system/gislab.yml
+```
