@@ -52,3 +52,5 @@ GIS.lab configuration is done in _system/host_vars/<inventory-server-name>_ file
 ```
 $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> system/gislab.yml
 ```
+
+Now, you can start using your GIS.lab Unit machine. Create user accounts by _gislab-adduser_ command and allow their client machines by sunning _gislab-machine_.
