@@ -33,4 +33,12 @@ GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve 
 $ ip addr | grep eth0
 ```
 
-* prepare Ansible inventory file
+* create Ansible inventory file _gislab-unit.inventory_ with following content (replace <gislab-unit-ip> with IP address detected in previous step)
+```
+gislab-unit ansible_ssh_host=<gislab-unit-ip> ansible_ssh_user=ubuntu
+```
+
+* run following command to execute Ansible playbook
+```
+ $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> gislab-unit/gislab-unit.yml
+```
