@@ -49,7 +49,8 @@ $ vagrant ssh gislab_vagrant
 $ gislab-machine -a <MAC-address-of-virtual-client-machine>
 ```
 
-Start _GIS.lab client_ virtual machine, log in and enjoy.
+## Virtual client start
+Start _GIS.lab client_ virtual machine, by pressing _Start_ button in _VirtualBox Manager_, log in and enjoy.
 ![VirtualBox client](images/virtualbox-client/gislab-vb-client-qgis.jpg)
 
 ## Additional configuration
