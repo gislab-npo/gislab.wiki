@@ -3,12 +3,12 @@ Physical client mode is preferred way of launching GIS.lab client, because it pr
 To run physical client, it is required to connect machine running GIS.lab server and client machines via Gigabit switch and cables (CAT 5e or higher).
 
 ### PXE boot
-PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running. Booting from PXE requires to instruct client machine to boot from other device as it is usually doing so. On newer computers it is required to disable _Secure boot_ and/or enable _Legacy Mode_.
+PXE boot is a default boot mode for GIS.lab clients. Booting from PXE requires to instruct client machine to boot from other device as it is usually doing so. On newer computers it is also required to disable _Secure boot_ and/or enable _Legacy Mode_.
 
-There are multiple possibilities how to boot from PXE:
+There are multiple possibilities how to instruct client machine to boot from PXE:
 * press some F-key (depends on vendor) at machine start which will temporary instruct machine to boot from PXE 
 * press some F-key (depends on vendor) at machine start to launch boot manager, choose _PXE_ or _PCI LAN_ in boot menu to boot from PXE
-* set PXE|LAN boot as first choice in BIOS configuration and restart machine to boot from PXE
+* set _PXE_ or _LAN_ as first boot device in BIOS configuration, save and restart machine to boot from PXE
 
 Here is an example procedure of enabling PXE boot for Lenovo ThinkPad
 * boot up computer
@@ -27,7 +27,7 @@ To enable HTTP boot, it is needed to create bootable USB stick from special ISO 
 Insert free USB stick in to your Linux workstation machine, if it is automatically mounted, unmount it. 
 Run `dmesg` command to detect device assigned to your USB stick by operating system (it should be something like _/dev/sd[x]_).
 
-Unpack ISO image and burn it to your USB stick. Be careful to choose correct output device without a partition number. 
+Unpack ISO image and burn it to your USB stick. Be careful to choose correct output device without a partition number.
 ```
 $ gunzip -c ./gislab-client-loader.iso.gz > ./gislab-client-loader.iso
 $ sudo dd if=./gislab-client-loader.iso of=/dev/sd[x]
