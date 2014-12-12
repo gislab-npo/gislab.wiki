@@ -11,6 +11,8 @@ Do not create any virtual hard drive
 ![VirtualBox client](images/virtualbox-client/vb-client-hard-drive.png)
 
 ### PXE boot
+PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running.
+
 Configure boot order to boot only from network and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
 
