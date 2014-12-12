@@ -11,6 +11,8 @@ Do not create any virtual hard drive
 ![VirtualBox client](images/virtualbox-client/vb-client-hard-drive.png)
 
 ### PXE boot
+PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running.
+
 Configure boot order to boot only from network and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
 
@@ -18,7 +20,7 @@ Configure network adapter in bridged mode, make sure you select _PCnet-FAST III 
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
 ### HTTP boot
-In addition to default PXE boot method, GIS.lab clients can boot also directly from GIS.lab server using HTTP boot method. This method has some important advantages over PXE:
+In addition to default PXE boot method, GIS.lab clients can boot also directly from GIS.lab server using HTTP boot method. Here are some advantages over PXE which are valid for virtual clients:
 
 * it allows to use para-virtualized network adapter for Virtual clients (VirtualBox), which is many times faster than network adapter used for PXE
 * it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab instances are running in one network
@@ -38,6 +40,8 @@ Add virtual _gislab-client-loader.iso_ file as virtual CD/DVD (Settings > Storag
 Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
+See [HTTP boot page](HTTP-boot) for more details.
+
 ## Enabling client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
 
@@ -47,7 +51,8 @@ $ vagrant ssh gislab_vagrant
 $ gislab-machine -a <MAC-address-of-virtual-client-machine>
 ```
 
-Start _GIS.lab client_ virtual machine, log in and enjoy.
+## Virtual client start
+Start _GIS.lab client_ virtual machine, by pressing _Start_ button in _VirtualBox Manager_, log in and enjoy.
 ![VirtualBox client](images/virtualbox-client/gislab-vb-client-qgis.jpg)
 
 ## Additional configuration
