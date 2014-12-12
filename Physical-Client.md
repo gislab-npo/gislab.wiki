@@ -35,7 +35,7 @@ $ sudo dd if=./gislab-client-loader.iso of=/dev/sd[x]
 
 Insert prepared USB stick in to client machine and instruct it to boot from it.
 
-See [HTTP boot page](HTTP-boot) for more details.
+See [HTTP boot page](Client-HTTP-boot) for more details.
 
 ## Enabling client machine
 By default, no client machines are allowed to boot from server. To allow client machine, run following command on server:
