@@ -40,7 +40,7 @@ Add virtual _gislab-client-loader.iso_ file as virtual CD/DVD (Settings > Storag
 Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
-See [HTTP boot page](HTTP-boot) for more details.
+See [HTTP boot page](Client-HTTP-boot) for more details.
 
 ## Enabling client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
