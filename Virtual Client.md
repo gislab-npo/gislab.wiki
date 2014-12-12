@@ -29,6 +29,15 @@ To enable HTTP boot, special boot ISO image exists in _http-boot_ directory. Unp
 $ gunzip -c ./gislab-client-loader.iso.gz > ./gislab-client-loader.iso
 ```
 
+Configure boot order to boot only from CD/DVD and enable IO APIC (Settings > System)  
+![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot.png)
+
+Add virtual _gislab-client-loader.iso_ file as virtual CD/DVD (Settings > Storage)
+![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot-iso.png)
+
+Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
+![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
+
 ## Enabling client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
 
