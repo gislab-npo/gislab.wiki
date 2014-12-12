@@ -16,7 +16,7 @@ Here is an example procedure of enabling PXE boot for Lenovo ThinkPad
 * once you press F10, reboot then press F12. You should now be at the boot menu. Select PCI LAN. Press Enter
 
 ## Enabling client machine
-By default no client machines are allowed to boot from server. To allow client machine, run following command on server:
+By default, no client machines are allowed to boot from server. To allow client machine, run following command on server:
 ```
 $ gislab-machines -a "<MAC address>"
 ```
