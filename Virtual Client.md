@@ -3,19 +3,33 @@ Running GIS.lab virtual client mode is very useful when you want to keep working
 ## Installation
 Download and install VirtualBox for your system from https://www.virtualbox.org/wiki/Downloads .
 
+## Virtual machine creation
 Create new virtual machine in VirtualBox (Machine > New) with following configuration:  
 ![VirtualBox client](images/virtualbox-client/vb-client-new.png)
 
 Do not create any virtual hard drive  
 ![VirtualBox client](images/virtualbox-client/vb-client-hard-drive.png)
 
+### PXE boot
 Configure boot order to boot only from network and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
 
 Configure network adapter in bridged mode, make sure you select _PCnet-FAST III (Am79C973)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
-_Paravirtualizad Network (virtio-net)_ provides much more better performance over _PCnet-FAST III (Am79C973)_, but requires to boot with different method (HTTP boot) (TODO: add HTTP boot howto).
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
+### HTTP boot
+In addition to default PXE boot method, GIS.lab clients can boot also directly from GIS.lab server using HTTP boot method. This method has some important advantages over PXE:
+
+* it allows to use para-virtualized network adapter for Virtual clients (VirtualBox), which is many times faster than network adapter used for PXE
+* it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab instances are running in one network
+* boot process is faster
+
+To enable HTTP boot, special boot ISO image exists in _http-boot_ directory. Unpack it by following command:
+```
+$ gunzip -c ./gislab-client-loader.iso.gz > ./gislab-client-loader.iso
+```
+
+## Enabling client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
 
 Log in to GIS.lab server and allow your client machine to connect. 
