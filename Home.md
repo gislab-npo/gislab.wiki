@@ -4,6 +4,7 @@ _This documentation is valid only for development version. Documentation for oth
 * [Quick Start](wiki/Quick-Start) - detailed instructions for installation to virtual machine  
 * [Virtual client](wiki/Virtual-Client) - instructions for launching client in virtual mode  
 * [Physical client](wiki/Physical-Client) - instructions for launching client in physical mode  
+* [Client HTTP boot](wiki/Client-HTTP-boot) - details on advanced client HTTP boot mode  
 * [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) -  list of administrator commands  
 * [GIS Project Creation](wiki/GIS-Project) - instructions for creating simple GIS project and publishing it on web
 * [GIS.lab Unit](wiki/GIS.lab-Unit) - instructions for GIS.lab Unit machine installation
