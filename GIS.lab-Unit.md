@@ -21,7 +21,7 @@ GIS.lab runs only with Ubuntu 12.04 Precise. Following steps will guide you to i
 
 * attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine
 
-* insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press ?TODO? key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
+* insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press F10 key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
 
 * remove USB stick used for installation
 
