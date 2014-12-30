@@ -52,7 +52,13 @@ gislab-unit ansible_ssh_host=<gislab-unit-ip-address> ansible_ssh_user=ubuntu
 ## GIS.lab installation
 It is recommended to set at least some basic configuration before GIS.lab installation is performed. GIS.lab configuration is done in _system/host_vars_ directory. Configuration files placed in to this directory are automatically overriding default configuration set in _system/group_vars/all_. The most important task is to set _GISLAB_NETWORK_,  to value which is not in conflict with your LAN configuration.
 
-* create configuration file _system/host_vars/gislab-unit_ and place there your configuration which you want to override
+* create configuration file _system/host_vars/gislab-unit_ and set _GISLAB_NETWORK_ and other configuration there
+```
+# GIS.lab Unit example configuration file
+
+GISLAB_NETWORK: 192.168.19
+GISLAB_APT_HTTP_PROXY: http://192.168.1.218:3142
+```
 
 
 Once GIS.lab is configured, installation can be performed.
