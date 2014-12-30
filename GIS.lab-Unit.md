@@ -29,7 +29,7 @@ $ sudo dd if=gislab-unit.iso of=/dev/sd[x] bs=1M
 
 * remove USB stick used for installation
 
-## SSD disk usage optimization
+## GIS.lab Unit pre-installation
 GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve longer lifetime, some special configuration must be performed. Special Ansible playbook exists for this task.
 
 * power on GIS.lab Unit machine
@@ -44,15 +44,18 @@ $ ip addr | grep eth0
 gislab-unit ansible_ssh_host=<gislab-unit-ip-address> ansible_ssh_user=ubuntu
 ```
 
-* run following command to execute Ansible playbook
+* run following command to execute Ansible playbook, GIS.lab Unit will reboot when finished
 ```
  $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> gislab-unit/gislab-unit.yml
 ```
 
-## GIS.lab configuration and installation
-GIS.lab configuration is done in _system/host_vars_ directory. Configuration placed in to this directory will override default one set in _system/group_vars/all_. The most important is to set _GISLAB_NETWORK_ to value which is not in conflict with your LAN. Then, GIS.lab installation from Ansible playbook is performed as a last step.
+## GIS.lab installation
+It is recommended to set at least some basic configuration before GIS.lab installation is performed. GIS.lab configuration is done in _system/host_vars_ directory. Configuration files placed in to this directory are automatically overriding default configuration set in _system/group_vars/all_. The most important task is to set _GISLAB_NETWORK_,  to value which is not in conflict with your LAN configuration.
 
 * create configuration file _system/host_vars/gislab-unit_ and place there your configuration which you want to override
+
+
+Once GIS.lab is configured, installation can be performed.
 
 * run following command to execute Ansible playbook
 ```
