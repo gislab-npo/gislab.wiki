@@ -40,7 +40,7 @@ $ ip addr | grep eth0
 
 * create Ansible inventory file _gislab-unit.inventory_ with following content (replace <gislab-unit-ip> with IP address detected in previous step)
 ```
-gislab-unit ansible_ssh_host=<gislab-unit-ip> ansible_ssh_user=ubuntu
+gislab-unit ansible_ssh_host=<gislab-unit-ip-address> ansible_ssh_user=ubuntu
 ```
 
 * run following command to execute Ansible playbook
