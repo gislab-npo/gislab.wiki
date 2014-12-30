@@ -1,4 +1,4 @@
-_Following procedure is assuming that GIS.lab Unit machine is going to be installed and used in network with automatic IP address assigning from DHCP server._
+_Following procedure is assuming that GIS.lab Unit machine is going to be installed in network with automatic IP address assigning from DHCP server._
 
 # Hardware
 * Intel NUC CPU Intel Core i5 Ivy Bridge DC53427HYE
@@ -11,25 +11,26 @@ _Following procedure is assuming that GIS.lab Unit machine is going to be instal
 
 # Installation
 ## Basic operating system installation
-GIS.lab runs only with Ubuntu 12.04 Precise. Following steps will guide you to install basic operating system with default 'ubuntu' user, password 'ubuntu' created. Network setting is configured to automatically obtain IP address from DHCP server.
+Current GIS.lab version runs with Ubuntu 12.04 Precise. Following steps will guide you to install basic operating system with default 'ubuntu' super user account (password 'ubuntu'). Network setting is configured to automatically obtain IP address from DHCP server.
 
-* download latest Ubuntu 12.04 Precise AMD 64 server installation ISO image from http://releases.ubuntu.com/precise
+* download latest Ubuntu 12.04 Precise AMD64 server installation ISO image from http://releases.ubuntu.com/precise
 
-* use script _gislab-unit/gislab-unit-iso.sh_ to create GIS.lab Unit installation ISO image from Ubuntu image downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options
+* use script _gislab-unit/gislab-unit-iso.sh_ to create custom GIS.lab Unit installation ISO image file from original Ubuntu Server ISO image file downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options.
+This image will be used for automatic installation of basic operating system on GIS.lab Unit machine.
 
-* prepare bootable installation USB stick from GIS.lab Unit ISO image created in previous step. In Ubuntu you can use _Startup Disk Creator_ application. There is also a possibility to place ISO using _dd_ command, but it is not working for all USB stick types (I do not know why).
+* prepare bootable installation USB stick from custom GIS.lab Unit ISO image file created in previous step. In Ubuntu you can use _Startup Disk Creator_ application. There is also a possibility to place ISO using _dd_ command, but it is not working for all USB stick types (I do not know why).
 ```
 $ sudo dd if=gislab-unit.iso of=/dev/sd[x] bs=1M
 ```
 
 * attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine
 
-* insert USB stick prepared in previous step to GIS.lab Unit machine, power it on, press F10 key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
+* insert USB stick prepared in previous step in to GIS.lab Unit machine, power it on, press F10 key to run boot manager and select boot from USB. Then, fully automatic installation should start. When finished, machine will be turned of.
 
 * remove USB stick used for installation
 
 ## SSD disk usage optimization
-GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve longer lifetime some special configuration must be performed. Special Ansible playbook exists for this task.
+GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve longer lifetime, some special configuration must be performed. Special Ansible playbook exists for this task.
 
 * power on GIS.lab Unit machine
 
@@ -38,7 +39,7 @@ GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve 
 $ ip addr | grep eth0
 ```
 
-* create Ansible inventory file _gislab-unit.inventory_ with following content (replace <gislab-unit-ip> with IP address detected in previous step)
+* create Ansible inventory file _gislab-unit.inventory_ with following content (replace <gislab-unit-ip-address> with IP address detected in previous step)
 ```
 gislab-unit ansible_ssh_host=<gislab-unit-ip-address> ansible_ssh_user=ubuntu
 ```
