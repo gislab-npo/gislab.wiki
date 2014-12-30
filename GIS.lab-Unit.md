@@ -11,7 +11,7 @@ _Following procedure is assuming that GIS.lab Unit machine is going to be instal
 
 # Installation
 ## Basic operating system installation
-Current GIS.lab version runs with Ubuntu 12.04 Precise. Following steps will guide you to install basic operating system with default 'ubuntu' super user account (password 'ubuntu'). Network setting is configured to automatically obtain IP address from DHCP server.
+Current GIS.lab version runs on top of Ubuntu 12.04 Precise. Following steps will guide you to install basic Ubuntu operating system, with default 'ubuntu' super user account (password 'ubuntu'). Network is configured to automatically obtain IP address from DHCP server.
 
 * download latest Ubuntu 12.04 Precise AMD64 server installation ISO image from http://releases.ubuntu.com/precise
 
