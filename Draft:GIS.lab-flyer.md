@@ -5,6 +5,7 @@
 * plug and play
 * rapid maps creation - from raw data to web application in one minute
 * mobile interface (near future)
+* collaboration tools
 * computing resources sharing
 
 ## Features
