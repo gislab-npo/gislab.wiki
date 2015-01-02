@@ -7,5 +7,5 @@
 * **tickets**: [#334](../issues/334)
 
 ## Web administration interface
-* **description** Development of web administration console which will serve as equivalent tool to command line administrator tools
+* **description** development of web administration console which will serve as equivalent tool to command line administrator tools
 * **tickets**: [#297](../issues/297)
