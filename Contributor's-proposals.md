@@ -1,4 +1,4 @@
-Dear all current and potential GIS.lab contributors. Here is a list of our favourite proposals of new features to develop.
+Dear all current and potential GIS.lab contributors. Here is a list of our favourite proposals for new features development.
 If you are considering to start working on something from this list, please announce this intent on [GIS.lab's mailing list](http://lists.osgeo.org/cgi-bin/mailman/listinfo/gis.lab) to avoid duplicate work and get support and ideas from others.
 
 
