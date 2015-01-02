@@ -21,7 +21,7 @@ We assume, that GIS.lab is installed on Linux laptop to VirtualBox virtual machi
 
 
 # GIS.lab Unit
-We assume, that GIS.lab Unit machine it is installed as it is documented on [GIS.lab Unit](GIS.lab-Unit) page.
+We assume, that GIS.lab Unit machine is installed as it is documented on [GIS.lab Unit](GIS.lab-Unit) page.
 
 ## Existing LAN with DHCP server
 **Description**: GIS.lab Unit is deployed in existing LAN (192.168.1.0/24), which already contains DHCP server and many non GIS.lab machines and network is connected to Internet.
