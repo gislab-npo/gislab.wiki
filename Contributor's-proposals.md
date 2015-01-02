@@ -24,3 +24,7 @@ Dear all current and potential GIS.lab contributors. Here is a list of our favou
 ## WPS service integration
 * **description**: idea is to use QGIS and Processing plugin as an IDE for creation of complex data processing or querying which can be attached within GIS project and accessible from GIS.lab Web as WPS service. WPS service will be running under GIS.lab's OWS load ballancer, which will allow running parallel processing
 * **tickets**: [#237](../issues/237)
+
+## UEFI client boot support
+* **description**: implementation of UEFI client boot support
+* **tickets**: [#330](../issues/330)
