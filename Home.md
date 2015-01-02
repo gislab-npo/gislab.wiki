@@ -26,6 +26,9 @@ _This documentation is valid only for development version. Documentation for oth
 ## Sponsors
 * GISTA s.r.o., www.gista.sk 
 
+## Contact
+* GIS.lab mailing list - http://lists.osgeo.org/cgi-bin/mailman/listinfo/gis.lab
+
 ## Credits
 * VirtualBox - https://www.virtualbox.org/
 * XUBUNTU Linux - http://xubuntu.org/
