@@ -12,7 +12,7 @@
 * OWS services - WMS, WFS
 * web interface
 * collaboration tools
-* free software
+* built on top of QGIS and other free software
 
 ## Software
 * QGIS
