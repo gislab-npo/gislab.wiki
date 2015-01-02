@@ -87,7 +87,7 @@ $ git clone https://github.com/imincik/gis-lab.git
 ### Configuration
 GIS.lab is designed to install and run out-of-box with default configuration. However, it is required to change default network configuration variable _GISLAB_NETWORK_, if GIS.lab's default network range (192.168.50.0/24) already exists in LAN, where GIS.lab is going to be deployed, to prevent IP conflicts.
 
-We kindly invite you to briefly look at default GIS.lab configuration file which exists in _system/group_vars/all_. If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox place customized configuration to _system/host_vars/gislab_vagrant_ instead (for other deployment types consult Ansible documentation).
+We kindly invite you to briefly look at default GIS.lab configuration file, which exists in _system/group_vars/all_. If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox, place configuration variables you want to change to _system/host_vars/gislab_vagrant_ instead (for other deployment types consult Ansible documentation).
  
 
 ### GIS.lab installation
