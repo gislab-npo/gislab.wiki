@@ -1,8 +1,11 @@
 _This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
 
-**BIG FAT WARNING:** GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network configuration. Launching GIS.lab server without proper configuration can seriously break your network.   
+**BIG FAT WARNINGS:**
 
-Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses. Do not change this configuration when you are connecting to your corporate LAN.  
+1. GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network configuration. Launching GIS.lab server without proper configuration can seriously break your network.   
+Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses and thus it prevents damage to your network. Do not change this configuration when you are connecting to your corporate LAN.
+
+2. GIS.lab creates it's own network. By default it is in range 192.168.50.0/24. If this range already exists in LAN where GIS.lab is going to be deployed, it is required to change _GISLAB_NETWORK_ configuration to some other value, otherwise IP conflicts may occur. See [Confoguration](#Configuration) section for information about changing GIS.lab configuration.
 
 
 ## Command line interface
@@ -82,8 +85,9 @@ $ git clone https://github.com/imincik/gis-lab.git
 ```
 
 ### Configuration
-GIS.lab is designed to install and run out-of-box with default configuration. It is recommended to leave it as is for the first run.  
-However, we kindly invite you to briefly look at default GIS.lab configuration file which exists  in _system/group_vars/all_. If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox place your overriding configuration to _system/host_vars/gislab_vagrant_ instead (for other deployment types consult Ansible documentation).
+GIS.lab is designed to install and run out-of-box with default configuration. However, it is required to change default network configuration variable _GISLAB_NETWORK_, if GIS.lab's default network range (192.168.50.0/24) already exists in LAN, where GIS.lab is going to be deployed, to prevent IP conflicts.
+
+We kindly invite you to briefly look at default GIS.lab configuration file which exists in _system/group_vars/all_. If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox place customized configuration to _system/host_vars/gislab_vagrant_ instead (for other deployment types consult Ansible documentation).
  
 
 ### GIS.lab installation
