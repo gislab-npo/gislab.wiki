@@ -18,7 +18,7 @@ Current GIS.lab version runs on top of Ubuntu 12.04 Precise. Following steps wil
 * use script _gislab-unit/gislab-unit-iso.sh_ to create custom GIS.lab Unit installation ISO image file from original Ubuntu Server ISO image file downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options.
 This image will be used for automatic installation of basic operating system on GIS.lab Unit machine.
 
-* prepare bootable installation USB stick from custom GIS.lab Unit ISO image file created in previous step. In Ubuntu you can use _Startup Disk Creator_ application.
+* prepare bootable installation USB stick from custom GIS.lab Unit ISO image file created in previous step. On Ubuntu, you can use _Startup Disk Creator_ application or UNetbootin which exists also for other Linux distributions
 
 * attach power supply, HDMI display, keyboard and Ethernet cable in to GIS.lab Unit machine
 
