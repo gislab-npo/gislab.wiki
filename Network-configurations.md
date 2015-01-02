@@ -32,7 +32,32 @@ GIS.lab Unit is deployed in existing LAN (192.168.1.0/24), which already contain
 ## Separate network
 GIS.lab Unit is deployed in network specially created by GIS.lab vendor, where only GIS.lab machines are connected. Internet access is provided by laptop running Linux which is connected to Internet via WiFi and to GIS.lab network via Ethernet cable. Network contains only GIS.lab machines.
 
+In this case, it is required to change GIS.lab Unit's wired network adapter configuration to static IP addres and allow connection forwarding on laptop.
+
 ### Configuration
 **Laptop - wired adapter**: static IP address: IP: 192.168.5.1, mask: 255.255.255.0, gateway: 0.0.0.0, DNS: 8.8.8.8 (Network Manager)  
 **Laptop - wireless adapter**: connected to Internet (Network Manager)  
 **GISLAB_NETWORK**: 192.168.50  
+
+* to set static IP address on GIS.lab Unit machine, update the content of _/etc/network/interfaces_ file to following and reboot machine:
+```
+auto lo
+  iface lo inet loopback
+
+auto eth0
+  iface eth0 inet static
+  address 192.168.5.5
+  netmask 255.255.255.0
+  gateway 192.168.5.1
+  dns-nameservers 8.8.8.8
+```
+
+```
+$ sudo reboot
+```
+
+* to allow connection forwarding on laptop run following commands on laptop:
+```
+$ sudo sysctl -w net.ipv4.ip_forward=1
+$ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
+```
