@@ -13,3 +13,7 @@
 ## GIS.lab user docummentation
 * **description**: comprehensive docummentation to spatial and non spatial data usage, processing, analysis and GIS.lab Web project creation
 * **tickets**: [#335](../issues/335)
+
+## Docker integration
+* **description**: Docker containers will serve as the only one possibility to extend services provided by GIS.lab. We wan to develop simple infrastructure, which will allow system administrator to upload Dockerfile and some meta-data file to GIS.lab server, build it and integrate to server's services
+* **tickets**: [#298](../issues/298)
