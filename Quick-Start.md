@@ -5,7 +5,7 @@ _This page describes installation of GIS.lab development version in virtual mach
 1. GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network configuration. Launching GIS.lab server without proper configuration can seriously break your network.   
 Default _GISLAB_UNKNOWN_MAC_POLICY=deny_ configuration is used to restrict access to GIS.lab's DHCP server by MAC addresses and thus it prevents damage to your network. Do not change this configuration when you are connecting to your corporate LAN.
 
-2. GIS.lab creates it's own network. By default it is in range 192.168.50.0/24. If this range already exists in LAN where GIS.lab is going to be deployed, it is required to change _GISLAB_NETWORK_ configuration to some other value, otherwise IP conflicts may occur. See [Confoguration](#Configuration) section for information about changing GIS.lab configuration.
+2. GIS.lab creates it's own network. By default it is in range 192.168.50.0/24. If this range already exists in LAN where GIS.lab is going to be deployed, it is required to change _GISLAB_NETWORK_ configuration to some other value, otherwise IP conflicts may occur. See [Configuration](#configuration) section for information about changing GIS.lab configuration.
 
 
 ## Command line interface
