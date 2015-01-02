@@ -1,3 +1,7 @@
 ## Mobile interface
-* **description**: native or HTML5 interface for Android and iPhone devices containing equivalent features to GIS.lab Web
+* **description**: development of native or HTML5 interface for Android and iPhone devices containing equivalent features to GIS.lab Web
 * **tickets**: [#66](../issues/66)
+
+## GIS.lab Python library
+* **description** development of Python library which will allow to list, manage and backup GIS.lab user's accounts and will replace Bash code in gislab-adduser|deluser|backupuser|restoreuser|password .
+* **tickets**: [#334](../issues/334)
