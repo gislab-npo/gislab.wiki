@@ -63,4 +63,4 @@ $ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
 ```
 
 # Known issues
-* [#333](../issues/333)
+* [#333](../issues/333) - GIS.lab client boot takes very long time
