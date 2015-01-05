@@ -1,7 +1,5 @@
 This page tries to collect documentation to some of the most common network configurations used for GIS.lab deployment. We assume, that in all cases, machines are connected to Ethernet network with Gigabit switch and at least _CAT5 e_ Ethernet cables.
 
-Please note, that we are currently working on this [#333](../issues/333) bug.  
-
 # GIS.lab server running in VirtualBox
 We assume, that GIS.lab is installed on Linux laptop to VirtualBox virtual machine using Vagrant as it is documented on [Quick Start](Quick-Start) page.
 
@@ -63,3 +61,6 @@ $ sudo reboot
 $ sudo sysctl -w net.ipv4.ip_forward=1
 $ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
 ```
+
+# Known issues
+* [#333](../issues/333)
