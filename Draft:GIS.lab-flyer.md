@@ -7,6 +7,7 @@
 * mobile interface (near future)
 * collaboration tools
 * computing resources sharing
+* free software
 
 ## Features
 * spatial and non-spatial data storage, creation, processing and analysis
