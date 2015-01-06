@@ -7,6 +7,7 @@
 * mobile interface (near future)
 * collaboration tools
 * computing resources sharing
+* extensible with Docker containers
 * free software
 
 ## Features
