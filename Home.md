@@ -8,6 +8,7 @@ _This documentation is valid only for development version. Documentation for oth
 * [Administrator Command Line Interface (CLI)](wiki/Administrator-Command-Line-Interface-(CLI)) -  list of administrator commands  
 * [GIS Project Creation](wiki/GIS-Project) - instructions for creating simple GIS project and publishing it on web
 * [GIS.lab Unit](wiki/GIS.lab-Unit) - instructions for GIS.lab Unit machine installation
+* [Network configurations](wiki/Network-configurations) - most common network configurations
 
 ## Get Involved
 * [Get Involved](wiki/Get-Involved) - team structure with list of required skills and responsibilities  
