@@ -1,7 +1,8 @@
-GIS.lab projects are created in application called _GIS.lab Desktop_, which is our fork of QGIS improved with bug fixes and features. GIS.lab Web application will automatically load all project's configuration and will try its best to produce equivalent project in web.
+__GIS.lab__ projects are created and managed by __QGIS__ application, which is a main tool for all geospatial tasks. GIS.lab is containing its own version of QGIS, which is improved with bug fixes and features and it is accessible under _GIS.lab Desktop_ item in _GIS.lab_ applications menu.
+
+__GIS.lab Web__ client is automatically publishing all GIS projects created in desktop to web environment.
 
 Following steps will create simplest possible GIS project and will publish it on web.
-
 
 ## Log in
 * log in to GIS.lab session using 'lab1' user credentials
