@@ -5,10 +5,15 @@ GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS
 * automaticka instalacia, alebo okamzite nasadenie pomocou GIS.lab Unit
 * bezudrzbove desktopove klientske zariadenia s vysokym vykonom, ktore bezia bez akejkolvek instalacie
 * webove a mobilne (vo vyvoji) rozhranie
+* zdielanie vykonu medzi vsetkymi zariadeniami pripojenymi v sieti
 * integracia volne dostupneho GIS softveru do jedneho specializovaneho prostredia, ktore znizuje naroky na schopnosti pouzivatela potrebne pre pracu
 * webove administratorske rozhranie (vo vyvoji)
 * system je mozne nasadit v lokalnej sieti, v datacentre alebo v cloude
 
-### Sluzby
-
+### Funkcionalita
+* ukladanie a zdielanie priestorovych a nepriestorovych dat
+* tvorba a spracovanie dat, analyzy
+* tvorba kartografickych vystupov
+* publikacia map na webe a v mobilnych zariadeniach
+* nastroje pre spolupracu
 
