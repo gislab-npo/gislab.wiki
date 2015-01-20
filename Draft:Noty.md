@@ -17,3 +17,5 @@ GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS
 * publikacia map na webe a v mobilnych zariadeniach
 * nastroje pre spolupracu
 
+## Mozem si GIS.lab niekde kupit ?
+GIS.lab je momentalne vo faze vyvoja, komercne nasadenie planujeme v roku 2016. Momentalne hladame partnerov na testovanie spolupracu pri vyvoji vo forme pripomienok alebo aj samotneho vyvoja.
