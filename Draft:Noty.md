@@ -7,7 +7,7 @@ GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS
 * bezudrzbove desktopove klientske zariadenia s vysokym vykonom, ktore bezia bez akejkolvek instalacie
 * webove a mobilne (vo vyvoji) rozhranie
 * zdielanie vykonu medzi vsetkymi zariadeniami pripojenymi v sieti
-* integracia volne dostupneho GIS softveru do jedneho specializovaneho prostredia, ktore znizuje naroky na schopnosti pouzivatela potrebne pre pracu
+* integracia volne dostupneho GIS softveru do jedneho specializovaneho prostredia, ktore znizuje naroky na schopnosti pouzivatela potrebne pre pracu, podpora a opravy chyb
 * webove administratorske rozhranie (vo vyvoji)
 * system je mozne nasadit v lokalnej sieti, v datacentre alebo v cloude
 
