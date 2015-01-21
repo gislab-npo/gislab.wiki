@@ -3,6 +3,7 @@ GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS
 
 ### Hlavne vyhody
 * automaticka instalacia, alebo okamzite nasadenie pomocou GIS.lab Unit
+* centralna sprava vsetkych klientskych zariadeni, pouzivatelskych uctov a zalohovania
 * bezudrzbove desktopove klientske zariadenia s vysokym vykonom, ktore bezia bez akejkolvek instalacie
 * webove a mobilne (vo vyvoji) rozhranie
 * zdielanie vykonu medzi vsetkymi zariadeniami pripojenymi v sieti
