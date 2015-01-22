@@ -1,15 +1,22 @@
 # Co je GIS.lab ?
-GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS infrastruktury na minimum.
+GIS.lab sluzi pre super rychle a super lacne nasadenie a spravu kompletnej GIS infrastruktury, ktora ponuka velmi efektivnu pracu a vysoky vykon.
 
-### Hlavne vyhody
-* automaticka instalacia, alebo okamzite nasadenie pomocou GIS.lab Unit
-* centralna sprava vsetkych klientskych zariadeni, pouzivatelskych uctov a zalohovania
-* bezudrzbove desktopove klientske zariadenia s vysokym vykonom, ktore bezia bez akejkolvek instalacie
-* webove a mobilne (vo vyvoji) rozhranie
-* zdielanie vykonu medzi vsetkymi zariadeniami pripojenymi v sieti
-* integracia volne dostupneho GIS softveru do jedneho specializovaneho prostredia, ktore znizuje naroky na schopnosti pouzivatela potrebne pre pracu, podpora a opravy chyb
-* webove administratorske rozhranie (vo vyvoji)
-* system je mozne nasadit v lokalnej sieti, v datacentre alebo v cloude
+### Rychle nasadenie:
+* pri rieseni GIS lab Unit sa nic neinstaluje - je potrebne iba prepojit Unit a akelkolvek klientske pocitace kablami
+
+### Efektivita prace:
+* mapa na web a do mobilu (VV) za jednu minutu
+
+### Cena:
+* cena za softver je nulova - volne dostupny softver
+
+### Sprava:
+* bezudrzbove klientske stanice, centralna sprava pouzivatelov a zaloh, webove administratorske rozhranie (VV)
+
+### Vykon:
+* cim je vacsie mnozstvo pripojenych pocitacov do GIS.lab siete, tym je vacsi aj jej vypoctovy vykon
+
+** VV - vo vyvoji
 
 ### Funkcionalita
 * ukladanie a zdielanie priestorovych a nepriestorovych dat
@@ -17,6 +24,7 @@ GIS.lab je system, ktory znizuje naklady na zriadenie a prevadzku kompletnej GIS
 * tvorba kartografickych vystupov
 * publikacia map na webe a v mobilnych zariadeniach
 * nastroje pre spolupracu
+
 
 ## Mozem si GIS.lab niekde kupit ?
 GIS.lab je momentalne vo faze vyvoja, komercne nasadenie planujeme v roku 2016. Momentalne hladame partnerov na testovanie spolupracu pri vyvoji vo forme pripomienok alebo aj samotneho vyvoja.
