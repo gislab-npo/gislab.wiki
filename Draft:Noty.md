@@ -1,5 +1,5 @@
 # Co je GIS.lab ?
-GIS.lab sluzi pre super rychle a super lacne nasadenie a efektivnu spravu kompletnej GIS infrastruktury, ktora umoznuje velmi efektivnu pracu.
+GIS.lab sluzi pre super rychle a super lacne nasadenie a efektivnu spravu kompletnej GIS infrastruktury, ktora umoznuje velmi efektivnu timovu pracu.
 
 __Rychle nasadenie__:
 * pri rieseni GIS lab Unit sa nic neinstaluje - je potrebne iba prepojit Unit a akelkolvek klientske pocitace kablami
