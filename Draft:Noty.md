@@ -2,7 +2,7 @@
 GIS.lab sluzi pre super rychle a super lacne nasadenie a efektivnu spravu kompletnej GIS infrastruktury.
 
 __Rychle nasadenie__:
-* GIS lab Unit: ziadna instalacia, je potrebne iba prepojit Unit a akelkolvek klientske pocitace kablami
+* GIS lab Unit: ziadna instalacia, staci prepojit Unit a akelkolvek klientske pocitace kablami
 
 __Efektivita prace__:
 * mapa na web a do mobilu (VV) za jednu minutu
@@ -11,10 +11,10 @@ __Sprava__:
 * bezudrzbove klientske stanice, centralna sprava pouzivatelov a zaloh, webove administratorske rozhranie (VV)
 
 __Vykon__:
-* pocitace pripojene do GIS.lab siete si rozdeluju zataz
+* zataz sa rozdeluje medzi vsetky pocitace pripojene do GIS.lab siete
 
 __Cena__:
-* cena za softver je nulova - volne dostupny softver
+* cena za softver je nulova - vsetok softver je volne dostupny
 
 ** VV - vo vyvoji
 
