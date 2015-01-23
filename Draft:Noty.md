@@ -1,20 +1,20 @@
 # Co je GIS.lab ?
-GIS.lab sluzi pre super rychle a super lacne nasadenie a efektivnu spravu kompletnej GIS infrastruktury, ktora umoznuje velmi efektivnu timovu pracu.
+GIS.lab sluzi pre super rychle a super lacne nasadenie a efektivnu spravu kompletnej GIS infrastruktury.
 
 __Rychle nasadenie__:
-* pri rieseni GIS lab Unit sa nic neinstaluje - je potrebne iba prepojit Unit a akelkolvek klientske pocitace kablami
+* GIS lab Unit: ziadna instalacia, je potrebne iba prepojit Unit a akelkolvek klientske pocitace kablami
 
 __Efektivita prace__:
 * mapa na web a do mobilu (VV) za jednu minutu
-
-__Cena__:
-* cena za softver je nulova - volne dostupny softver
 
 __Sprava__:
 * bezudrzbove klientske stanice, centralna sprava pouzivatelov a zaloh, webove administratorske rozhranie (VV)
 
 __Vykon__:
-* cim je vacsie mnozstvo pripojenych pocitacov do GIS.lab siete, tym je vacsi aj jej vypoctovy vykon
+* pocitace pripojene do GIS.lab siete si rozdeluju zataz
+
+__Cena__:
+* cena za softver je nulova - volne dostupny softver
 
 ** VV - vo vyvoji
 
