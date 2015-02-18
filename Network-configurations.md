@@ -38,30 +38,11 @@ In this case, it is required to change GIS.lab Unit's wired network adapter conf
 **Laptop - wired adapter**: static IP address: IP: 192.168.5.1, mask: 255.255.255.0, gateway: 0.0.0.0, DNS: 8.8.8.8 (Network Manager)  
 **Laptop - wireless adapter**: connected to Internet (Network Manager)  
 **GISLAB_NETWORK**: 192.168.50  
-
-* to set static IP address on GIS.lab Unit machine, update the content of _/etc/network/interfaces_ file to following and reboot machine:
-```
-auto lo
-  iface lo inet loopback
-
-auto eth0
-# iface eth0 inet dhcp 
-  iface eth0 inet static
-  address 192.168.5.5
-  netmask 255.255.255.0
-  gateway 192.168.5.1
-  dns-nameservers 8.8.8.8
-```
-
-```
-$ sudo reboot
-```
+**GISLAB_SERVER_INTEGRATION_FALLBACK_IP_ADDRESS**: 192.168.5.5  
+**GISLAB_SERVER_INTEGRATION_FALLBACK_GATEWAY**: 192.168.5.1  
 
 * to allow connection forwarding on laptop run following commands on laptop:
 ```
 $ sudo sysctl -w net.ipv4.ip_forward=1
 $ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
 ```
-
-# Known issues
-* [#333](../issues/333) - GIS.lab client boot takes very long time, when multiple DHCP server exists in LAN
