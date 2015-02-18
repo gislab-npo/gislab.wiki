@@ -41,7 +41,7 @@ In this case, it is required to change GIS.lab Unit's wired network adapter conf
 **GISLAB_SERVER_INTEGRATION_FALLBACK_IP_ADDRESS**: 192.168.5.5  
 **GISLAB_SERVER_INTEGRATION_FALLBACK_GATEWAY**: 192.168.5.1  
 
-* to allow connection forwarding on laptop run following commands on laptop:
+* to allow using laptop as Internet gateway, run following commands on laptop:
 ```
 $ sudo sysctl -w net.ipv4.ip_forward=1
 $ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
