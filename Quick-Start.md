@@ -29,9 +29,9 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 ### Software requirements
 * host machine running Linux (in our case Kubuntu 14.04 LTS)  
 * Git  
-* Ansible (in our case 1.7.2)
+* Ansible (in our case 1.8.4)
 * VirtualBox (in our case ver. 4.3)  
-* Vagrant 1.6 or higher (in our case ver. 1.6.5)  
+* Vagrant 1.7 or higher (in our case ver. 1.7.2)  
 
 ### Ansible installation
 * add Ansible repository  
