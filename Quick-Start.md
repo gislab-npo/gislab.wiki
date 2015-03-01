@@ -115,5 +115,16 @@ $ vagrant ssh
 $ sudo gislab-adduser -g User -l GIS.lab -m lab1@gis.lab -p lab lab1
 ```
 
+# Vagrant commands
+GIS.lab server launched by _Vagrant_ can be managed only by _Vagrant_ commands. Here is a list of the most important _Vagrant commands_:
+
+* vagrant up - start server  
+* vagrant halt - halt server  
+* vagrant reload - restart server  
+* vagrant destroy - delete (destroy) server  
+* vagrant ssh - connect to server via SSH  
+* vagrant status - print status information  
+* vagrant provision - update GIS.lab  
+* vagrant help - print help on Vagrant commands  
 
 Continue with [Virtual client](Virtual-Client).
