@@ -105,7 +105,7 @@ If your machine contains multiple network adapters, you will be asked to choose 
 # User accounts
 GIS.lab installation creates only superuser account _gislab_ (if password supplied at the beginning of installation). Let's create ordinary user account:
 
-* log in to GIS.lab server  
+* log in to GIS.lab server (run following command in source code directory)
 ```
 $ vagrant ssh
 ```
