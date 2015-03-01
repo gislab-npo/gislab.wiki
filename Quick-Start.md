@@ -112,7 +112,7 @@ $ vagrant ssh
 
 * run following command on GIS.lab server to create _lab1_ user account with password _lab_ 
 ```
-$ gislab-adduser -g User -l GIS.lab -m lab1@gis.lab -p lab lab1
+$ sudo gislab-adduser -g User -l GIS.lab -m lab1@gis.lab -p lab lab1
 ```
 
 
