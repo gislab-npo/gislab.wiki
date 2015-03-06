@@ -22,7 +22,7 @@ Run tests with Vagrant
 $ vagrant provision --provision-with test
 ```
 
-Runtests with Ansible
+Run tests with Ansible
 ```
 $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> system/test.yml
 ```
