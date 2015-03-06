@@ -1,19 +1,17 @@
-### Upgrade
-Currently, in this phase of development we provide only hard upgrade process where whole system including data is going to be replaced. Later we will add much more sophisticated approach. Please backup your data !
-
+## Upgrade
 Update GIS.lab sources
 ```
 $ git pull
 ```
 
-Shutdown all client machines and destroy server
+Upgrade with Vagrant
 ```
-$ vagrant destroy
+$ vagrant provision
 ```
 
-Install new version
+Upgrade with Ansible
 ```
-$ vagrant up
+$ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> system/gislab.yml
 ```
 
 
