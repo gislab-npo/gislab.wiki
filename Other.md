@@ -32,15 +32,18 @@ Direct client's system customization in chroot is more powerful method, which al
 
 Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again.
 
-#### Example custom installation of software foo from source code
+#### Example custom installation of latest GDAL version from source code
 * enter client's chroot
 ```
 $ sudo gislab-client-chroot -i
 ```
 
-* compile and install foo
+* compile and install GDAL
 ```
-$ cd foo
+$ apt-get -y install g++ subversion
+$ cd /tmp
+$ svn checkout https://svn.osgeo.org/gdal/trunk/gdal gdal
+$ cd gdal
 $ ./configure
 $ make
 $ make install
@@ -55,6 +58,12 @@ $ exit
 ```
 $ sudo gislab-client-image
 ```
+
+Do not forget to set LD_LIBRARY_PATH variable on client before running GDAL commands
+```
+$ export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+```
+
 
 ## Tests
 Run tests with Vagrant
