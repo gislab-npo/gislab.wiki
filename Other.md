@@ -62,6 +62,8 @@ $ sudo gislab-client-image
 Do not forget to set LD_LIBRARY_PATH variable on client before running GDAL commands
 ```
 $ export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+$ /usr/local/bin/ogr2ogr --version
+GDAL 2.0.0dev, released 2014/04/16
 ```
 
 
