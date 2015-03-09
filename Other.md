@@ -1,4 +1,4 @@
-## Upgrade
+## GIS.lab upgrade
 GIS.lab upgrade procedure consists from three stepe - _server software upgrade_, _client images upgrade_ and _GIS.lab system itself upgrade_. Although, it is possible to run each step separately by hand, GIS.lab provisioner is designed as idempotent task, which is capable of both, GIS.lab installation and also upgrade. This means, that GIS.lab upgrade is performed by the same provisioner command as used for GIS.lab installation. Using GIS.lab provisioner for upgrade is recommended to keep all parts of GIS.lab in consistent state.
 
 GIS.lab source code update (development version)
@@ -17,7 +17,7 @@ $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-
 ```
 
 
-## Desktop client customization
+## GIS.lab client customization
 Desktop client customization can be performed in two ways:
 * by installation of additional software from Ubuntu repositories
 * by direct customization of client's system in chroot 
