@@ -18,10 +18,38 @@ $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-
 
 
 ## Desktop client customization
-Desktop client customization can be performed by updating client's system in chroot and rebuilding client image. Two administrator scripts are used to complete this action - _gislab-client-chroot_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.
+Desktop client customization can be performed in two ways:
+* by installation of additional software from Ubuntu repositories
+* by direct modification of client's system in chroot 
 
-TODO: Example custom installation 
+To install additional software from Ubuntu repositories add custom repositories to GIS.lab installation by _GISLAB_APT_CUSTOM_REPOSITORIES_ variable and list of desired software by _GISLAB_CLIENT_INSTALL_PACKAGES_.  
+Note, that adding repository to _GISLAB_APT_CUSTOM_REPOSITORIES_ also affects server installation, which means that if added repository contains newer versions of packages than original repositories used in GIS.lab, this software will be upgraded on server.
 
+Updating client's system in chroot is more powerful method, which allows to perform any possible system modification. Two administrator scripts are used to complete this action - _gislab-client-chroot_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.
+
+### Example custom installation of software foo from source code
+* enter client's chroot
+```
+$ sudo gislab-client-chroot -i
+```
+
+* compile and install foo
+```
+$ cd foo
+$ ./configure
+$ make
+$ make install
+```
+
+* leave client's chroot
+```
+$ exit
+```
+
+* build updated image
+```
+$ gislab-client-image
+```
 
 ## Tests
 Run tests with Vagrant
