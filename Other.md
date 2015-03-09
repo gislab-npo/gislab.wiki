@@ -1,7 +1,7 @@
 ## Upgrade
-GIS.lab upgrade procedure consists from three parts - _server software upgrade_, _client images upgrade_ and _GIS.lab system itself upgrade_. Although, it is possible to run each step separately by hand, GIS.lab provisioner is designed as idempotent task, which is capable of GIS.lab installation and upgrade. This means, that GIS.lab upgrade is performed by the same provisioner command as used for GIS.lab installation. Using GIS.lab provisioner for upgrade is recommended to keep all parts of GIS.lab in consistent state.
+GIS.lab upgrade procedure consists from three stepe - _server software upgrade_, _client images upgrade_ and _GIS.lab system itself upgrade_. Although, it is possible to run each step separately by hand, GIS.lab provisioner is designed as idempotent task, which is capable of both, GIS.lab installation and also upgrade. This means, that GIS.lab upgrade is performed by the same provisioner command as used for GIS.lab installation. Using GIS.lab provisioner for upgrade is recommended to keep all parts of GIS.lab in consistent state.
 
-Update GIS.lab sources (development version)
+GIS.lab source code update (development version)
 ```
 $ git pull
 ```
