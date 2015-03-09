@@ -48,7 +48,7 @@ $ exit
 
 * build updated image
 ```
-$ gislab-client-image
+$ sudo gislab-client-image
 ```
 
 ## Tests
