@@ -30,7 +30,7 @@ Note, that adding repository to _GISLAB_APT_CUSTOM_REPOSITORIES_ also affects se
 ### Direct customization of client's system in chroot
 Direct client's system customization in chroot is more powerful method, which allows to perform any possible system modification. Two administrator scripts are used to complete this action - _gislab-client-chroot_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
 
-Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be performed again.
+Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again.
 
 #### Example custom installation of software foo from source code
 * enter client's chroot
