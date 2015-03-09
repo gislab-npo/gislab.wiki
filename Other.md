@@ -67,14 +67,3 @@ Run tests with Ansible
 ```
 $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> system/test.yml
 ```
-
-
-## Tips
-Add secondary IP address to host machine to enable connection from host machine to client machines
-```
-$ ip addr add $GISLAB_NETWORK.199/24 dev eth0
-```
-remove it with
-```
-$ ip addr del $GISLAB_NETWORK.199/24 dev eth0
-```
