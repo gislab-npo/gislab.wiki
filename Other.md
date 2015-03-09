@@ -17,6 +17,12 @@ $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-
 ```
 
 
+## Desktop client customization
+Desktop client customization can be performed by updating client's system in chroot and rebuilding client image. Two administrator scripts are used to complete this action - _gislab-client-chroot_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.
+
+TODO: Example custom installation 
+
+
 ## Tests
 Run tests with Vagrant
 * set _GISLAB_TESTS_ENABLE: yes_ in _system/host_vars/gislab_vagrant_
