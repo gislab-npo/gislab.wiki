@@ -28,14 +28,14 @@ To install additional software from Ubuntu repositories add custom repositories 
 Note, that adding repository to _GISLAB_APT_CUSTOM_REPOSITORIES_ also affects server installation, which means that if added repository contains newer versions of packages than original repositories used in GIS.lab, this software will be upgraded on server.
 
 ### Direct customization of client's system in chroot
-Direct client's system customization in chroot is more powerful method, which allows to perform any possible system modification. Two administrator scripts are used to complete this action - _gislab-client-chroot_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
+Direct client's system customization in chroot is more powerful method, which allows to perform any possible system modification. Two administrator scripts are used to complete this action - _gislab-client-shell_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
 
 Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again.
 
 #### Example custom installation of latest GDAL version from source code
 * enter client's chroot
 ```
-$ sudo gislab-client-chroot -i
+$ sudo gislab-client-shell -i
 ```
 
 * compile and install GDAL
