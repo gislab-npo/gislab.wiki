@@ -33,6 +33,11 @@ Direct client's system customization in chroot is more powerful method, which al
 Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again.
 
 #### Example custom installation of latest GDAL version from source code
+* backup client's chroot and image (total backup size is 4 GB, can take long time)
+```
+$ sudo cp -a /opt/gislab/client-desktop /opt/gislab/client-desktop.bkp
+```
+
 * enter client's chroot
 ```
 $ sudo gislab-client-shell -i
