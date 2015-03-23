@@ -15,7 +15,7 @@ Current GIS.lab version runs on top of Ubuntu 12.04 Precise. Following steps wil
 
 * download latest Ubuntu 12.04 Precise AMD64 server installation ISO image from http://releases.ubuntu.com/precise
 
-* use script _gislab-unit/gislab-unit-iso.sh_ to create custom GIS.lab Unit installation ISO image file from original Ubuntu Server ISO image file downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options.
+* use script _providers/gislab-unit/gislab-unit-iso.sh_ to create custom GIS.lab Unit installation ISO image file from original Ubuntu Server ISO image file downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options.
 This image will be used for automatic installation of basic operating system on GIS.lab Unit machine.
 
 * prepare bootable installation USB stick from custom GIS.lab Unit ISO image file created in previous step. On Ubuntu, you can use _Startup Disk Creator_ application or UNetbootin which exists also for other Linux distributions
@@ -43,7 +43,7 @@ gislab-unit ansible_ssh_host=<gislab-unit-ip-address> ansible_ssh_user=ubuntu
 
 * run following command to execute Ansible playbook, GIS.lab Unit will reboot when finished
 ```
- $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> gislab-unit/gislab-unit.yml
+ $ ansible-playbook --inventory=gislab-unit.inventory --private-key=<private-SSH-key-file> providers/gislab-unit/gislab-unit.yml
 ```
 
 ## GIS.lab installation
