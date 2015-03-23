@@ -26,7 +26,7 @@ This image will be used for automatic installation of basic operating system on 
 
 * remove USB stick used for installation
 
-## GIS.lab Unit pre-installation
+## GIS.lab Unit initialization
 GIS.lab Unit is using SSD disk as primary storage. To perform well and preserve longer lifetime, some special configuration must be performed. Special Ansible playbook exists for this task.
 
 * power on GIS.lab Unit machine
