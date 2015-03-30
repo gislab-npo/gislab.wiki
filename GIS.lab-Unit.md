@@ -2,7 +2,7 @@ _Following procedure is assuming that GIS.lab Unit machine is going to be instal
 
 # Hardware
 * Intel NUC CPU Intel Core i5 Ivy Bridge DC53427HYE
-* 8 GB RAM KINGSTON KVR16S11/8 8GB 2Rx8 1G x 64-Bit PC3-12800 CL11 204-Pin SODIMM
+* 8 GB RAM KINGSTON KVR16S11/8 8GB 2Rx8 1G x 64-Bit PC3-12800 CL11 204-Pin SODIMM DDR3
 * mSata SSD 525 Series, 60GB
 
 # Software requirements
