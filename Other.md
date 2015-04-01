@@ -35,7 +35,7 @@ Note, that client's chroot and resulting image are always restored to original s
 #### Example custom installation of latest GDAL version from source code
 * backup client's chroot and image (total backup size is 4 GB, can take long time)
 ```
-$ sudo cp -a /opt/gislab/client-desktop /opt/gislab/client-desktop.bkp
+$ sudo cp -a /opt/gislab/client-desktop /mnt/backup/client-desktop.bkp
 ```
 
 * enter client's chroot
