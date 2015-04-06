@@ -6,4 +6,4 @@ Machines belonging in to GIS.lab cluster are divided in to three roles:
 * __client__: GIS.lab Desktop clients
 * __worker__: GIS.lab Worker clients
 
-All machines are capable of running different set of cluster _tasks_ and _queries_ based on their _role_ membership.
+All machines are capable of running different set of cluster _tasks_ and _queries_ depending on their _role_ membership.
