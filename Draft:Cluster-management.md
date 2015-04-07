@@ -10,7 +10,7 @@ All machines are capable of running different set of cluster [events](https://ww
 
 The main difference between _event_ and _query_ is that while query is designed to send some query and receive response, the purpose of event is just to announce that something has happen or should happen without receiving any response.
 
-Responses from query can be received in two formats: text or JSON and are limited to 1024 bytes. Make sure, that you limit verbosity of your commands when using _command_ or _script_ queries.
+Responses from query can be received in two formats: text or JSON and are limited to 1024 bytes. Make sure, that you limit verbosity of your commands when using _command_ or _script_ queries, for example by redirecting all command output to /dev/null and printing overall command status when command is finished.
 
 ## Public events and queries
 Here is a list of publicly available events and queries designed for ordinary usage. This list doesn't contain system events and queries which are used for internal GIS.lab cluster management.
