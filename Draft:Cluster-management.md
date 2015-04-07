@@ -10,7 +10,7 @@ All machines are capable of running different set of cluster [events](https://ww
 
 The main difference between _event_ and _query_ is that while query is designed to send some query and receive response, the purpose of event is just to announce that something has happen or should happen forget without receiving any response. Responses from query can be received in two formats: text or JSON.
 
-# Public events and queries
+## Public events and queries
 Here is a list of publicly available events and queries designed for ordinary usage. This list doesn't contain system events and queries which are used for internal GIS.lab cluster management.
 
 Get list of cluster members, theirs roles membership and list of supported events and queries
@@ -43,4 +43,39 @@ $ sudo serf query command "<COMMAND>"
 Run script published in '~/Project' directory on all desktop client and worker machines (command is executer with user permissions)
 ```
 $ sudo serf query script "<USERNAME>/<SCRIPT-PATH>"
+```
+
+### Example queries
+Perform performance test of parallel write to network share
+```
+$ sudo serf query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
+
+Query 'command' dispatched
+Ack from 'server.gis.lab'
+Ack from 'w10'
+Ack from 'c50'
+Response from 'w10': 1000+0 records in
+1000+0 records out
+1048576000 bytes (1.0 GB) copied, 14.7506 s, 71.1 MB/s
+Response from 'c50': 1000+0 records in
+1000+0 records out
+1048576000 bytes (1.0 GB) copied, 15.6153 s, 67.2 MB/s
+Total Acks: 3
+Total Responses: 2
+```
+
+Perform performance test of parallel read from network share
+```
+$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/disk-$(hostname).io of=/dev/zero bs=1M count=1000
+
+Query 'command' dispatched
+Ack from 'server.gis.lab'
+Ack from 'w10'
+Ack from 'c50'
+Response from 'w10': 1000+0 records in
+1000+0 records out
+1048576000 bytes (1.0 GB) copied, 10.4422 s, 100 MB/s
+Response from 'c50': 1000+0 records in
+1000+0 records out
+1048576000 bytes (1.0 GB) copied, 13.9329 s, 75.3 MB/s
 ```
