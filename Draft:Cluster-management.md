@@ -10,7 +10,7 @@ All machines are capable of running different set of cluster [events](https://ww
 
 The main difference between _event_ and _query_ is that while query is designed to send some query and receive response, the purpose of event is just to announce that something has happen or should happen forget without receiving any response.
 
-# Basic cluster management commands
+# Basic cluster management events and queries
 Get list of cluster members, theirs roles membership and list of supported events and queries
 ```
 $ sudo serf members
