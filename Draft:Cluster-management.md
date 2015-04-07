@@ -35,7 +35,9 @@ Get information about actively running desktop client sessions in cluster
 $ sudo serf query client-session-active
 ```
 
-Perform shell command on all desktop client and worker machines (command is executet with superuser permissions)
+Perform shell command on all desktop client and worker machines (command is executed with superuser permissions)
+
+_Note: Limit for response size is 1024 bytes. Make sure, that you limit verbosity of your commands !_
 ```
 $ sudo serf query command "<COMMAND>"
 ```
