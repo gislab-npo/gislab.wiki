@@ -48,6 +48,16 @@ $ sudo serf query script "<USERNAME>/<SCRIPT-PATH>"
 ```
 
 ### Example queries
+Get uptime of all client and worker machines
+```
+$ sudo serf query command uptime
+
+Query 'command' dispatched
+Response from 'w10':  15:52:58 up  4:22,  0 users,  load average: 0.01, 0.03, 0.05
+Response from 'c50':  15:52:58 up  4:17,  1 user,  load average: 0.03, 0.07, 0.13
+Total Responses: 2
+```
+
 Perform performance test of parallel write to network share
 ```
 $ sudo serf query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
