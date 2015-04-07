@@ -81,3 +81,13 @@ Response from 'c50': 1000+0 records in
 1000+0 records out
 1048576000 bytes (1.0 GB) copied, 13.9329 s, 75.3 MB/s
 ```
+
+Install Emacs to all client and worker machines
+```
+$ sudo serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox > /dev/null && echo DONE'
+```
+
+Verify that Emacs is installed
+```
+$ sudo serf query -timeout=60s command 'dpkg -l | grep emacs23-nox'
+```
