@@ -53,9 +53,14 @@ Get uptime of all client and worker machines
 $ sudo serf query command uptime
 
 Query 'command' dispatched
-Response from 'w10':  15:52:58 up  4:22,  0 users,  load average: 0.01, 0.03, 0.05
-Response from 'c50':  15:52:58 up  4:17,  1 user,  load average: 0.03, 0.07, 0.13
+Ack from 'server.gis.lab'
+Ack from 'c50'
+Ack from 'w10'
+Response from 'c50': 06:04:46 up 10 min, 1 user, load average: 0.00, 0.08, 0.10, EXIT CODE: 0
+Response from 'w10': 06:04:22 up 2 min, 0 users, load average: 0.64, 0.24, 0.09, EXIT CODE: 0
+Total Acks: 3
 Total Responses: 2
+
 ```
 
 Perform performance test of parallel write to network share
@@ -66,12 +71,8 @@ Query 'command' dispatched
 Ack from 'server.gis.lab'
 Ack from 'w10'
 Ack from 'c50'
-Response from 'w10': 1000+0 records in
-1000+0 records out
-1048576000 bytes (1.0 GB) copied, 14.7506 s, 71.1 MB/s
-Response from 'c50': 1000+0 records in
-1000+0 records out
-1048576000 bytes (1.0 GB) copied, 15.6153 s, 67.2 MB/s
+Response from 'w10': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 14.7506 s, 71.1 MB/s, EXIT CODE: 0
+Response from 'c50': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 15.6153 s, 67.2 MB/s, EXIT CODE: 0
 Total Acks: 3
 Total Responses: 2
 ```
@@ -84,20 +85,36 @@ Query 'command' dispatched
 Ack from 'server.gis.lab'
 Ack from 'w10'
 Ack from 'c50'
-Response from 'w10': 1000+0 records in
-1000+0 records out
-1048576000 bytes (1.0 GB) copied, 10.4422 s, 100 MB/s
-Response from 'c50': 1000+0 records in
-1000+0 records out
-1048576000 bytes (1.0 GB) copied, 13.9329 s, 75.3 MB/s
+Response from 'w10': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 9.12073 s, 115 MB/s, EXIT CODE: 0
+Response from 'c50': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 9.81312 s, 107 MB/s, EXIT CODE: 0
+Total Acks: 3
+Total Responses: 
 ```
 
 Install Emacs to all client and worker machines
 ```
-$ sudo serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox > /dev/null && echo DONE'
+$ sudo serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox'
+
+Query 'command' dispatched
+Ack from 'server.gis.lab'
+Ack from 'c50'
+Ack from 'w10'
+Response from 'w10': tories currently installed.) Unpacking emacs23-nox (from .../emacs23-nox_23.3+1-1ubuntu9.2_amd64.deb) ... Processing triggers for man-db ... Setting up emacs23-nox (23.3+1-1ubuntu9.2) ... update-alternatives: using /usr/bin/emacs23-nox to provide /usr/bin/emacs (emacs) in auto mode. emacs-install emacs23 emacsen-common: Handling install of emacsen flavor emacs23 emacsen-common: byte-compiling for emacs23 Wrote /etc/emacs23/site-start.d/00debian-vars.elc Wrote /usr/share/emacs23/site-lisp/debian-startup.elc, EXIT CODE: 0
+Response from 'c50': ode. emacs-install emacs23 install/dictionaries-common: Byte-compiling for emacsen flavour emacs23 Wrote /usr/share/emacs23/site-lisp/dictionaries-common/debian-ispell.elc Wrote /usr/share/emacs23/site-lisp/dictionaries-common/ispell.elc Wrote /usr/share/emacs23/site-lisp/dictionaries-common/flyspell.elc emacsen-common: Handling install of emacsen flavor emacs23 emacsen-common: byte-compiling for emacs23 Wrote /etc/emacs23/site-start.d/00debian-vars.elc Wrote /usr/share/emacs23/site-lisp/debian-startup.elc, EXIT CODE: 0
+Total Acks: 3
+Total Responses: 2
 ```
 
 Verify that Emacs is installed
 ```
 $ sudo serf query -timeout=60s command 'dpkg -l | grep emacs23-nox'
+
+Query 'command' dispatched
+Ack from 'server.gis.lab'
+Ack from 'w10'
+Ack from 'c50'
+Response from 'w10': ii emacs23-nox 23.3+1-1ubuntu9.2 The GNU Emacs editor (without X support), EXIT CODE: 0
+Response from 'c50': ii emacs23-nox 23.3+1-1ubuntu9.2 The GNU Emacs editor (without X support), EXIT CODE: 0
+Total Acks: 3
+Total Responses: 2
 ```
