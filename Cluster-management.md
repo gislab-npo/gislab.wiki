@@ -60,7 +60,6 @@ Response from 'c50': 06:04:46 up 10 min, 1 user, load average: 0.00, 0.08, 0.10,
 Response from 'w10': 06:04:22 up 2 min, 0 users, load average: 0.64, 0.24, 0.09, EXIT CODE: 0
 Total Acks: 3
 Total Responses: 2
-
 ```
 
 Perform performance test of parallel write to network share
@@ -79,7 +78,7 @@ Total Responses: 2
 
 Perform performance test of parallel read from network share
 ```
-$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/disk-$(hostname).io of=/dev/zero bs=1M count=1000
+$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/disk-$(hostname).io of=/dev/zero bs=1M count=1000'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -88,7 +87,21 @@ Ack from 'c50'
 Response from 'w10': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 9.12073 s, 115 MB/s, EXIT CODE: 0
 Response from 'c50': 1000+0 records in 1000+0 records out 1048576000 bytes (1.0 GB) copied, 9.81312 s, 107 MB/s, EXIT CODE: 0
 Total Acks: 3
-Total Responses: 
+Total Responses: 2
+```
+
+Perform CPU performance test
+```
+$ sudo serf query -timeout=60s command 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+
+Query 'command' dispatched
+Ack from 'server.gis.lab'
+Ack from 'w10'
+Ack from 'c50'
+Response from 'w10': 1024+0 records in 1024+0 records out 1073741824 bytes (1.1 GB) copied, 2.3575 s, 455 MB/s cd573cfaace07e7949bc0c46028904ff -, EXIT CODE: 0
+Response from 'c50': 1024+0 records in 1024+0 records out 1073741824 bytes (1.1 GB) copied, 2.72427 s, 394 MB/s cd573cfaace07e7949bc0c46028904ff -, EXIT CODE: 0
+Total Acks: 3
+Total Responses: 2
 ```
 
 Install Emacs to all client and worker machines
