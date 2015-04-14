@@ -78,7 +78,7 @@ Total Responses: 2
 
 Perform performance test of parallel read from network share
 ```
-$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M count=1000'
+$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
