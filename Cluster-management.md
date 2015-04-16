@@ -26,8 +26,8 @@ $ sudo serf event shutdown
 
 Reboot/shutdown particular client or worker machine
 ```
-$ sudo serf event reboot "<IP address>"
-$ sudo serf event shutdown "<IP address>"
+$ sudo serf event reboot "<hostname>,<hostname>,..."
+$ sudo serf event shutdown "<hostname>,<hostname>,..."
 ```
 
 Get information about actively running desktop client sessions in cluster
