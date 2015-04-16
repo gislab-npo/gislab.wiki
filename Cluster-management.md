@@ -15,42 +15,98 @@ Here is a list of publicly available events and queries designed for ordinary us
 
 Get list of cluster members, theirs roles membership and list of supported events and queries
 ```
-$ sudo serf members
+$ serf members
+```
+
+Get list of cluster members in JSON format
+```
+$ serf members -format json
+
+{
+  "members": [
+    {
+      "name": "server.gis.lab",
+      "addr": "192.168.15.5:7946",
+      "port": 7946,
+      "tags": {
+        "role": "server"
+      },
+      "status": "alive",
+      "protocol": {
+        "max": 4,
+        "min": 2,
+        "version": 4
+      }
+    },
+    {
+      "name": "w10",
+      "addr": "192.168.15.10:7946",
+      "port": 7946,
+      "tags": {
+        "events": "reboot,shutdown",
+        "queries": "command,script,client-session-active,uptime,test",
+        "role": "worker"
+      },
+      "status": "alive",
+      "protocol": {
+        "max": 4,
+        "min": 2,
+        "version": 4
+      }
+    },
+    {
+      "name": "c50",
+      "addr": "192.168.15.50:7946",
+      "port": 7946,
+      "tags": {
+        "events": "reboot,shutdown",
+        "queries": "command,script,client-session-active,uptime,test",
+        "role": "client"
+      },
+      "status": "alive",
+      "protocol": {
+        "max": 4,
+        "min": 2,
+        "version": 4
+      }
+    }
+  ]
+}
 ```
 
 Reboot/shutdown all client and worker machines
 ```
-$ sudo serf event reboot
-$ sudo serf event shutdown
+$ serf event reboot
+$ serf event shutdown
 ```
 
 Reboot/shutdown particular client or worker machine
 ```
-$ sudo serf event reboot "<hostname>,<hostname>,..."
-$ sudo serf event shutdown "<hostname>,<hostname>,..."
+$ serf event reboot "<hostname>,<hostname>,..."
+$ serf event shutdown "<hostname>,<hostname>,..."
 ```
 
 Get information about actively running desktop client sessions in cluster
 ```
-$ sudo serf query client-session-active
+$ serf query client-session-active
 ```
 
 Perform shell command on all desktop client and worker machines (command is executed with superuser permissions)
 
 _Response from command query is automatically truncated to last 512 bytes._
 ```
-$ sudo serf query command "<COMMAND>"
+$ serf query command "<COMMAND>"
 ```
 
 Run script published in '~/Project' directory on all desktop client and worker machines (command is executer with user permissions)
 ```
-$ sudo serf query script "<USERNAME>/<SCRIPT-PATH>"
+$ serf query script "<USERNAME>/<SCRIPT-PATH>"
 ```
 
 ### Example queries
 Get uptime of all client and worker machines
 ```
-$ sudo serf query command uptime
+$ serf query command uptime
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -64,7 +120,7 @@ Total Responses: 2
 
 Perform performance test of parallel write to network share
 ```
-$ sudo serf query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
+$ serf query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -78,7 +134,7 @@ Total Responses: 2
 
 Perform performance test of parallel read from network share
 ```
-$ sudo serf query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
+$ serf query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -92,7 +148,7 @@ Total Responses: 2
 
 Perform CPU performance test
 ```
-$ sudo serf query -timeout=60s command 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+$ serf query -timeout=60s command 'dd if=/dev/zero bs=1M count=1024 | md5sum'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -106,7 +162,7 @@ Total Responses: 2
 
 Install Emacs to all client and worker machines
 ```
-$ sudo serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox'
+$ serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -120,7 +176,7 @@ Total Responses: 2
 
 Verify that Emacs is installed
 ```
-$ sudo serf query -timeout=60s command 'dpkg -l | grep emacs23-nox'
+$ serf query -timeout=60s command 'dpkg -l | grep emacs23-nox'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
