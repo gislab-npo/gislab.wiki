@@ -1,6 +1,7 @@
 _Following procedure is assuming that GIS.lab Unit machine is going to be installed in network with automatic IP address assigning from DHCP server._
 
-# Hardware
+# Hardware requirements
+## GIS.lab Unit
 * Intel NUC: CPU Intel Core i5 Ivy Bridge DC53427HYE
 * 8 GB RAM: KINGSTON KVR16S11/8 8GB 2Rx8 1G x 64-Bit PC3-12800 CL11 204-Pin SODIMM DDR3 ([Intel doc](http://www.intel.com/support/motherboards/desktop/sb/CS-034249.htm))
 * mSata SSD 525 Series, 60GB
