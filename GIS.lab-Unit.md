@@ -15,7 +15,7 @@ See also official Intel's documentation for NUC hardware [Intel's documentation]
 * 0,5m HDMI cable
 * Logitech Wireless Keyboard
 * Logitech Wireless Mouse
-* Monitor 
+* LCD display 
 
 (*) - same hardware specification as used for GIS.lab Unit
 
