@@ -6,7 +6,7 @@ Machines belonging in to GIS.lab cluster are divided in to three roles:
 * __client__: GIS.lab Desktop clients
 * __worker__: GIS.lab Worker clients
 
-All machines are capable of running different set of cluster [events](https://www.serfdom.io/docs/commands/event.html) and [queries](https://www.serfdom.io/docs/commands/query.html) depending on their _role_ membership. Events and queries can be send from any machine which is a member of GIS.lab cluster using serf client (serf binary), or programmatically using [RPC mechanism](https://www.serfdom.io/docs/agent/rpc.html). All machines in cluster will receive all events and queries and will decide to respond or not depending on existence of [handler](https://www.serfdom.io/docs/agent/event-handlers.html) responsible for particular event or query.
+All machines are capable of running different set of cluster [events](https://www.serfdom.io/docs/commands/event.html) and [queries](https://www.serfdom.io/docs/commands/query.html) depending on their _role_ membership. Events and queries can be send from any machine which is a member of GIS.lab cluster using _gislab-cluster_ client (which is currently just symlink to serf binary), or programmatically using [RPC mechanism](https://www.serfdom.io/docs/agent/rpc.html). All machines in cluster will receive all events and queries and will decide to respond or not depending on existence of [handler](https://www.serfdom.io/docs/agent/event-handlers.html) responsible for particular event or query.
 
 The main difference between _event_ and _query_ is that while query is designed to send some query and receive response, the purpose of event is just to announce that something has happen or should happen without receiving any response. Response from query can be returned in two formats: text or JSON.
 
@@ -15,12 +15,12 @@ Here is a list of publicly available events and queries designed for ordinary us
 
 Get list of cluster members, theirs roles membership and list of supported events and queries
 ```
-$ serf members
+$ gislab-cluster members
 ```
 
 Get list of cluster members in JSON format
 ```
-$ serf members -format json
+$ gislab-cluster members -format json
 
 {
   "members": [
@@ -76,37 +76,37 @@ $ serf members -format json
 
 Reboot/shutdown all client and worker machines
 ```
-$ serf event reboot
-$ serf event shutdown
+$ gislab-cluster event reboot
+$ gislab-cluster event shutdown
 ```
 
 Reboot/shutdown particular client or worker machine
 ```
-$ serf event reboot "<hostname>,<hostname>,..."
-$ serf event shutdown "<hostname>,<hostname>,..."
+$ gislab-cluster event reboot "<hostname>,<hostname>,..."
+$ gislab-cluster event shutdown "<hostname>,<hostname>,..."
 ```
 
 Get information about actively running desktop client sessions in cluster
 ```
-$ serf query client-session-active
+$ gislab-cluster query client-session-active
 ```
 
 Perform shell command on all desktop client and worker machines (command is executed with superuser permissions)
 
 _Response from command query is automatically truncated to last 512 bytes._
 ```
-$ serf query command "<COMMAND>"
+$ gislab-cluster query command "<COMMAND>"
 ```
 
 Run script published in '~/Project' directory on all desktop client and worker machines (command is executer with user permissions)
 ```
-$ serf query script "<USERNAME>/<SCRIPT-PATH>"
+$ gislab-cluster query script "<USERNAME>/<SCRIPT-PATH>"
 ```
 
 ### Example queries
 Get uptime of all client and worker machines
 ```
-$ serf query command uptime
+$ gislab-cluster query command uptime
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -120,7 +120,7 @@ Total Responses: 2
 
 Perform performance test of parallel write to network share
 ```
-$ serf query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
+$ gislab-cluster query -timeout=60s command 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -134,7 +134,7 @@ Total Responses: 2
 
 Perform performance test of parallel read from network share
 ```
-$ serf query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
+$ gislab-cluster query -timeout=60s command 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -148,7 +148,7 @@ Total Responses: 2
 
 Perform CPU performance test
 ```
-$ serf query -timeout=60s command 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+$ gislab-cluster query -timeout=60s command 'dd if=/dev/zero bs=1M count=1024 | md5sum'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -162,7 +162,7 @@ Total Responses: 2
 
 Install Emacs to all client and worker machines
 ```
-$ serf query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox'
+$ gislab-cluster query -timeout=60s command 'DEBIAN_FRONTEND=noninteractive apt-get install -yq emacs23-nox'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
@@ -176,7 +176,7 @@ Total Responses: 2
 
 Verify that Emacs is installed
 ```
-$ serf query -timeout=60s command 'dpkg -l | grep emacs23-nox'
+$ gislab-cluster query -timeout=60s command 'dpkg -l | grep emacs23-nox'
 
 Query 'command' dispatched
 Ack from 'server.gis.lab'
