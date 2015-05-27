@@ -106,11 +106,11 @@ OUTFILE=/mnt/barrel/performance-test-$(hostname --fqdn).log
 
 echo "* HOSTNAME: $(hostname)" > $OUTFILE
 echo "* UPTIME: $(uptime)" >> $OUTFILE
-#echo "* WRITE TO SHARE: $(dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000 2>&1)" >> $OUTFILE
-#echo "* READ FROM SHARE: $(dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M 2>&1)" >> $OUTFILE
-#echo "* CPU PERFORMANCE: $(dd if=/dev/zero bs=1M count=1024 | md5sum 2>&1)" >> $OUTFILE
+echo "* WRITE TO SHARE: $(dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000 2>&1)" >> $OUTFILE
+echo "* READ FROM SHARE: $(dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M 2>&1)" >> $OUTFILE
+echo "* CPU PERFORMANCE: $(dd if=/dev/zero bs=1M count=1024 2>&1 | md5sum > /dev/null)" >> $OUTFILE
 
-echo "DONE"
+echo "DONE. Find results in '$OUTFILE'."
 ```
 
 ```
