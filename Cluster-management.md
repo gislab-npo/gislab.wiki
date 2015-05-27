@@ -114,5 +114,5 @@ echo "DONE. Find results in '$OUTFILE'."
 ```
 
 ```
-$ gislab-cluster query script "gislab/scripts/performance-test.sh"
+$ gislab-cluster query -timeout=60s script "gislab/scripts/performance-test.sh"
 ```
