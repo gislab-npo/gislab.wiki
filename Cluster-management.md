@@ -100,15 +100,17 @@ Example of running performance test script saved in _~/Publish/gislab/scripts/pe
 ```
 #!/bin/bash
 
+set -e
+
 OUTFILE=/mnt/barrel/performance-test-$(hostname --fqdn).log
 
-echo "* Hostname: $(hostname)" > $OUTFILE
-echo "* Uptime: $(uptime)" >> $OUTFILE
-echo "* Write to share: $(dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000 2>&1)" >> $OUTFILE
-echo "* Read from share: $(dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M 2>&1)" >> $OUTFILE
-echo "* CPU performance: $(dd if=/dev/zero bs=1M count=1024 | md5sum)" >> $OUTFILE
+echo "* HOSTNAME: $(hostname)" > $OUTFILE
+echo "* UPTIME: $(uptime)" >> $OUTFILE
+#echo "* WRITE TO SHARE: $(dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000 2>&1)" >> $OUTFILE
+#echo "* READ FROM SHARE: $(dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M 2>&1)" >> $OUTFILE
+#echo "* CPU PERFORMANCE: $(dd if=/dev/zero bs=1M count=1024 | md5sum 2>&1)" >> $OUTFILE
 
-echo "DONE: $(hostname --fqdn)"
+echo "DONE"
 ```
 
 ```
