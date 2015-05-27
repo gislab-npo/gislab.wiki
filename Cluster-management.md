@@ -98,7 +98,7 @@ _Response from command query is automatically truncated to last 512 bytes._
 $ gislab-cluster query command "<COMMAND>"
 ```
 
-Run script published in '~/Project' directory on all desktop client and worker machines (command is executer with user permissions)
+Run script published in '~/Publish' directory on all desktop client and worker machines (command is executer with user permissions)
 ```
 $ gislab-cluster query script "<USERNAME>/<SCRIPT-PATH>"
 ```
