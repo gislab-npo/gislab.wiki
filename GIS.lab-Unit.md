@@ -33,7 +33,7 @@ See also official Intel's documentation for NUC hardware [Intel's documentation]
 ## Basic operating system installation
 Current GIS.lab version runs on top of Ubuntu 12.04 Precise. Following steps will guide you to install basic Ubuntu operating system, with default 'ubuntu' super user account (password 'ubuntu'). Network is configured to automatically obtain IP address from DHCP server.
 
-* download latest Ubuntu 12.04 Precise AMD64 server installation ISO image from http://releases.ubuntu.com/precise
+* download latest Ubuntu 12.04 Precise AMD64 _Server_ installation ISO image from http://releases.ubuntu.com/precise
 
 * use script _providers/gislab-unit/gislab-unit-iso.sh_ to create custom GIS.lab Unit installation ISO image file from original Ubuntu Server ISO image file downloaded in previous step. Run _gislab-unit-iso.sh -h_ to see required options.
 This image will be used for automatic installation of basic operating system on GIS.lab Unit machine.
