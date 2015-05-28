@@ -96,23 +96,21 @@ Run script saved in '~/Publish' directory on all desktop client and worker machi
 $ gislab-cluster query script "<USERNAME>/<SCRIPT-PATH>"
 ```
 
-Example of running performance test script saved in _~/Publish/gislab/scripts/performance-test.sh_
+Example of running test script saved in _~/Publish/gislab/scripts/test.sh_
 ```
 #!/bin/bash
 
 set -e
 
-OUTFILE=/mnt/barrel/performance-test-$(hostname --fqdn).log
+OUTFILE=/mnt/barrel/test-$(hostname --fqdn).log
 
-echo "* HOSTNAME: $(hostname)" > $OUTFILE
+echo "* DATETIME: $(date)" > $OUTFILE
+echo "* HOSTNAME: $(hostname)" >> $OUTFILE
 echo "* UPTIME: $(uptime)" >> $OUTFILE
-echo "* WRITE TO SHARE: $(dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000 2>&1)" >> $OUTFILE
-echo "* READ FROM SHARE: $(dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M 2>&1)" >> $OUTFILE
-echo "* CPU PERFORMANCE: $(dd if=/dev/zero bs=1M count=1024 2>&1 | md5sum > /dev/null)" >> $OUTFILE
 
 echo "DONE. Find results in '$OUTFILE'."
 ```
 
 ```
-$ gislab-cluster query -timeout=60s script "gislab/scripts/performance-test.sh"
+$ gislab-cluster query -timeout=10s script "gislab/scripts/test.sh"
 ```
