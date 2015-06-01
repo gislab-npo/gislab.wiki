@@ -26,15 +26,12 @@ In addition to default PXE boot method, GIS.lab clients can boot also directly f
 * it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab instances are running in one network
 * boot process is faster
 
-To enable HTTP boot, special boot ISO image exists in _http-boot_ directory. Unpack it by following command:
-```
-$ gunzip -c ./gislab-client-loader.iso.gz > ./gislab-client-loader.iso
-```
+HTTP boot is enabled by special GIS.lab bootloader ISO image file, which exists in _http-boot/gislab-desktop-bootloader.iso_.
 
 Configure boot order to boot only from CD/DVD and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot.png)
 
-Add virtual _gislab-client-loader.iso_ file as virtual CD/DVD (Settings > Storage)
+Add virtual _gislab-desktop-bootloader.iso_ file as virtual CD/DVD (Settings > Storage)
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot-iso.png)
 
 Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  

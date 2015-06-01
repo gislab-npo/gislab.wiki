@@ -27,10 +27,9 @@ To enable HTTP boot, it is needed to create bootable USB stick from special ISO 
 Insert free USB stick in to your Linux workstation machine, if it is automatically mounted, unmount it. 
 Run `dmesg` command to detect device assigned to your USB stick by operating system (it should be something like _/dev/sd[x]_).
 
-Unpack ISO image and burn it to your USB stick. Be careful to choose correct output device without a partition number.
+Burn GIS.lab Desktop bootloader it to your USB stick. Be careful to choose correct output device without a partition number.
 ```
-$ gunzip -c ./gislab-client-loader.iso.gz > ./gislab-client-loader.iso
-$ sudo dd if=./gislab-client-loader.iso of=/dev/sd[x]
+$ sudo dd if=http-boot/gislab-desktop-bootloader.iso of=/dev/sd[x]
 ```
 
 Insert prepared USB stick in to client machine and instruct it to boot from it.
