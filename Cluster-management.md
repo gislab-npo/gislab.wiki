@@ -143,3 +143,18 @@ update-alternatives: using /usr/bin/gedit to provide /usr/bin/gnome-text-editor 
 Processing triggers for libc-bin ...
 ldconfig deferred processing now taking place
 ```
+
+Perform performance test of parallel write to network share
+```
+$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
+```
+
+Perform performance test of parallel read from network share
+```
+$ parallel-ssh -i -H "$MACHINES" 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
+```
+
+Perform CPU performance test
+```
+$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+```
