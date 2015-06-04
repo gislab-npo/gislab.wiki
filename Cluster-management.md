@@ -44,7 +44,7 @@ $ gislab-cluster members -format json
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
-        "queries": "script,uptime,test",
+        "queries": "uptime,test",
         "role": "worker"
       },
       "status": "alive",
@@ -60,7 +60,7 @@ $ gislab-cluster members -format json
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
-        "queries": "script,session-active,uptime,test",
+        "queries": "session-active,uptime,test",
         "role": "client"
       },
       "status": "alive",
@@ -89,28 +89,4 @@ $ gislab-cluster event shutdown "<hostname>,<hostname>,..."
 Get information about actively running desktop client sessions in cluster
 ```
 $ gislab-cluster query session-active
-```
-
-Run script saved in '~/Publish' directory on all desktop client and worker machines (script is executed with user permissions)
-```
-$ gislab-cluster query script "<USERNAME>/<SCRIPT-PATH>"
-```
-
-Example of running test script saved in _~/Publish/gislab/scripts/test.sh_
-```
-#!/bin/bash
-
-set -e
-
-OUTFILE=/mnt/barrel/test-$(hostname --fqdn).log
-
-echo "* DATETIME: $(date)" > $OUTFILE
-echo "* HOSTNAME: $(hostname)" >> $OUTFILE
-echo "* UPTIME: $(uptime)" >> $OUTFILE
-
-echo "DONE. Find results in '$OUTFILE'."
-```
-
-```
-$ gislab-cluster query -timeout=10s script "gislab/scripts/test.sh"
 ```
