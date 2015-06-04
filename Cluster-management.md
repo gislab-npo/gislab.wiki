@@ -90,3 +90,15 @@ Get information about actively running desktop client sessions in cluster
 ```
 $ gislab-cluster query session-active
 ```
+
+## Running commands on whole cluster with parallel-ssh
+
+Install paralell-ssh utility
+```
+$ sudo apt-get install pssh
+```
+
+Install gedit on all client machines
+```
+$ parallel-ssh -i -H "$(gislab-cluster members -tag role=client -status=alive | awk -F " " '{printf "%s ", $1}')" sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gedit
+```
