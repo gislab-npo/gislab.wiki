@@ -44,7 +44,7 @@ $ gislab-cluster members -format json
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
-        "queries": "script,client-session-active,uptime,test",
+        "queries": "script,uptime,test",
         "role": "worker"
       },
       "status": "alive",
@@ -60,7 +60,7 @@ $ gislab-cluster members -format json
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
-        "queries": "script,client-session-active,uptime,test",
+        "queries": "script,session-active,uptime,test",
         "role": "client"
       },
       "status": "alive",
@@ -88,7 +88,7 @@ $ gislab-cluster event shutdown "<hostname>,<hostname>,..."
 
 Get information about actively running desktop client sessions in cluster
 ```
-$ gislab-cluster query client-session-active
+$ gislab-cluster query session-active
 ```
 
 Run script saved in '~/Publish' directory on all desktop client and worker machines (script is executed with user permissions)
