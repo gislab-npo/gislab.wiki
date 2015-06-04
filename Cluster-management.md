@@ -146,7 +146,7 @@ ldconfig deferred processing now taking place
 
 Perform performance test of parallel write to network share
 ```
-$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1000'
+$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1024'
 ```
 
 Perform performance test of parallel read from network share
