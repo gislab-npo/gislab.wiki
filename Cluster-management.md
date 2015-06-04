@@ -98,7 +98,48 @@ Install paralell-ssh utility
 $ sudo apt-get install pssh
 ```
 
+Get list of currently running client machines
+```
+$ MACHINES="$(gislab-cluster members -tag role=client -status=alive | awk -F " " '{printf "%s ", $1}')"
+```
+
 Install gedit on all client machines
 ```
-$ parallel-ssh -i -H "$(gislab-cluster members -tag role=client -status=alive | awk -F " " '{printf "%s ", $1}')" sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gedit
+$ parallel-ssh -i -H "$MACHINES" sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gedit
+
+[1] 23:02:57 [SUCCESS] c51
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  gedit
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 0 B/827 kB of archives.
+After this operation, 2,781 kB of additional disk space will be used.
+Selecting previously unselected package gedit.
+(Reading database ... 134642 files and directories currently installed.)
+Unpacking gedit (from .../gedit_3.4.1-0ubuntu1_amd64.deb) ...
+Processing triggers for desktop-file-utils ...
+Setting up gedit (3.4.1-0ubuntu1) ...
+update-alternatives: using /usr/bin/gedit to provide /usr/bin/gnome-text-editor (gnome-text-editor) in auto mode.
+Processing triggers for libc-bin ...
+ldconfig deferred processing now taking place
+[2] 23:02:57 [SUCCESS] c50
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  gedit
+0 upgraded, 1 newly installed, 0 to remove and 0 not upgraded.
+Need to get 0 B/827 kB of archives.
+After this operation, 2,781 kB of additional disk space will be used.
+Selecting previously unselected package gedit.
+(Reading database ... 134642 files and directories currently installed.)
+Unpacking gedit (from .../gedit_3.4.1-0ubuntu1_amd64.deb) ...
+Processing triggers for desktop-file-utils ...
+Setting up gedit (3.4.1-0ubuntu1) ...
+update-alternatives: using /usr/bin/gedit to provide /usr/bin/gnome-text-editor (gnome-text-editor) in auto mode.
+Processing triggers for libc-bin ...
+ldconfig deferred processing now taking place
+
 ```
