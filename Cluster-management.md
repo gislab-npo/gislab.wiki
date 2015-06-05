@@ -105,7 +105,7 @@ $ MACHINES="$(gislab-cluster members -tag role=client -status=alive | awk -F " "
 
 Install gedit on all client machines
 ```
-$ parallel-ssh -i -H "$MACHINES" sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gedit
+$ parallel-ssh -O StrictHostKeyChecking=no -i -H "$MACHINES" sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends gedit
 
 [1] 23:02:57 [SUCCESS] c51
 Reading package lists...
@@ -146,15 +146,40 @@ ldconfig deferred processing now taking place
 
 Perform performance test of parallel write to network share
 ```
-$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1024'
+$ parallel-ssh -O StrictHostKeyChecking=no -i -H "$MACHINES" 'dd if=/dev/zero of=/mnt/barrel/file-$(hostname).io bs=1M count=1024'
 ```
 
 Perform performance test of parallel read from network share
 ```
-$ parallel-ssh -i -H "$MACHINES" 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
+$ parallel-ssh -O StrictHostKeyChecking=no -i -H "$MACHINES" 'dd if=/mnt/barrel/file-$(hostname).io of=/dev/zero bs=1M'
 ```
 
 Perform CPU performance test
 ```
-$ parallel-ssh -i -H "$MACHINES" 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+$ parallel-ssh -O StrictHostKeyChecking=no -i -H "$MACHINES" 'dd if=/dev/zero bs=1M count=1024 | md5sum'
+
+[1] 09:39:05 [SUCCESS] c52
+cd573cfaace07e7949bc0c46028904ff  -
+Stderr: Warning: Permanently added 'c52,192.168.19.52' (ECDSA) to the list of known hosts.
+1024+0 records in
+1024+0 records out
+1073741824 bytes (1.1 GB) copied, 2.51008 s, 428 MB/s
+[2] 09:39:05 [SUCCESS] c53
+cd573cfaace07e7949bc0c46028904ff  -
+Stderr: Warning: Permanently added 'c53,192.168.19.53' (ECDSA) to the list of known hosts.
+1024+0 records in
+1024+0 records out
+1073741824 bytes (1.1 GB) copied, 2.50255 s, 429 MB/s
+[3] 09:39:06 [SUCCESS] c54
+cd573cfaace07e7949bc0c46028904ff  -
+Stderr: Warning: Permanently added 'c54,192.168.19.54' (ECDSA) to the list of known hosts.
+1024+0 records in
+1024+0 records out
+1073741824 bytes (1.1 GB) copied, 2.52551 s, 425 MB/s
+[4] 09:39:06 [SUCCESS] c51
+cd573cfaace07e7949bc0c46028904ff  -
+Stderr: Warning: Permanently added 'c51,192.168.19.51' (ECDSA) to the list of known hosts.
+1024+0 records in
+1024+0 records out
+1073741824 bytes (1.1 GB) copied, 2.56706 s, 418 MB/s
 ```
