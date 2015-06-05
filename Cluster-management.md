@@ -93,6 +93,11 @@ $ gislab-cluster query session-active
 
 ## Running commands on whole cluster with parallel-ssh
 
+Deploy public ssh key to your GIS.lab user to allow passwordless login
+```
+$ ssh-copy-id -i ~/.ssh/id_rsa.pub  gislab@<GIS.lab server IP>
+```
+
 Install paralell-ssh utility
 ```
 $ sudo apt-get install pssh
