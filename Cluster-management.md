@@ -1,10 +1,9 @@
 GIS.lab cluster is managed by decentralized cluster management tool called [Serf](https://www.serfdom.io/intro/), which is based on gossip protocol. Serf is responsible for automatic joining and removing machines to and from GIS.lab cluster and OWS load balancer management. It is also used as interface for running cluster _events_ and _queries_.
 
 ## Roles, events and queries
-Machines belonging in to GIS.lab cluster are divided in to three roles:
+Machines belonging in to GIS.lab cluster are divided in to two roles:
 * __server__: GIS.lab server
-* __client__: GIS.lab Desktop clients
-* __worker__: GIS.lab Worker clients
+* __client__: GIS.lab clients
 
 All machines are capable of running different set of cluster [events](https://www.serfdom.io/docs/commands/event.html) and [queries](https://www.serfdom.io/docs/commands/query.html) depending on their _role_ membership. Events and queries can be send from any machine which is a member of GIS.lab cluster using _gislab-cluster_ client (which is currently just symlink to serf binary), or programmatically using [RPC mechanism](https://www.serfdom.io/docs/agent/rpc.html). All machines in cluster will receive all events and queries and will decide to respond or not depending on existence of [handler](https://www.serfdom.io/docs/agent/event-handlers.html) responsible for particular event or query.
 
@@ -39,13 +38,13 @@ $ gislab-cluster members -format json
       }
     },
     {
-      "name": "w10",
-      "addr": "192.168.15.10:7946",
+      "name": "c51",
+      "addr": "192.168.15.51:7946",
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
         "queries": "uptime,test",
-        "role": "worker"
+        "role": "client"
       },
       "status": "alive",
       "protocol": {
@@ -60,7 +59,7 @@ $ gislab-cluster members -format json
       "port": 7946,
       "tags": {
         "events": "reboot,shutdown",
-        "queries": "session-active,uptime,test",
+        "queries": "uptime,test",
         "role": "client"
       },
       "status": "alive",
@@ -74,21 +73,21 @@ $ gislab-cluster members -format json
 }
 ```
 
-Reboot/shutdown all client and worker machines
+Reboot/shutdown all client machines
 ```
 $ gislab-cluster event reboot
 $ gislab-cluster event shutdown
 ```
 
-Reboot/shutdown particular client or worker machine
+Reboot/shutdown particular client machines
 ```
 $ gislab-cluster event reboot "<hostname>,<hostname>,..."
 $ gislab-cluster event shutdown "<hostname>,<hostname>,..."
 ```
 
-Get information about actively running desktop client sessions in cluster
+Get list of client machines which are currently running user session
 ```
-$ gislab-cluster query session-active
+$ gislab-cluster members -tag sesion-active=*.
 ```
 
 ## Running commands on whole cluster with parallel-ssh
