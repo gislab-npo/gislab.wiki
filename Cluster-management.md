@@ -220,3 +220,8 @@ Stderr: Warning: Permanently added 'c51,192.168.19.51' (ECDSA) to the list of kn
 1024+0 records out
 1073741824 bytes (1.1 GB) copied, 2.56706 s, 418 MB/s
 ```
+
+Connecting to running remote desktop session
+```
+HOST=<REMOTE-HOST-NAME> ssh gislab@$HOST "x11vnc -bg -safer -once -nopw -scale 0.9x0.9 -display :0 -allow $(hostname -f)" && vncviewer $HOST
+```
