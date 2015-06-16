@@ -42,8 +42,6 @@ $ gislab-cluster members -format json
       "addr": "192.168.15.51:7946",
       "port": 7946,
       "tags": {
-        "events": "reboot,shutdown",
-        "queries": "uptime,test",
         "role": "client"
       },
       "status": "alive",
@@ -58,8 +56,6 @@ $ gislab-cluster members -format json
       "addr": "192.168.15.50:7946",
       "port": 7946,
       "tags": {
-        "events": "reboot,shutdown",
-        "queries": "uptime,test",
         "role": "client"
       },
       "status": "alive",
@@ -95,11 +91,6 @@ $ gislab-cluster members -tag sesion-active=*.
 Deploy public ssh key to your GIS.lab user to allow passwordless login
 ```
 $ ssh-copy-id -i ~/.ssh/id_rsa.pub  gislab@<GIS.lab server IP>
-```
-
-Install paralell-ssh utility
-```
-$ sudo apt-get install pssh
 ```
 
 Get list of currently running client machines
