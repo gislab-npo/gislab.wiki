@@ -93,8 +93,7 @@ We kindly invite you to briefly look at default GIS.lab configuration file, whic
 ### GIS.lab installation
 GIS.lab installation takes from 30 minutes to few hours depending on your machine performance and Internet connection speed.
 
-* run following command in source code directory
-
+* run following command in source code directory. If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
 ```
 $ vagrant up
 
@@ -153,15 +152,11 @@ GATHERING FACTS ***************************************************************
 ok: [gislab_vagrant]
 
 ...
-```  
-
-![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
-
-If your machine contains multiple network adapters, you will be asked to choose one. Select one corresponding to your wired network adapter (on Linux it is usually 'eth0')    
+```
 
 
 # User accounts
-GIS.lab installation creates only superuser account _gislab_ (if password supplied at the beginning of installation). Let's create ordinary user account:
+By default, GIS.lab installation creates only a superuser account _gislab_. Let's create ordinary user account:
 
 * log in to GIS.lab server (run following command in source code directory)
 ```
