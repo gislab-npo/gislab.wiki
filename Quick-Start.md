@@ -87,7 +87,7 @@ $ git clone https://github.com/imincik/gis-lab.git
 ### Configuration
 GIS.lab is designed to install and run out-of-box with default configuration. However, it is required to change default network configuration variable _GISLAB_NETWORK_, if GIS.lab's default network range (192.168.50.0/24) already exists in LAN, where GIS.lab is going to be deployed, to prevent IP conflicts.
 
-We kindly invite you to briefly look at default GIS.lab configuration file, which exists in [system/group_vars/all](https://github.com/imincik/gis-lab/blob/master/system/group_vars/all). If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox, place configuration variables you want to change to _system/host_vars/gislab_vagrant_ file instead.
+We kindly invite you to briefly look at default GIS.lab configuration file, which exists in [system/group_vars/all](https://github.com/imincik/gis-lab/blob/master/system/group_vars/all). If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox, create file _system/host_vars/gislab_vagrant_ and put your changes there.
  
 
 ### GIS.lab installation
@@ -95,7 +95,65 @@ GIS.lab installation takes from 30 minutes to few hours depending on your machin
 
 * run following command in source code directory
 
-`$ vagrant up`  
+```
+$ vagrant up
+
+Bringing machine 'gislab_vagrant' up with 'virtualbox' provider...
+==> gislab_vagrant: Importing base box 'precise-canonical'...
+==> gislab_vagrant: Matching MAC address for NAT networking...
+==> gislab_vagrant: Setting the name of the VM: gis-lab_gislab_vagrant_1436974375613_27055
+==> gislab_vagrant: Clearing any previously set forwarded ports...
+==> gislab_vagrant: Fixed port collision for 22 => 2222. Now on port 2200.
+==> gislab_vagrant: Clearing any previously set network interfaces...
+==> gislab_vagrant: Available bridged network interfaces:
+1) wlan0
+2) eth0
+3) docker0
+==> gislab_vagrant: When choosing an interface, it is usually the one that is
+==> gislab_vagrant: being used to connect to the internet.
+    gislab_vagrant: Which interface should the network bridge to? 2
+==> gislab_vagrant: Preparing network interfaces based on configuration...
+    gislab_vagrant: Adapter 1: nat
+    gislab_vagrant: Adapter 2: bridged
+==> gislab_vagrant: Forwarding ports...
+    gislab_vagrant: 22 => 2200 (adapter 1)
+==> gislab_vagrant: Running 'pre-boot' VM customizations...
+==> gislab_vagrant: Booting VM...
+==> gislab_vagrant: Waiting for machine to boot. This may take a few minutes...
+    gislab_vagrant: SSH address: 127.0.0.1:2200
+    gislab_vagrant: SSH username: vagrant
+    gislab_vagrant: SSH auth method: private key
+    gislab_vagrant: Warning: Connection timeout. Retrying...
+    gislab_vagrant: 
+    gislab_vagrant: Vagrant insecure key detected. Vagrant will automatically replace
+    gislab_vagrant: this with a newly generated keypair for better security.
+    gislab_vagrant: 
+    gislab_vagrant: Inserting generated public key within guest...
+    gislab_vagrant: Removing insecure key from the guest if its present...
+    gislab_vagrant: Key inserted! Disconnecting and reconnecting using new SSH key...
+==> gislab_vagrant: Machine booted and ready!
+==> gislab_vagrant: Checking for guest additions in VM...
+    gislab_vagrant: The guest additions on this VM do not match the installed version of
+    gislab_vagrant: VirtualBox! In most cases this is fine, but in rare cases it can
+    gislab_vagrant: prevent things such as shared folders from working properly. If you see
+    gislab_vagrant: shared folder errors, please make sure the guest additions within the
+    gislab_vagrant: virtual machine match the version of VirtualBox you have installed on
+    gislab_vagrant: your host and reload your VM.
+    gislab_vagrant: 
+    gislab_vagrant: Guest Additions Version: 4.1.12
+    gislab_vagrant: VirtualBox Version: 4.3
+==> gislab_vagrant: Configuring and enabling network interfaces...
+==> gislab_vagrant: Running provisioner: install (ansible)...
+PYTHONUNBUFFERED=1 ANSIBLE_FORCE_COLOR=true ANSIBLE_HOST_KEY_CHECKING=false ANSIBLE_SSH_ARGS='-o UserKnownHostsFile=/dev/null -o ForwardAgent=yes -o ControlMaster=auto -o ControlPersist=60s' ansible-playbook --private-key=/home/imincik/Projects-dev/gis-lab/.vagrant/machines/gislab_vagrant/virtualbox/private_key --user=vagrant --connection=ssh --limit='gislab_vagrant' --inventory-file=/home/imincik/Projects-dev/gis-lab/.vagrant/provisioners/ansible/inventory --extra-vars={"GISLAB_ADMIN_PASSWORD":"gislab"} -vv system/gislab.yml
+
+PLAY [all] ******************************************************************** 
+
+GATHERING FACTS *************************************************************** 
+<127.0.0.1> REMOTE_MODULE setup
+ok: [gislab_vagrant]
+
+...
+```  
 
 ![vagrant up - Linux](images/quick-start/installation/vagrant_up.png)
 
