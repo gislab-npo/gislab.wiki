@@ -21,8 +21,8 @@ _This documentation is valid only for development version. Documentation for oth
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
 ## Authors
-* Ivan Minčík, GISTA s.r.o., ivan.mincik@gmail.com
-* Marcel Dancak, GISTA s.r.o., marcel.dancak@gista.sk
+* Ivan Minčík, ivan.mincik@gmail.com
+* Marcel Dancak, dancakm@gmail.com
 
 ## Sponsors
 * GISTA s.r.o., www.gista.sk 
