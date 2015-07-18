@@ -1,4 +1,4 @@
-_This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
+_This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Only **Linux** and **OS X** operating systems are supported. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
 
 **BIG FAT WARNINGS:**
 
