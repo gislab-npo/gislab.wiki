@@ -1,11 +1,11 @@
-_This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Only **Linux** and **OS X** operating systems **are supported**. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
+_This page describes installation of GIS.lab development version in virtual machine using Vagrant and VirtualBox. Only **Linux** and **MAC OS X** operating systems **are supported**. Installation process will NOT modify anything on your host machine. Every operation is done inside of virtual machine._
 
 **BIG FAT WARNINGS:**
 
 1. GIS.lab server contains its own DHCP server. DHCP server is used in almost every local network for automatic network configuration. By default, access to GIS.lab's DHCP server is restricted only for GIS.lab client machines (by list of their MAC addresses) and it is managed by _gislab-machines_ administrator command.
 It is possible to switch access policy to unrestricted, but it is required to double check that no  DHCP servers conflict will occur. Otherwise, serious network breakage may be done. Please, never change policy to unrestricted when connecting to your corporate LAN !
 
-2. GIS.lab creates it's own network. By default it is in range 192.168.50.0/24. If this range already exists in LAN where GIS.lab is going to be deployed, it is required to change _GISLAB_NETWORK_ configuration to some other value, otherwise IP conflicts may occur. See [Configuration](#configuration) section for information about changing GIS.lab configuration.
+2. GIS.lab creates it's own network. By default it is in range 192.168.50.0/24. If this range already exists in LAN where GIS.lab is going to be deployed, it is required to change it using _GISLAB_NETWORK_ configuration variable, otherwise IP conflicts may occur. See [Configuration](#configuration) section for information about changing GIS.lab configuration.
 
 
 ## Command line interface
@@ -15,19 +15,12 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 ![Terminal window on Linux](images/quick-start/installation/terminal-window-linux.png)
 
 
-## Terminology
-* host machine - main machine where Vagrant, VirtualBox and GIS.lab package is installed
-* GIS.lab server - GIS.lab server environment which runs as virtualized system on _host machine_
-* client machine - machine which runs GIS.lab client system launched from LAN
-* GIS.lab client - GIS.lab client environment which runs on _client machine_
-
-
 ## Installation
 ### Hardware requirements
 * 4 GB RAM on host machine
 
 ### Software requirements
-* host machine running Linux (in our case Kubuntu 14.04 LTS)  
+* host machine running Linux or MAC OSX (in our case Kubuntu 14.04 LTS)  
 * Git  
 * Ansible (in our case 1.9.2)
 * VirtualBox (in our case ver. 4.3)  
@@ -85,7 +78,7 @@ $ git clone https://github.com/imincik/gis-lab.git
 ```
 
 ### Configuration
-GIS.lab is designed to install and run out-of-box with default configuration. However, it is required to change default network configuration variable _GISLAB_NETWORK_, if GIS.lab's default network range (192.168.50.0/24) already exists in LAN, where GIS.lab is going to be deployed, to prevent IP conflicts.
+GIS.lab is designed to install and run out-of-box with default configuration. However, it is required to change default network configuration variable _GISLAB_NETWORK_, if GIS.lab's default network range (192.168.50.0/24) already exists in LAN to prevent IP conflicts.
 
 We kindly invite you to briefly look at default GIS.lab configuration file, which exists in [system/group_vars/all](https://github.com/imincik/gis-lab/blob/master/system/group_vars/all). If you have decided to adjust it to your needs, do not modify this file directly. For installation in VirtualBox, create file _system/host_vars/gislab_vagrant_ and put your changes there.
  
