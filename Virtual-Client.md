@@ -1,4 +1,4 @@
-Running GIS.lab virtual client mode is very useful when you want to keep working in your favorite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. Virtual client runs in VirtualBox virtual machine, which is capable to run on Windows, Linux or Mac OSX operating systems.
+Running GIS.lab client in virtual mode is very useful when you want to keep working in your favourite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. Virtual client are running in VirtualBox virtual machine, which is capable to run on Windows, Linux or Mac OSX operating systems.
 
 ## Installation
 Download and install VirtualBox for your system from https://www.virtualbox.org/wiki/Downloads .
@@ -9,6 +9,10 @@ Create new virtual machine in VirtualBox (Machine > New) with following configur
 
 Do not create any virtual hard drive  
 ![VirtualBox client](images/virtualbox-client/vb-client-hard-drive.png)
+
+Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
+![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
+
 
 ### PXE boot
 PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running.
@@ -33,9 +37,6 @@ Configure boot order to boot only from CD/DVD and enable IO APIC (Settings > Sys
 
 Add virtual _gislab-desktop-bootloader.iso_ file as virtual CD/DVD (Settings > Storage)
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot-iso.png)
-
-Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
-![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
 See [HTTP boot page](Client-HTTP-boot) for more details.
 
