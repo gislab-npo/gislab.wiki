@@ -17,11 +17,7 @@ Here is an example procedure of enabling PXE boot for Lenovo ThinkPad
 * once you press F10, reboot then press F12. You should now be at the boot menu. Select PCI LAN. Press Enter
 
 ### HTTP boot
-In addition to default PXE boot method, GIS.lab clients can boot also directly from GIS.lab server using HTTP boot method. Here are some advantages over PXE which are valid for physical clients:
-
-* it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab instances are running in one network
-* on some machines it is easier to boot from HTTP (which is actually done by booting from USB stick) than to setup PXE boot
-* boot process is faster
+In addition to default PXE boot method, GIS.lab clients can boot over HTTP, which can provide some advantages. See [HTTP boot page](Client-HTTP-boot) for more details.
 
 To enable HTTP boot, it is needed to create bootable USB stick from special ISO image, which exists in _http-boot_ directory.
 
@@ -34,8 +30,6 @@ $ sudo dd if=http-boot/gislab-desktop-bootloader.iso of=/dev/sd[x]
 ```
 
 Insert prepared USB stick in to client machine and instruct it to boot from it.
-
-See [HTTP boot page](Client-HTTP-boot) for more details.
 
 ## Enable client machine
 By default, no client machines are allowed to boot from server. To allow client machine, run following command on server:
