@@ -22,10 +22,7 @@ Configure network adapter in bridged mode, make sure you select _PCnet-FAST III 
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
 ### HTTP boot
-In addition to default PXE boot method, GIS.lab clients can boot over HTTP, which provides following advantages:
-
-* it allows to use para-virtualized network adapter for Virtual clients (VirtualBox), which is many times faster than network adapter used for PXE
-* it is the only way to boot if multiple DHCP boot servers or GIS.lab servers exists in network
+In addition to default PXE boot method, GIS.lab clients can boot over HTTP, which can provide som advantages. See [HTTP boot page](Client-HTTP-boot) for more details.
 
 HTTP boot is enabled by booting from special GIS.lab bootloader ISO image file, which exists in _http-boot/gislab-desktop-bootloader.iso_.
 
@@ -38,7 +35,6 @@ Configure boot order to boot only from virtual CD/DVD and enable IO APIC (Settin
 Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
-See [HTTP boot page](Client-HTTP-boot) for more details.
 
 ## Enable client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
