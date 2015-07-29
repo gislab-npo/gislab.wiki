@@ -1,4 +1,4 @@
-Running GIS.lab client in virtual mode is very useful when you want to keep working in your favourite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. Virtual client are running in VirtualBox virtual machine, which is capable to run on Windows, Linux or Mac OSX operating systems.
+Running GIS.lab client in virtual mode is very useful when you want to keep working in your favourite operating system (for example your favorite Windows 7 OS) and still want to use GIS.lab environment. GIS.lab virtual client is running in VirtualBox virtual machine, which is capable to run on Windows, Linux or Mac OSX operating systems.
 
 ## Installation
 Download and install VirtualBox for your system from https://www.virtualbox.org/wiki/Downloads .
