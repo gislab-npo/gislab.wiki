@@ -2,6 +2,7 @@ Physical client mode is preferred way of launching GIS.lab client, because it pr
 
 To run physical client, it is required to connect machine running GIS.lab server and client machines via Gigabit switch and cables (CAT 5e or higher).
 
+## Booting
 ### PXE boot
 PXE boot is a default boot mode for GIS.lab clients. Booting from PXE requires to instruct client machine to boot from other device as it is usually doing so. On newer computers it is also required to disable _Secure boot_ and/or enable _Legacy Mode_.
 
