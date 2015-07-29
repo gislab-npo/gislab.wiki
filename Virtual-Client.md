@@ -39,12 +39,12 @@ Configure network adapter in bridged mode, make sure you select _Paravirtualized
 
 See [HTTP boot page](Client-HTTP-boot) for more details.
 
-## Enabling client machine
+## Enable client machine
 Open _Advanced_ options and make a note of assigned _MAC Address_. It will be needed in next step.
 
 Log in to GIS.lab server and allow your client machine to connect. 
 ```
-$ vagrant ssh gislab_vagrant
+$ vagrant ssh
 $ sudo gislab-machines -a <MAC-address-of-virtual-client-machine>
 ```
 
