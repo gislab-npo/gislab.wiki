@@ -1,4 +1,4 @@
-HTTP boot is an alternative boot method for GIS.lab clients, which offers some advanced features. There are two possible choices to choose from - _Automatic GIS.lab server detection_ and _Manual GIS.lab server detection_.
+HTTP boot is an alternative boot method for GIS.lab clients, which offers some advanced features and allows to boot if multiple DHCP boot servers or GIS.lab servers exists in network. There are two possible choices to choose from - _Automatic GIS.lab server detection_ and _Manual GIS.lab server detection_.
 
 ![HTTP boot](images/http-boot/http-boot-menu.png)
 
