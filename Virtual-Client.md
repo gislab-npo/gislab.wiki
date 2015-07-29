@@ -10,9 +10,6 @@ Create new virtual machine in VirtualBox (Machine > New) with following configur
 Do not create any virtual hard drive  
 ![VirtualBox client](images/virtualbox-client/vb-client-hard-drive.png)
 
-## Network configuration
-Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
-![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
 ## Booting
 ### PXE boot
@@ -35,6 +32,9 @@ HTTP boot is enabled by special GIS.lab bootloader ISO image file, which exists 
 
 Configure boot order to boot only from CD/DVD and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot.png)
+
+Configure network adapter in bridged mode, make sure you select _Paravirtualized Network (virtio-net)_ as the adapter type and allow promiscuous mode for all (Settings > Network).  
+![VirtualBox client](images/virtualbox-client/vb-client-system-network-http-boot.png)
 
 Add virtual _gislab-desktop-bootloader.iso_ file as virtual CD/DVD (Settings > Storage)
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot-iso.png)
