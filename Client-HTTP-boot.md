@@ -1,4 +1,12 @@
-HTTP boot is an alternative boot method for GIS.lab clients, which offers some advanced features and allows to boot if multiple DHCP boot servers or GIS.lab servers exists in network. There are two possible choices to choose from - _Automatic GIS.lab server detection_ and _Manual GIS.lab server detection_.
+HTTP boot is an alternative boot method for GIS.lab clients, which offers some advanced features and allows to boot if multiple DHCP boot servers or GIS.lab servers exists in network.
+
+* it is the only way to boot if multiple DHCP boot servers or GIS.lab servers exists in network
+* it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab servers are running in one network
+* on some machines it is easier to boot from HTTP (which is actually done by booting from USB stick) than to setup PXE boot
+* boot process is faster
+* it allows to use para-virtualized network adapter for Virtual clients (VirtualBox), which is many times faster than network adapter used for PXE
+
+There are two possible choices to choose from - _Automatic GIS.lab server detection_ and _Manual GIS.lab server detection_.
 
 ![HTTP boot](images/http-boot/http-boot-menu.png)
 
