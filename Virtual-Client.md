@@ -13,7 +13,7 @@ Do not create any virtual hard drive
 
 ## Booting
 ### PXE boot
-PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running.
+PXE boot is a default boot mode for GIS.lab clients. It is a simplest method to get your client up and running, but it may not work if multiple DHCP boot servers or GIS.lab servers exists in network.
 
 Configure boot order to boot only from network and enable IO APIC (Settings > System)  
 ![VirtualBox client](images/virtualbox-client/vb-client-system.png)
@@ -22,7 +22,7 @@ Configure network adapter in bridged mode, make sure you select _PCnet-FAST III 
 ![VirtualBox client](images/virtualbox-client/vb-client-system-network.png)
 
 ### HTTP boot
-In addition to default PXE boot method, GIS.lab clients can boot also directly from GIS.lab server using HTTP boot method. Here are some advantages over PXE which are valid for virtual clients:
+In addition to default PXE boot method, GIS.lab clients can boot over HTTP, which provides following advantages:
 
 * it allows to use para-virtualized network adapter for Virtual clients (VirtualBox), which is many times faster than network adapter used for PXE
 * it is the only way to boot if multiple DHCP boot servers or GIS.lab servers exists in network
