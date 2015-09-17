@@ -42,3 +42,7 @@
 ### Operating system upgrade
 * Systemd
 * packages versions - QGIS, GRASS ...
+
+### Responsibilities and budget
+* choosing responsible person for each task
+* budget
