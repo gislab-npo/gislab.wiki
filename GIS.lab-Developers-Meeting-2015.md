@@ -19,10 +19,11 @@
 * development of WPS clients for QGIS (or improving existing one), GIS.lab Web and Mobile
 
 ### Drawings
+* keep current implementation using Balls concept ?
+* separating of drawings service from GIS.lab Web
 * saving data in user's PostgreSQL schema
-* sharing between clients - integration to clients, user page, permissions
+* sharing between clients - integration to clients, user page, permissions, API
 * drawings integration with WPS
-* API
 
 ### GIS.lab Web NG
 * choosing new web development stack - OL 3, Angular ?
