@@ -23,3 +23,7 @@
 
 ### QGIS GIS.lab Web improvements
 * see similar plugin from Boundles - https://github.com/volaya/slides/tree/master/webappbuilder
+
+### Web Admin interface
+* features
+* implementation
