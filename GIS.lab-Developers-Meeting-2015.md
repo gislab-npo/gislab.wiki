@@ -6,7 +6,7 @@
 
 ## Program
 * very quick introduction of current state of GIS services implementation
-* discussion
+* two days of discussion
 
 ## Topics for discussion
 ### Setting overall goal of GIS.lab platform
