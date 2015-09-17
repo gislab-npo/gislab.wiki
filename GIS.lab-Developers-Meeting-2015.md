@@ -8,18 +8,24 @@
 ## Topics for discussion
 ### Setting overall goal of GIS.lab platform
 
-### Choosing WPS services modelling framework
-* QGIS Processing plugin or QGIS GRASS plugin
-* PyWPS4
-* if QGIS Processing plugin will be choosed, are there any possibilities for improvements for GRASS backend (detection of GRASS modules, input/output optimization when chaining processes)
-* wps4server - http://www.3liz.com/blog/rldhont/index.php?post/2015/09/07/wps4server%3A-QGIS-Processing-to-Web-Processing-Service
-
 ### WPS services integration
+* choosing between QGIS Processing plugin or QGIS GRASS plugin
+* PyWPS4
+* if QGIS Processing plugin will be choosen, are there any possibilities for improvements for GRASS backend (detection of GRASS modules, input/output optimization when chaining processes)
+* wps4server - http://www.3liz.com/blog/rldhont/index.php?post/2015/09/07/wps4server%3A-QGIS-Processing-to-Web-Processing-Service
 * development of WPS clients for QGIS (or improving existing one), GIS.lab Web and Mobile
+
+### Drawings
+* saving data in user's PostgreSQL schema
+* sharing between clients - integration to clients, user page, permissions
+* drawings integration with WPS
+* API
 
 ### GIS.lab Web NG
 * choosing new web development stack - OL 3, Angular ?
-* 
+* integration of WPS
+* search integration - keep current query builder or filter above attribute table or something else
+* drawings integration
 
 ### QGIS GIS.lab Web improvements
 * see similar plugin from Boundles - https://github.com/volaya/slides/tree/master/webappbuilder
@@ -32,3 +38,7 @@
 ### Web Admin interface
 * features
 * implementation
+
+### Operating system upgrade
+* Systemd
+* packages versions - QGIS, GRASS ...
