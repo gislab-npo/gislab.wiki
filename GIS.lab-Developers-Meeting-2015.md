@@ -4,6 +4,9 @@
 
 **Place**: FS CVUT, Thakurova 7, Prague 6, Czech republic
 
+## Program
+* very quick introduction of current state of GIS services implementation
+* discussion
 
 ## Topics for discussion
 ### Setting overall goal of GIS.lab platform
