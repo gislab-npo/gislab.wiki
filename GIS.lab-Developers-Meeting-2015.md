@@ -2,7 +2,7 @@
 * 23.9: 14:00 - until evening
 * 24.9: 8:00 - 16:00
 
-**Place**: FS CVUT, Thakurova 7, Prague 6, Czech Republic
+**Place**: FSv CVUT, Thakurova 7, Prague 6, Czech Republic
 
 ## Program
 * very quick introduction of current state of GIS services implementation
