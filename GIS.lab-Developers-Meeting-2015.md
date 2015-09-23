@@ -55,3 +55,6 @@
 ### Responsibilities and budget
 * choosing responsible person for each task
 * budget
+
+## Tasks
+* try to make some basic wps4server project to evaluate this solution
