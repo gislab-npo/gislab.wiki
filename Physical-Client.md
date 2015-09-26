@@ -26,7 +26,7 @@ Run `dmesg` command to detect device assigned to your USB stick by operating sys
 
 Burn GIS.lab Desktop bootloader it to your USB stick. Be careful to choose correct output device without a partition number.
 ```
-$ sudo dd if=http-boot/gislab-desktop-bootloader.iso of=/dev/sd[x]
+$ sudo dd if=http-boot/gislab-bootloader.iso of=/dev/sd[x]
 ```
 
 Insert prepared USB stick in to client machine and instruct it to boot from it.

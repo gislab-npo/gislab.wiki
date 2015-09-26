@@ -24,9 +24,9 @@ Configure network adapter in bridged mode, make sure you select _PCnet-FAST III 
 ### HTTP boot
 In addition to default PXE boot method, GIS.lab clients can boot over HTTP, which can provide some advantages. See [HTTP boot page](Client-HTTP-boot) for more details.
 
-HTTP boot is performed by loading system from special GIS.lab bootloader ISO image file, which exists in _http-boot/gislab-desktop-bootloader.iso_.
+HTTP boot is performed by loading system from special GIS.lab bootloader ISO image file, which exists in _http-boot/gislab-bootloader.iso_.
 
-Add virtual _gislab-desktop-bootloader.iso_ file as virtual CD/DVD (Settings > Storage)
+Add virtual _gislab-bootloader.iso_ file as virtual CD/DVD (Settings > Storage)
 ![VirtualBox client](images/virtualbox-client/vb-client-system-http-boot-iso.png)
 
 Configure boot order to boot only from virtual CD/DVD and enable IO APIC (Settings > System)  
