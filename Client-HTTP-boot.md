@@ -1,4 +1,4 @@
-HTTP boot is an alternative boot method for GIS.lab clients, which offers some advanced features and allows to boot if multiple DHCP boot servers or GIS.lab servers exists in network. Here is a list of notable advantages of HTTP boot over PXE:
+HTTP boot is an alternative boot method for launching GIS.lab Desktop clients, which offers some advanced features and allows to boot if multiple DHCP boot servers or GIS.lab servers exists in network. Here is a list of notable advantages of HTTP boot over PXE:
 
 * it is the only way to boot if multiple DHCP boot servers or GIS.lab servers exists in network
 * it allows to manually choose target GIS.lab server which is very handy if multiple GIS.lab servers are running in one network
