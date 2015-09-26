@@ -17,5 +17,5 @@ It also means, that if multiple GIS.lab server instances are running in LAN, it 
 
 ## Manual selection
 Manual GIS.lab server selection can be used for manual selection of GIS.lab server which should be used to launch client machine. This means, that it is not vulnerable from third-party DHCP responses and it is possible to choose particular GIS.lab server if multiple ones are running in LAN.
-GIS.lab server selection is done by entering GIS.lab server IP address (from GISLAB_NETWORK range or even IP address assigned by LAN).
+GIS.lab server selection is done by entering GIS.lab server IP address (from GISLAB_NETWORK range or IP address assigned by LAN).
 ![HTTP boot](images/http-boot/http-boot-network-selection.png)
