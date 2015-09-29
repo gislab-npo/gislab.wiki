@@ -112,7 +112,7 @@ fi
 # vim: set ts=4 sts=4 sw=4 noet:
 ```
 
-* running Ansible playbook in Vagrant deployed GIS.lab
+* running Ansible playbook in Vagrant environment
 ```
 PYTHONUNBUFFERED=1 \
 ANSIBLE_FORCE_COLOR=true \
