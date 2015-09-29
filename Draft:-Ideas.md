@@ -8,7 +8,7 @@
 * Wiki page
 
 ### Flyer and web
-* client types - phisical, virtual, custom (GIS.lab Linux, Other OS)
+* client types - physical, virtual, custom (GIS.lab Linux, Other OS)
 * client features matrix
 * GIS.lab Unit hardware
 
