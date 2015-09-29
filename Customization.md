@@ -111,3 +111,19 @@ fi
 
 # vim: set ts=4 sts=4 sw=4 noet:
 ```
+
+* running Ansible playbook in Vagrant deployed GIS.lab
+```
+PYTHONUNBUFFERED=1 \
+ANSIBLE_FORCE_COLOR=true \
+ANSIBLE_HOST_KEY_CHECKING=false \
+ANSIBLE_SSH_ARGS='-o UserKnownHostsFile=/dev/null -o ForwardAgent=yes -o ControlMaster=auto -o ControlPersist=60s' \
+ansible-playbook -v \
+--private-key=$(pwd)/.vagrant/machines/gislab_vagrant/virtualbox/private_key \
+--user=vagrant \
+--connection=ssh \
+--limit='gislab_vagrant' \
+--inventory-file=$(pwd)/.vagrant/provisioners/ansible/inventory \
+gislab-customize.yml
+
+```
