@@ -50,3 +50,60 @@ $ /usr/local/bin/ogr2ogr --version
 GDAL 2.0.0dev, released 2014/04/16
 ```
 
+## Executing customization scripts from Ansible
+It is recommended to use Ansible to execute customization scripts directly from local machine. Following example will execute the same script first on GIS.lab Server and than in GIS.lab Client chroot.
+
+* example Ansible playbook
+```
+---
+
+# Example GIS.lab customization playbook.
+# Author: Ivan Mincik, ivan.mincik@gmail.com
+
+- hosts: all
+  sudo: yes
+
+  vars:
+    SERVER_SCRIPT: gislab-customize.sh
+    CLIENT_SCRIPT: gislab-customize.sh
+    GISLAB_INSTALL_CLIENTS_ROOT: /opt/gislab/system/clients
+
+  tasks:
+    # Customize GIS.lab Server
+    - name: Run script on server
+      script: "{{ SERVER_SCRIPT }}"
+
+    # Customize GIS.lab Desktop client
+    - name: Copy script to client chroot
+      copy: src={{ CLIENT_SCRIPT }}
+            dest={{ GISLAB_INSTALL_CLIENTS_ROOT }}/desktop/root/tmp/customize.sh
+            owner=root group=root mode=0755
+
+    - name: Run script in client chroot
+      shell: gislab-client-shell /tmp/customize.sh
+
+    - name: Remove script from client chroot
+      file: path={{ GISLAB_INSTALL_CLIENTS_ROOT }}/desktop/root/tmp/customize.sh
+            state=absent
+
+# vim:ft=ansible:
+```
+
+* example customization script
+```
+#!/bin/bash
+# Example GIS.lab customization script.
+# Author: Ivan Mincik, ivan.mincik@gmail.com
+
+
+# detect if we are running on GIS.lab Server or inside GIS.lab Desktop
+# Client chroot
+if [ "$(ls -di /)" == "2 /" ]; then
+	echo "Hello from GIS.lab Server."
+else
+	echo "Hello from GIS.lab Client chroot."
+fi
+
+
+# vim: set ts=4 sts=4 sw=4 noet:
+```
