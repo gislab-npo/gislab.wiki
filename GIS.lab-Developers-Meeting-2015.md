@@ -37,7 +37,7 @@
 * new UI proposal
 
 ### QGIS GIS.lab Web improvements
-* see similar plugin from Boundles - https://github.com/volaya/slides/tree/master/webappbuilder
+* see similar plugin from Boundless - https://github.com/volaya/slides/tree/master/webappbuilder
 
 ### GeoData Science Tools Integration
 * IPython notebook with cluster support - https://github.com/donnemartin/data-science-ipython-notebooks
