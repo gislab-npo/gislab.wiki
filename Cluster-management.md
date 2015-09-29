@@ -1,7 +1,7 @@
 GIS.lab cluster is managed by decentralized cluster management tool called [Serf](https://www.serfdom.io/intro/), which is based on gossip protocol. Serf is responsible for automatic joining and removing machines to and from GIS.lab cluster and OWS load balancer management. It is also used as interface for running cluster _events_ and _queries_.
 
 ## Roles, events and queries
-Machines belonging in to GIS.lab cluster are divided in to two roles:
+Machines belonging in to GIS.lab cluster are divided into two roles:
 * __server__: GIS.lab server
 * __client__: GIS.lab clients
 
