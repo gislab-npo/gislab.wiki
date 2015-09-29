@@ -1,4 +1,4 @@
-## GIS.lab Desktop client customization
+## Desktop client customization
 GIS.lab Desktop client can be customized by running standard Linux/Ubuntu commands in isolated environment called _chroot_. Two administrator scripts are used to perform this action - _gislab-client-shell_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
 
 Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again (this behaviour is planed to be changed in future).
