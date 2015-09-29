@@ -12,7 +12,7 @@ The main difference between _event_ and _query_ is that while query is designed 
 ## Public events and queries
 Here is a list of publicly available events and queries designed for ordinary usage. This list doesn't contain system events and queries which are used for internal GIS.lab cluster management.
 
-Get list of cluster members, theirs roles membership and list of supported events and queries
+Get list of cluster members, their roles membership and list of supported events and queries
 ```
 $ gislab-cluster members
 ```
