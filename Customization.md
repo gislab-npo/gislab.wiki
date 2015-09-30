@@ -90,6 +90,9 @@ It is recommended to use Ansible to execute customization scripts directly from 
       file: path={{ GISLAB_INSTALL_CLIENTS_ROOT }}/desktop/root/tmp/customize.sh
             state=absent
 
+    - name: Rebuild client image
+      shell: gislab-client-image
+
 # vim:ft=ansible:
 ```
 
