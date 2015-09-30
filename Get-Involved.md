@@ -1,4 +1,4 @@
-We welcome anybody ho wants to contribute to GIS.lab project. The only one requirement is that You really want to. Any contribution, even the smallest one, is valued.
+We welcome anybody who wants to contribute to GIS.lab project. The only one requirement is that You really want to. Any contribution, even the smallest one, is valued.
 
 Here is our team structure and a list of skills and responsibilities. If You do not find yourself in any of these teams and still want to help, please contact us and introduce yourself. We are sure we will find a place for you.
 
