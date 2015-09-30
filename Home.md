@@ -15,7 +15,7 @@ _This documentation is valid only for development version. Documentation for oth
 * [Contributors proposals](wiki/Contributors-proposals) - list of our favourite proposals for new features development
 * [GIS Development Support](wiki/GIS-Development-Support) - instructions for enabling GIS development support  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
-* [Coding-Guidelines](wiki/Coding-Guidelines) - notes about coding style
+* [Coding Guidelines](wiki/Coding-Guidelines) - notes about coding style
 
 ## Other
 * [Upgrade](wiki/Upgrade) - instructions for running GIS.lab upgrade
