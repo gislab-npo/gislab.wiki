@@ -15,9 +15,13 @@ _This documentation is valid only for development version. Documentation for oth
 * [Contributors proposals](wiki/Contributors-proposals) - list of our favourite proposals for new features development
 * [GIS Development Support](wiki/GIS-Development-Support) - instructions for enabling GIS development support  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
+* [Coding-Guidelines](wiki/Coding-Guidelines) - notes about coding style
 
 ## Other
+* [Upgrade](wiki/Upgrade) - instructions for running GIS.lab upgrade
 * [Customization](wiki/Customization) - instructions for server and client customization
+* [Cluster management](wiki/Cluster management) - description of cluster management tool
+* [Tests](wiki/Tests) - instructions running test with Vagrant and Ansible
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
 ## Authors
