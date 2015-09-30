@@ -17,7 +17,7 @@ _This documentation is valid only for development version. Documentation for oth
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
 
 ## Other
-* [Other](wiki/Other) - other uncategorized information  
+* [Customization](wiki/Customization) - instructions for server and client customization
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
 ## Authors
