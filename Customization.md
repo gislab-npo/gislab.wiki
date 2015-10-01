@@ -3,7 +3,7 @@ GIS.lab Server can be customized by running standard Linux/Ubuntu commands, but 
 
 
 ## User accounts
-Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories:
+Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories. Scripts must have executable permissions assigned and can't contain file extension (see _man run-parts_).
 * /opt/gislab/custom/accounts/before-add - executed before account is created 
 * /opt/gislab/custom/accounts/after-add - executed after account is created
 * /opt/gislab/custom/accounts/before-del - executed before account is deleted
@@ -12,14 +12,22 @@ Process of creation and removal of GIS.lab user accounts can be customized by pl
 
 It is possible to use following variables in customization scripts:
 * gislab-adduser
- * GISLAB_USER
- * GISLAB_USER_GIVEN_NAME
- * GISLAB_USER_SURNAME
- * GISLAB_USER_EMAIL
- * GISLAB_USER_DESCRIPTION
+ * GISLAB_USER - user name
+ * GISLAB_USER_GIVEN_NAME - first name
+ * GISLAB_USER_SURNAME - last name
+ * GISLAB_USER_EMAIL - email
+ * GISLAB_USER_DESCRIPTION - description
 
 * gislab-deluser
- * GISLAB_USER
+ * GISLAB_USER - user name
+
+For content stored in _files_ directory, it is possible to use variables in following format
+* gislab-adduser
+ * {+ GISLAB_USER +} - user name
+ * {+ GISLAB_USER_GIVEN_NAME +} - first name
+ * {+ GISLAB_USER_SURNAME +} - last name
+ * {+ GISLAB_USER_EMAIL +} - email
+ * {+ GISLAB_USER_DESCRIPTION +} - description
 
 
 ## Desktop client
