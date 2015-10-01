@@ -2,6 +2,26 @@
 GIS.lab Server can be customized by running standard Linux/Ubuntu commands, but it is recommended to use some isolated environment like LXC or Docker containers when deploying custom service.
 
 
+## User accounts
+Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories:
+* /opt/gislab/custom/accounts/before-add - executed before account is created 
+* /opt/gislab/custom/accounts/after-add - executed after account is created
+* /opt/gislab/custom/accounts/before-del - executed before account is deleted
+* /opt/gislab/custom/accounts/after-del - executed after account is deleted
+* /opt/gislab/custom/accounts/files - content of this directory is copied to user's home directory before _after-add_ hooks are executed
+
+It is possible to use following variables in customization scripts:
+* gislab-adduser
+ * GISLAB_USER
+ * GISLAB_USER_GIVEN_NAME
+ * GISLAB_USER_SURNAME
+ * GISLAB_USER_EMAIL
+ * GISLAB_USER_DESCRIPTION
+
+* gislab-deluser
+ * GISLAB_USER
+
+
 ## Desktop client
 GIS.lab Desktop client can also be customized by running standard Linux/Ubuntu commands, but they must be executed in isolated environment called _chroot_. Two administrator scripts are used to perform this action - _gislab-client-shell_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
 
