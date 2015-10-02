@@ -23,11 +23,11 @@ It is possible to use following variables in customization scripts:
 
 For content stored in _files_ directory, it is possible to use template variables in following format:
 * gislab-adduser
- * {{ GISLAB_USER }} - user name
- * {{ GISLAB_USER_GIVEN_NAME }} - first name
- * {{ GISLAB_USER_SURNAME }} - last name
- * {{ GISLAB_USER_EMAIL }} - email
- * {{ GISLAB_USER_DESCRIPTION }} - description
+ * {+ GISLAB_USER +} - user name
+ * {+ GISLAB_USER_GIVEN_NAME +} - first name
+ * {+ GISLAB_USER_SURNAME +} - last name
+ * {+ GISLAB_USER_EMAIL +} - email
+ * {+ GISLAB_USER_DESCRIPTION +} - description
 
 
 ## Desktop client
