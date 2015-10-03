@@ -13,7 +13,6 @@ _This documentation is valid only for development version. Documentation for oth
 ## Get Involved
 * [Get Involved](wiki/Get-Involved) - team structure with list of required skills and responsibilities  
 * [Contributors proposals](wiki/Contributors-proposals) - list of our favourite proposals for new features development
-* [GIS Development Support](wiki/GIS-Development-Support) - instructions for enabling GIS development support  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
 * [Coding Guidelines](wiki/Coding-Guidelines) - notes about coding style
 
