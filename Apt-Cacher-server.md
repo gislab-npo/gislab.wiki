@@ -14,6 +14,8 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
     v.customize ["modifyvm", :id, "--memory", "512"]
     v.customize ["modifyvm", :id, "--nictype1", "virtio"]
     v.customize ["modifyvm", :id, "--nictype2", "virtio"]
+
+    config.vm.network "forwarded_port", guest: 3142, host: 3142, auto_correct: true
   end
 
   config.vm.hostname = "apt-cacher"
