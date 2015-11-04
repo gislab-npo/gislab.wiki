@@ -20,7 +20,7 @@ _This documentation is valid only for development version. Documentation for oth
 * [Upgrade](wiki/Upgrade) - instructions for running GIS.lab upgrade
 * [Customization](wiki/Customization) - instructions for server and client customization
 * [Cluster management](wiki/Cluster management) - description of cluster management tool
-* [Apt Cacher server](wiki/Apt-Cacher-server) - instruction for setting up Apt Cacher server
+* [Apt Cacher server](wiki/Apt-Cacher-server) - instructions for setting up Apt Cacher server
 * [Tests](wiki/Tests) - instructions running test with Vagrant and Ansible
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
