@@ -36,6 +36,7 @@ _This documentation is valid only for development version. Documentation for oth
 ## Credits
 * VirtualBox - https://www.virtualbox.org/
 * XUBUNTU Linux - http://xubuntu.org/
+* Ansible - http://www.ansible.com/
 * Vagrant - http://docs.vagrantup.com/
 * LTSP - http://www.ltsp.org/
 * GDAL - http://www.gdal.org/
