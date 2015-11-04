@@ -10,3 +10,4 @@ Hostname: gislab.gista.lan
 * @imincik: 10-19
 * @marcel-dancak: 20-22
 * @mpastor: 23-25
+* @landam: 26-30
