@@ -1,4 +1,4 @@
-Vagrant file
+Create Vagrant file for Apt Cacher:
 
 ```
 # -*- mode: ruby -*-
@@ -21,4 +21,10 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
   config.vm.provision "shell", inline: "apt-get install apt-cacher-ng"
   config.vm.network "public_network", ip: "%s.%s" % [GISLAB_NETWORK, "6"]
 end
+```
+
+Run Apt Cacher:
+
+```
+$ vagrant up
 ```
