@@ -23,8 +23,14 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
 end
 ```
 
-Run Apt Cacher:
+Run Apt Cacher server:
 
 ```
 $ vagrant up
+```
+
+Add to your GIS.lab configuration file:
+
+```
+GISLAB_APT_HTTP_PROXY: http://192.168.50.6:3142
 ```
