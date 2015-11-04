@@ -6,7 +6,6 @@ Create Vagrant file for Apt Cacher:
 
 GISLAB_NETWORK="192.168.50"
 
-
 VAGRANTFILE_API_VERSION = "2"
 Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
   config.vm.box = "precise-canonical"
