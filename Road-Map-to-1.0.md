@@ -1,1 +1,1 @@
-TODO
+* Operating system upgrade to Ubuntu 16.04 - #388
