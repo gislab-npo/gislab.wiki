@@ -1,1 +1,1 @@
-* Operating system upgrade to Ubuntu 16.04 - [#388](issues/388)
+* Operating system upgrade to Ubuntu 16.04 - [#388](../issues/388)
