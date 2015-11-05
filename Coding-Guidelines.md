@@ -1,4 +1,4 @@
-### Ansible directories layout and content
+### Ansible layout
 
 * role-name
   * files
