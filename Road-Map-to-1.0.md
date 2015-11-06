@@ -9,6 +9,7 @@
 * Kerberos authentication
 * Firewall implementation - [#413](../issues/413)
 * Configuration valiadation - [#348](../issues/348)
+* UEFI support - [#330](../issues/330)
 * User documentation
 * Admin documentation
 * Other small improvements
