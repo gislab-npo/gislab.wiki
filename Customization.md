@@ -3,7 +3,7 @@ GIS.lab Server can be customized by running standard Linux/Ubuntu commands, but 
 
 
 ## User accounts
-Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories. Scripts must have executable permissions assigned and can't contain file extension (see _man run-parts_).
+Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories. **Important note**: Scripts must have executable permissions assigned and can't contain file extension (see _man run-parts_).
 * /opt/gislab/custom/accounts/before-add - executed before account is created 
 * /opt/gislab/custom/accounts/after-add - executed after account is created
 * /opt/gislab/custom/accounts/before-delete - executed before account is deleted
