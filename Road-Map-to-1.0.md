@@ -1,3 +1,4 @@
 * Operating system upgrade to Ubuntu 16.04 - [#388](../issues/388)
 * GIS.lab Web New Generation based on OL 3 - [#453](../issues/453)
 * GIS.lab Web QGIS plugin improvements - [#458](../issues/458)
+* Other small improvements
