@@ -12,6 +12,7 @@
 * UEFI support - [#330](../issues/330)
 * Renaming GIS.lab server to GIS.lab master - [#449](./issues/449)
 * GIS.lab server hostname by GISLAB_UNIQUE_ID - [#423](./issues/423)
+* GIS.lab Desktop - VirtualBox improvements - [#317](./issues/317)
 * User documentation
 * Admin documentation
 * Other small improvements
