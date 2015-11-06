@@ -8,6 +8,7 @@
 * GIS.lab Python library
 * Kerberos authentication
 * Firewall implementation - [#413](../issues/413)
+* Configuration valiadation - [#348](../issues/348)
 * User documentation
 * Admin documentation
 * Other small improvements
