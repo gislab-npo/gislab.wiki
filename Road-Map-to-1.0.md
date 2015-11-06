@@ -2,6 +2,7 @@
 * GIS.lab Web New Generation based on OL 3 - [#453](../issues/453)
 * GIS.lab Web QGIS plugin improvements - [#458](../issues/458)
 * GIS.lab Mobile - identification and search - [#459](../issues/459)
+* GIS.lab User Console rewrite - [#455](../issues/455)
 * Coding style cleanup - [#420](../issues/420)
 * Kerberos authentication
 * User documentation
