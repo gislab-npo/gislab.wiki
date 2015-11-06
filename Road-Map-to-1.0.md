@@ -4,6 +4,7 @@
 * GIS.lab Mobile - identification and search - [#459](../issues/459)
 * GIS.lab User Console rewrite - [#455](../issues/455)
 * Coding style cleanup - [#420](../issues/420)
+* GIS.lab Python library
 * Kerberos authentication
 * User documentation
 * Admin documentation
