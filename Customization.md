@@ -166,7 +166,7 @@ ansible-playbook -v \
 --connection=ssh \
 --limit='gislab_vagrant' \
 --inventory-file=$(pwd)/.vagrant/provisioners/ansible/inventory \
---tags customize-server,customize-client,build-cient-image
+--tags customize-server,customize-client,build-cient-image \
 gislab-customize.yml
 
 ```
