@@ -12,3 +12,6 @@
 ### GIS.lab Desktop client
 * **gislab-client-shell**    : run command or launch interactive shell in GIS.lab client's chroot  
 * **gislab-client-image**    : build GIS.lab client image  
+
+### System
+* **gislab-client-image**    : upgrade GIS.lab system
