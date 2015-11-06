@@ -7,6 +7,7 @@
 * GDAL GRASS plugin - [#369](../issues/369)
 * GIS.lab Python library
 * Kerberos authentication
+* Firewall implementation - [#413](../issues/413)
 * User documentation
 * Admin documentation
 * Other small improvements
