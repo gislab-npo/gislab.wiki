@@ -6,8 +6,8 @@ GIS.lab Server can be customized by running standard Linux/Ubuntu commands, but 
 Process of creation and removal of GIS.lab user accounts can be customized by placing scripts in following directories. Scripts must have executable permissions assigned and can't contain file extension (see _man run-parts_).
 * /opt/gislab/custom/accounts/before-add - executed before account is created 
 * /opt/gislab/custom/accounts/after-add - executed after account is created
-* /opt/gislab/custom/accounts/before-del - executed before account is deleted
-* /opt/gislab/custom/accounts/after-del - executed after account is deleted
+* /opt/gislab/custom/accounts/before-delete - executed before account is deleted
+* /opt/gislab/custom/accounts/after-delete - executed after account is deleted
 * /opt/gislab/custom/accounts/files - content of this directory is copied to user's home directory before _after-add_ hooks are executed
 
 It is possible to use following variables in customization scripts:
