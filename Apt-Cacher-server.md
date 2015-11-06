@@ -1,4 +1,4 @@
-Create Vagrant file for Apt Cacher:
+Vagrant file for Apt Cacher service:
 
 ```
 # -*- mode: ruby -*-
