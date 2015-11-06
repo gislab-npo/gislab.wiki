@@ -104,22 +104,33 @@ It is recommended to use Ansible to execute customization scripts directly from 
     # Customize GIS.lab Server
     - name: Run script on server
       script: "{{ SERVER_SCRIPT }}"
+      tags:
+        - customize-server
 
     # Customize GIS.lab Desktop client
     - name: Copy script to client chroot
       copy: src={{ CLIENT_SCRIPT }}
             dest={{ GISLAB_INSTALL_CLIENTS_ROOT }}/desktop/root/tmp/customize.sh
             owner=root group=root mode=0755
+      tags:
+        - customize-client
 
     - name: Run script in client chroot
       shell: gislab-client-shell /tmp/customize.sh
+      tags:
+        - customize-client
 
     - name: Remove script from client chroot
       file: path={{ GISLAB_INSTALL_CLIENTS_ROOT }}/desktop/root/tmp/customize.sh
             state=absent
+      tags:
+        - customize-client
 
     - name: Rebuild client image
       shell: gislab-client-image
+      tags:
+        - customize-client
+        - build-cient-image
 
 # vim:ft=ansible:
 ```
@@ -155,6 +166,7 @@ ansible-playbook -v \
 --connection=ssh \
 --limit='gislab_vagrant' \
 --inventory-file=$(pwd)/.vagrant/provisioners/ansible/inventory \
+--tags customize-server,customize-client,build-cient-image
 gislab-customize.yml
 
 ```
