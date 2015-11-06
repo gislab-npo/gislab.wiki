@@ -13,7 +13,6 @@ _This documentation is valid only for development version. Documentation for oth
 ## Get Involved
 * [Road Map to 1.0](wiki/Road-Map-to-1.0) - road map to first really production ready version
 * [Get Involved](wiki/Get-Involved) - team structure with list of required skills and responsibilities  
-* [Contributors proposals](wiki/Contributors-proposals) - list of our favourite proposals for new features development
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
 * [Coding Guidelines](wiki/Coding-Guidelines) - notes about coding style
 
