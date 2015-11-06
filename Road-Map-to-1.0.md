@@ -1,3 +1,6 @@
+Here is a list of the most important tasks planed for GIS.lab version 1.0.
+Release date: 31.5.2016
+
 * Operating system upgrade to Ubuntu 16.04 - [#388](../issues/388)
 * GIS.lab Web New Generation based on OL 3 - [#453](../issues/453)
 * GIS.lab Web QGIS plugin improvements - [#458](../issues/458)
