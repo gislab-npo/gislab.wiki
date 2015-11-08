@@ -7,7 +7,7 @@ Release date: 31.5.2016
 * GIS.lab Mobile - identification and search - [#459](../issues/459)
 * GIS.lab User Console rewrite - [#455](../issues/455)
 * Coding style cleanup - [#420](../issues/420)
-* GDAL GRASS plugin - [#369](../issues/369)
+* GRASS 7 and GDAL GRASS plugin - [#460](../issues/460), [#369](../issues/369)
 * GIS.lab Python library
 * Kerberos authentication
 * Firewall implementation - [#413](../issues/413)
