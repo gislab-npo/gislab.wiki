@@ -18,4 +18,5 @@ Release date: 31.5.2016
 * GIS.lab Desktop - VirtualBox improvements - [#317](./issues/317)
 * User documentation
 * Admin documentation
+* Create proper project infrastructure and move GitHub repository (and web page) there from imincik's personal account
 * Other small improvements
