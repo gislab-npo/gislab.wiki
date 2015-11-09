@@ -11,6 +11,15 @@
   * vars      - variables in one _main.yml_ file
 
 ## YAML syntax in tasks
+### Multiline style
+```
+- name: multi line with yaml dict
+  file:
+    path: /tmp/foo
+    state: absent
+```
+
+### Folded style
 With the yaml 'folded' style, anything in a new line (and indented) below a > is essentially a single string that has been wrapped. New line chars are not preserved unless the line is further indented or is an empty line.
 ```
 - name: using folded style to insert content
@@ -20,4 +29,15 @@ With the yaml 'folded' style, anything in a new line (and indented) below a > is
       this is a string
       that will be one
       line in the file
+```
+
+### Literal style
+```
+- name: using literal style to insert content - useful for cert files
+  copy:
+    dest: /tmp/foo
+    content: |
+      this is a string
+      that will have
+      new lines preserved
 ```
