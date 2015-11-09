@@ -1,5 +1,6 @@
-### Ansible layout
+# Ansible
 
+## Directories layout
 * role-name
   * files
     * static  - applications source code, icons, themes, menu files (*.desktop, *.directory)
@@ -8,3 +9,15 @@
   * tasks     - tasks in one _main.yml_ file
   * templates - configuration files and other files which does not fit in _files_
   * vars      - variables in one _main.yml_ file
+
+## YAML syntax in tasks
+With the yaml 'folded' style, anything in a new line (and indented) below a > is essentially a single string that has been wrapped. New line chars are not preserved unless the line is further indented or is an empty line.
+```
+- name: using folded style to insert content
+  copy:
+    dest: /tmp/foo
+    content: >
+      this is a string
+      that will be one
+      line in the file
+```
