@@ -44,7 +44,9 @@ With the yaml 'folded' style, anything in a new line (and indented) below a > is
 ```
 
 ### Vim modeline
-
+```
+# vim: set ts=8 sts=2 sw=2 et:
+```
 
 ## Bash
 ### Vim modeline
