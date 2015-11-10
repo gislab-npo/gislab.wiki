@@ -90,7 +90,6 @@ It is recommended to use Ansible to execute customization scripts directly from 
 ---
 
 # Example GIS.lab customization playbook.
-# Author: Ivan Mincik, ivan.mincik@gmail.com
 
 - hosts: all
   sudo: yes
