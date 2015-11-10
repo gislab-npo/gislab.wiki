@@ -1,5 +1,6 @@
-# Ansible
+Don't use TABs anymore !!! We are currently in state, when all tabs will be replaced with four spaces.
 
+# Ansible
 ## Directories layout
 * role-name
   * files
@@ -40,4 +41,13 @@ With the yaml 'folded' style, anything in a new line (and indented) below a > is
       this is a string
       that will have
       new lines preserved
+```
+
+### Vim modeline
+
+
+## Bash
+### Vim modeline
+```
+# vim: set ts=8 sts=4 sw=4 et:
 ```
