@@ -169,3 +169,21 @@ ansible-playbook -v \
 gislab-customize.yml
 
 ```
+
+### Boot loader
+To customize GIS.lab Desktop client boot loader, create copy of boot loader source file (http-boot/gislab-bootloader.ipxe) and modify it as required. For more information about iPXE syntax see [documentation](http://ipxe.org/cmd). Than follow build process below.
+
+* download iPXE source code
+```
+$ git clone git://git.ipxe.org/ipxe.git && cd ipxe
+```
+
+* checkout to version used by GIS.lab (optional)
+```
+$ git checkout d644ad41f5a17315ab72f6ebeeecf895f7d41679
+```
+
+* build customized ISO image (bin/ipxe.iso)
+```
+$ make EMBED=CUSTOM-BOOT-LOADER-SOURCE-FILE.ipxe
+```
