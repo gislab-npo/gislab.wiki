@@ -185,5 +185,6 @@ $ git checkout d644ad41f5a17315ab72f6ebeeecf895f7d41679
 
 * build customized ISO image (bin/ipxe.iso)
 ```
+$ cd src
 $ make EMBED=CUSTOM-BOOT-LOADER-SOURCE-FILE.ipxe
 ```
