@@ -48,6 +48,12 @@ With the yaml 'folded' style, anything in a new line (and indented) below a > is
 # vim: set ts=8 sts=2 sw=2 et:
 ```
 
+## Python
+### Vim modeline
+```
+# vim: set ts=8 sts=4 sw=4 et:
+```
+
 ## Bash
 ### Vim modeline
 ```
