@@ -6,6 +6,7 @@ Release date: 31.5.2016
 * GIS.lab Web QGIS plugin improvements - [#458](../issues/458)
 * GIS.lab Mobile - identification and search - [#459](../issues/459)
 * GIS.lab User Console rewrite - [#455](../issues/455)
+* Moving GIS.lab Web and Mobile to separate projects (usable also without GIS.lab)
 * Coding style cleanup - [#420](../issues/420)
 * GRASS 7 and GDAL GRASS plugin - [#460](../issues/460), [#369](../issues/369)
 * GIS.lab Python library
