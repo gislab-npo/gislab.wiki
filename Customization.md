@@ -17,6 +17,8 @@ It is possible to use following variables in customization scripts:
  * GISLAB_USER_SURNAME - last name
  * GISLAB_USER_EMAIL - email
  * GISLAB_USER_DESCRIPTION - description
+ * GISLAB_USER_SUPERUSER - superuser status
+ * GISLAB_USER_GROUPS - groups membership
 
 * gislab-deluser
  * GISLAB_USER - user name
@@ -28,7 +30,8 @@ For content stored in _files_ directory, it is possible to use template variable
  * {+ GISLAB_USER_SURNAME +} - last name
  * {+ GISLAB_USER_EMAIL +} - email
  * {+ GISLAB_USER_DESCRIPTION +} - description
-
+ * {+ GISLAB_USER_SUPERUSER +} - superuser status
+ * {+ GISLAB_USER_GROUPS +} - groups membership
 
 ## Desktop client
 GIS.lab Desktop client can also be customized by running standard Linux/Ubuntu commands, but they must be executed in isolated environment called _chroot_. Two administrator scripts are used to perform this action - _gislab-client-shell_ to enter client's chroot and _gislab-client-image_ to rebuild updated image.  
