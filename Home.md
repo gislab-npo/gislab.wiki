@@ -25,16 +25,6 @@ _This documentation is valid only for development version. Documentation for oth
 * [Tests](wiki/Tests) - instructions running test with Vagrant and Ansible
 * [YouTube channel](http://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg) - our YouTube channel
 
-## Authors
-* Ivan Minčík, ivan.mincik@gmail.com
-* Marcel Dancak, dancakm@gmail.com
-
-## Sponsors
-* GISTA s.r.o., www.gista.sk 
-
-## Contact
-* GIS.lab mailing list - http://lists.osgeo.org/cgi-bin/mailman/listinfo/gis.lab
-
 ## Credits
 * VirtualBox - https://www.virtualbox.org/
 * XUBUNTU Linux - http://xubuntu.org/
