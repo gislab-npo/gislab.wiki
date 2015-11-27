@@ -10,7 +10,8 @@ _This documentation is valid only for development version. Documentation for oth
 * [GIS.lab Unit](wiki/GIS.lab-Unit) - instructions for GIS.lab Unit machine installation
 * [Network configurations](wiki/Network-configurations) - most common network configurations
 
-## Get Involved
+## Get Involved and Support
+* [Communication](wiki/Communication-channels) - communication channels  
 * [Road Map to 1.0](wiki/Road-Map-to-1.0) - road map to first really production ready version
 * [Get Involved](wiki/Get-Involved) - team structure with list of required skills and responsibilities  
 * [Quality Assurance](wiki/Quality-Assurance) - instructions for testing and bug reporting  
