@@ -2,7 +2,7 @@
 **URL:** http://lists.osgeo.org/cgi-bin/mailman/listinfo/gis.lab
 
 # IRC channel
-**Server:** freenode.net
+**Server:** freenode.net  
 **Channel:** [#gis.lab](http://webchat.freenode.net/?channels=%23gis.lab&uio=d4)
 
 # GIS.lab online meeting
