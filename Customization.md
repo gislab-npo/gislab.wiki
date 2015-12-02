@@ -51,7 +51,7 @@ $ sudo tar cjf /mnt/backup/client-desktop-root-`date -I`.tar.bz2 /opt/gislab/sys
 ```
 $ sudo cp -a /opt/gislab/system/clients/desktop/image /mnt/backup/client-desktop-image-`date -I`
 ```
-### Recover backup
+#### Recover backup
 
 First of all we remove current client root and image (assuming that we have already a backup):
 
