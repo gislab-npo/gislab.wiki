@@ -39,6 +39,7 @@ GIS.lab Desktop client can also be customized by running standard Linux/Ubuntu c
 _Note, that client's chroot and resulting image are always restored to original state after every GIS.lab upgrade, so customization must be applied again (this behaviour is planed to be changed in future)._
 
 ### Backup
+
 It is very good idea to backup client's chroot and image in case if something will go wrong in process of customization or rollback is required. Backup operation can be done by simple backup of chroot directory and client image file. Approximate total backup size is 2 GB.
 
 * create backup of client's chroot directory
@@ -49,6 +50,21 @@ $ sudo tar cjf /mnt/backup/client-desktop-root-`date -I`.tar.bz2 /opt/gislab/sys
 * create backup of client's image
 ```
 $ sudo cp -a /opt/gislab/system/clients/desktop/image /mnt/backup/client-desktop-image-`date -I`
+```
+### Recover backup
+
+First of all we remove current client root and image (assuming that we have already a backup):
+
+```
+$ sudo rm -r /opt/gislab/system/clients/desktop/root
+$ sudo rm -r /opt/gislab/system/clients/desktop/image
+```
+
+Afterwards we recover selected backup of client root and image:
+
+```
+$ sudo tar xjf /mnt/backup/client-desktop-root-2015-11-29.tar.bz2 -C /
+$ sudo cp -a /mnt/backup/client-desktop-image-2015-11-29/ /opt/gislab/system/clients/desktop/image
 ```
 
 ### Example custom installation of latest GDAL version from source code
