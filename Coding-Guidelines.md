@@ -12,7 +12,7 @@ Don't use TABs anymore !!! We are currently in state, when all tabs will be repl
   * vars      - variables in one _main.yml_ file
 
 ## Temporary directories
-Use GISLAB_PATH_TMP for storing temporary files during installation and GISLAB_PATH_TEST_TMP during tests. These directories will be automatically removed when installation/test is finished.
+Use _GISLAB_PATH_TMP_ for storing temporary files during installation and _GISLAB_PATH_TEST_TMP_ during tests. These directories will be automatically removed when installation/test is finished.
 
 ## YAML syntax in tasks
 ### Multiline style
