@@ -11,6 +11,9 @@ Don't use TABs anymore !!! We are currently in state, when all tabs will be repl
   * templates - configuration files and other files which does not fit in _files_
   * vars      - variables in one _main.yml_ file
 
+## Temporary directories
+Use GISLAB_PATH_TMP for storing temporary files during installation and GISLAB_PATH_TEST_TMP during tests.
+
 ## YAML syntax in tasks
 ### Multiline style
 ```
