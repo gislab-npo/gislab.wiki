@@ -55,19 +55,12 @@ $ sudo apt-get update
 `$ sudo dpkg -i ~/Downloads/vagrant_*.deb`  
 `$ sudo apt-get -f install`
 
-### Vagrant Box installation
-* run following command to download base operating system image (you can run this command from whatever directory)  
+### 32-bit Vagrant Box installation
+* if running 32-bit host operating system, run following command to download 32-bit Vagrant box. If running 64-bit host system, skip this step (you can run this command from whatever directory)  
 
-for 32 bit host system
 ```
 $ vagrant box add precise-canonical \
 http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box
-```
-
-for 64 bit host system
-```
-$ vagrant box add precise-canonical \
-http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box
 ```
 
 ### GIS.lab source code download
