@@ -9,3 +9,11 @@
 Regular online meetings are held every Tuesday at [10:00AM, CET.](http://www.timeanddate.com/worldclock/slovakia/bratislava)
 
 **Hangout URL:** https://hangouts.google.com/call/txgqzo4g2bsoi5ap7744tvc4zaa
+
+**Duration:** 20-30 minutes
+
+### Topics
+* reports of recent development (successful, stalemate)
+* next week plans
+* requests for individual or small group interaction
+* other short information
