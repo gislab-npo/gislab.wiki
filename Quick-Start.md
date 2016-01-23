@@ -22,7 +22,7 @@ All lines beginning with '$' (dollar) character are shell commands which must be
 ### Software requirements
 * host machine running Linux or MAC OSX (in our case Kubuntu 14.04 LTS)  
 * Git  
-* Ansible (in our case 1.9.2)
+* Ansible 1 (in our case 1.9.4, Ansible 2 is currently not supported !)
 * VirtualBox (in our case ver. 4.3)  
 * Vagrant 1.7 or higher (in our case ver. 1.7.2)  
 
