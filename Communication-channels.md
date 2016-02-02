@@ -17,3 +17,6 @@ Regular online meetings are held every Tuesday at [10:00AM, CET.](http://www.tim
 * next week plans
 * requests for individual or small group interaction
 * other short information
+
+# YouTube
+**Channel:** [GIS.lab](https://www.youtube.com/channel/UCHXyhq_wrEBnGYTRJovxrCg)
