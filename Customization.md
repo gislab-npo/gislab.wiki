@@ -53,14 +53,14 @@ $ sudo cp -a /opt/gislab/system/clients/desktop/image /mnt/backup/client-desktop
 ```
 #### Recover backup
 
-First of all we remove current client root and image (assuming that we have already a backup):
+First of all we remove current client's root and image (assuming that we have already a backup):
 
 ```
 $ sudo rm -r /opt/gislab/system/clients/desktop/root
 $ sudo rm -r /opt/gislab/system/clients/desktop/image
 ```
 
-Afterwards we recover selected backup of client root and image:
+Afterwards we recover selected backup of client's root and image:
 
 ```
 $ sudo tar xjf /mnt/backup/client-desktop-root-2015-11-29.tar.bz2 -C /
