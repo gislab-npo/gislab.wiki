@@ -11,7 +11,7 @@ There are two possible choices to choose from - _Automatic GIS.lab detection_ an
 ![HTTP boot](images/http-boot/http-boot-menu.png)
 
 ## Automatic detection
-This mode will run DHCP request to set initial network DNS server configuration. It will use the first response from any DHCP server in network. Than, it will try to boot from _http://boot.gis.lab_.
+This mode will run DHCP request to set initial network DNS server configuration. It will use the first response from any DHCP server in network. Then, it will try to boot from _http://boot.gis.lab_.
 It means, that if DHCP server response was from GIS.lab server, client machine will successfully launch. If that response was from some third-party DHCP server running in LAN, it will fail unless DNS server provided by that DHCP response will be aware of _boot.gis.lab_.
 It also means, that if multiple GIS.lab server instances are running in one LAN, it is not possible to predict which one will be used.
 
