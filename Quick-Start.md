@@ -67,7 +67,7 @@ http://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i
 * run following command to grab GIS.lab source code
 
 ```
-$ git clone https://github.com/imincik/gis-lab.git
+$ git clone https://github.com/gislab-npo/gislab.git
 ```
 
 ### Configuration
