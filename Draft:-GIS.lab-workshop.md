@@ -33,7 +33,7 @@ HOW IS IT DONE ?
 * OWS services load balancing
 * QGIS Desktop and Server as GIS.lab Desktop + own GIS.lab Web app
 * GRASS as processing backend under QGIS Processing plugin and WPS
-* own GIS software packaging packaging
+* own GIS software packaging
 
 
 GOALS OF THIS WORKSHOP
