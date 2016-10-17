@@ -1,4 +1,4 @@
-_This documentation is valid only for development version. Official **GIS.lab Documentation page** (still in progress) is avalable at http://gislab.readthedocs.io._  
+_This documentation is valid only for development version. Official **GIS.lab Documentation page** is avalable at http://gislab.readthedocs.io._  
 
 ## Quick Start
 * [Quick Start](wiki/Quick-Start) - detailed instructions for installation to virtual machine  
