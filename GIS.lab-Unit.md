@@ -45,6 +45,7 @@ This image will be used for automatic installation of basic operating system on 
 # In our example we assume that USB flash disk is connected as /dev/sdf
 # Please check 'dmesg' for your configuration
 sudo mkdosfs -n 'GIS.lab Base System' -I /dev/sdf -F 32
+# note that syslinux-utils is required
 isohybrid /path/to/your/gislab.iso
 sudo dd if=/path/to/your/gislab.iso of=/dev/sdf bs=4k
 sudo eject /dev/sdf
